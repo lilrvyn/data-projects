@@ -1,0 +1,1201 @@
+order_id,order_date,customer_name,email,city,category,product,quantity,unit_price_mad,payment_method,status,revenue_mad
+ORD-10845,2026-01-02,Nour Benali,customer330@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10380,2026-01-02,Sara Benali,customer349@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10900,2026-01-02,Youssef Mansouri,customer331@gmail.com,Casablanca,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10844,2026-01-02,Lina Alaoui,customer344@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10772,2026-01-02,Karim Haddad,customer46@gmail.com,Oujda,Fashion,Sneakers,3,499.0,Card,Cancelled,1497.0
+ORD-10103,2026-01-03,Karim El Amrani,customer88@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10706,2026-01-03,Nan,customer34@gmail.com,Meknes,Fashion,Hoodie,1,249.0,Cash on Delivery,Returned,249.0
+ORD-11189,2026-01-03,Omar Benali,customer66@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10574,2026-01-03,Salma El Amrani,customer99@gmail.com,Casablanca,Home,Coffee Maker,2,449.0,Card,Delivered,898.0
+ORD-11174,2026-01-03,Omar Berrada,customer189@gmail.com,Marrakech,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10464,2026-01-03,Yasmine Alaoui,customer333@gmail.com,Rabat,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10800,2026-01-04,Salma Idrissi,customer24@gmail.com,Casablanca,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Delivered,698.0
+ORD-10302,2026-01-04,Adam Alaoui,customer24@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-11069,2026-01-04,Yasmine Haddad,customer138@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10789,2026-01-05,Omar Tazi,customer79@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Cancelled,79.0
+ORD-11037,2026-01-05,Adam Tazi,customer167@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10409,2026-01-05,Yasmine Alaoui,customer71@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-11120,2026-01-05,Lina Tazi,customer204@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-10838,2026-01-05,Lina Tazi,,Marrakech,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10477,2026-01-06,Youssef Benali,customer146@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10414,2026-01-06,Sara Berrada,customer24@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-10888,2026-01-06,Karim Tazi,customer23@gmail.com,Oujda,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10232,2026-01-07,Nour Idrissi,customer93@gmail.com,Tangier,Electronics,Wireless Headphones,3,349.0,Cash on Delivery,Delivered,1047.0
+ORD-10539,2026-01-07,Lina Idrissi,customer189@gmail.com,Tangier,Electronics,Phone Case,2,79.0,Card,Delivered,158.0
+ORD-10169,2026-01-08,Omar Tazi,customer124@gmail.com,Tangier,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10271,2026-01-08,Karim El Amrani,customer154@gmail.com,Rabat,Home,Bedding Set,1,299.0,Bank Transfer,Shipped,299.0
+ORD-10368,2026-01-08,Sara Berrada,customer294@gmail.com,Fes,Fashion,Sneakers,2,499.0,Cash on Delivery,Shipped,998.0
+ORD-10299,2026-01-08,Omar Idrissi,customer264@gmail.com,Tangier,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10820,2026-01-08,Nour Berrada,customer391@gmail.com,Agadir,Electronics,Smart Watch,2,599.0,Cash on Delivery,Delivered,1198.0
+ORD-11166,2026-01-08,Sara Alaoui,customer237@gmail.com,Tangier,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10453,2026-01-09,Karim Alaoui,customer385@gmail.com,Meknes,Home,Coffee Maker,1,449.0,Bank Transfer,Delivered,449.0
+ORD-11179,2026-01-09,Nour Mansouri,customer202@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Shipped,299.0
+ORD-10428,2026-01-09,Lina Mansouri,customer360@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10829,2026-01-10,Youssef Benali,customer262@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10384,2026-01-11,Nour Mansouri,customer217@gmail.com,Fes,Electronics,Smart Watch,1,599.0,Cash on Delivery,Shipped,599.0
+ORD-10137,2026-01-11,Karim Berrada,customer270@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10786,2026-01-11,Salma Benali,customer179@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10843,2026-01-12,Mehdi Berrada,customer77@gmail.com,Fes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10662,2026-01-12,Sara Tazi,customer62@gmail.com,Oujda,Fashion,Sneakers,2,499.0,Cash on Delivery,Delivered,998.0
+ORD-10146,2026-01-12,Mehdi Mansouri,customer408@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10969,2026-01-12,Youssef Benali,customer330@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Bank Transfer,Delivered,378.0
+ORD-10327,2026-01-13,Karim Haddad,customer238@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Bank Transfer,Shipped,449.0
+ORD-10116,2026-01-13,Lina Idrissi,customer301@gmail.com,Tangier,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-11098,2026-01-14,Karim Benali,customer325@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10249,2026-01-14,Adam Mansouri,customer391@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Bank Transfer,Delivered,229.0
+ORD-10901,2026-01-14,Omar Benali,customer37@gmail.com,Rabat,Home,Desk Lamp,2,129.0,Cash on Delivery,Cancelled,258.0
+ORD-11018,2026-01-14,Yasmine El Amrani,customer80@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Returned,159.0
+ORD-10869,2026-01-14,Lina Mansouri,customer349@gmail.com,Agadir,Home,Coffee Maker,2,449.0,Cash on Delivery,Delivered,898.0
+ORD-10055,2026-01-15,Salma Haddad,customer33@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10816,2026-01-15,Salma El Amrani,customer258@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Card,Delivered,558.0
+ORD-10561,2026-01-15,Yasmine Mansouri,customer88@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10396,2026-01-15,Mehdi Idrissi,customer3@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10810,2026-01-15,Sara Tazi,customer284@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-11109,2026-01-15,Omar El Amrani,customer145@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10351,2026-01-15,Salma Benali,customer270@gmail.com,Fes,Home,Desk Lamp,1,129.0,Bank Transfer,Delivered,129.0
+ORD-10698,2026-01-17,Adam El Amrani,customer3@gmail.com,Oujda,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Cancelled,318.0
+ORD-10573,2026-01-17,Omar Berrada,customer69@gmail.com,Agadir,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10545,2026-01-18,Sara Alaoui,customer372@gmail.com,Casablanca,Home,Storage Box,3,89.0,Card,Delivered,267.0
+ORD-10886,2026-01-18,Youssef Haddad,customer239@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10847,2026-01-18,Karim Berrada,customer44@gmail.com,Tangier,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Delivered,558.0
+ORD-10897,2026-01-18,Youssef Idrissi,customer112@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10583,2026-01-18,Lina El Amrani,customer194@gmail.com,Agadir,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11025,2026-01-19,Salma Alaoui,customer1@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Cancelled,299.0
+ORD-11020,2026-01-19,Lina El Amrani,customer128@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10541,2026-01-19,Karim El Amrani,customer286@gmail.com,Tangier,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10857,2026-01-19,Mehdi Mansouri,customer307@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Cancelled,449.0
+ORD-11135,2026-01-20,Youssef Benali,customer39@gmail.com,Oujda,Electronics,Bluetooth Speaker,1,279.0,Card,Shipped,279.0
+ORD-10149,2026-01-20,Adam Benali,customer259@gmail.com,Marrakech,Beauty,Hair Dryer,3,229.0,Card,Delivered,687.0
+ORD-10618,2026-01-21,Omar Berrada,customer59@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-11034,2026-01-22,Yasmine El Amrani,customer293@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10278,2026-01-22,Yasmine Benali,customer133@gmail.com,Casablanca,Beauty,Perfume,3,319.0,Cash on Delivery,Delivered,957.0
+ORD-10035,2026-01-22,Sara Alaoui,customer58@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10517,2026-01-22,Nour Haddad,,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10044,2026-01-23,Adam Tazi,customer340@gmail.com,Fes,Fashion,Backpack,1,199.0,Cash on Delivery,Cancelled,199.0
+ORD-10386,2026-01-23,Omar Tazi,customer142@gmail.com,Marrakech,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10898,2026-01-24,Omar Mansouri,customer228@gmail.com,Agadir,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11021,2026-01-24,Mehdi Benali,customer359@gmail.com,Tangier,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10658,2026-01-24,Yasmine Idrissi,customer61@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10068,2026-01-26,Nour Tazi,customer126@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-11054,2026-01-26,Mehdi Benali,customer58@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Bank Transfer,Shipped,149.0
+ORD-11026,2026-01-26,Omar Idrissi,customer95@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Cash on Delivery,Cancelled,199.0
+ORD-10216,2026-01-27,Lina El Amrani,customer209@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10438,2026-01-27,Karim Mansouri,customer252@gmail.com,Tangier,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-11095,2026-01-27,Lina Idrissi,customer268@gmail.com,Oujda,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10126,2026-01-27,Mehdi Idrissi,,Tangier,Home,Bedding Set,3,299.0,Card,Delivered,897.0
+ORD-10677,2026-01-28,Nour El Amrani,customer405@gmail.com,Tangier,Beauty,Makeup Kit,1,159.0,Bank Transfer,Delivered,159.0
+ORD-11121,2026-01-28,Omar Haddad,customer337@gmail.com,Rabat,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10430,2026-01-28,Karim Idrissi,customer346@gmail.com,Tangier,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10245,2026-01-28,Omar Berrada,customer125@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10279,2026-01-28,Karim El Amrani,customer177@gmail.com,Oujda,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10195,2026-01-29,Mehdi Haddad,customer73@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10880,2026-01-29,Youssef El Amrani,customer327@gmail.com,Agadir,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10727,2026-01-29,Omar Berrada,customer57@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Cash on Delivery,Returned,149.0
+ORD-10006,2026-01-29,Nour Benali,customer312@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10752,2026-01-29,Salma Haddad,customer78@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10825,2026-01-30,Salma Idrissi,customer32@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10000,2026-01-30,Salma Benali,customer347@gmail.com,Tangier,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Delivered,698.0
+ORD-10694,2026-01-30,Adam Mansouri,customer395@gmail.com,Fes,Home,Coffee Maker,2,449.0,Card,Delivered,898.0
+ORD-10132,2026-01-30,Karim Alaoui,customer312@gmail.com,Meknes,Fashion,Sunglasses,2,149.0,Cash on Delivery,Returned,298.0
+ORD-10171,2026-01-30,Yasmine Mansouri,customer104@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Card,Cancelled,499.0
+ORD-10580,2026-01-31,Omar Benali,customer93@gmail.com,Tangier,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-10032,2026-01-31,Omar El Amrani,customer136@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10950,2026-01-31,Salma Alaoui,,Tangier,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10909,2026-01-31,Lina Idrissi,customer97@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10358,2026-01-31,Salma Idrissi,customer253@gmail.com,Fes,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10673,2026-02-01,Adam Haddad,customer399@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10790,2026-02-01,Yasmine Tazi,customer23@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Bank Transfer,Delivered,159.0
+ORD-10375,2026-02-01,Adam Alaoui,customer173@gmail.com,Tangier,Fashion,Sneakers,2,499.0,Card,Cancelled,998.0
+ORD-10699,2026-02-01,Karim El Amrani,customer410@gmail.com,Agadir,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10976,2026-02-01,Salma Berrada,customer373@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10242,2026-02-01,Sara El Amrani,customer199@gmail.com,Casablanca,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10009,2026-02-01,Mehdi El Amrani,customer136@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10217,2026-02-01,Nour Tazi,customer147@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Bank Transfer,Delivered,159.0
+ORD-10890,2026-02-02,Salma Idrissi,customer336@gmail.com,Tangier,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10086,2026-02-02,Salma Berrada,,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Bank Transfer,Delivered,279.0
+ORD-10587,2026-02-02,Mehdi Idrissi,,Casablanca,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10579,2026-02-03,Nour Berrada,customer86@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Cancelled,199.0
+ORD-10257,2026-02-04,Mehdi Alaoui,customer327@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10515,2026-02-04,Youssef Benali,customer227@gmail.com,Rabat,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-11165,2026-02-04,Nour Haddad,customer298@gmail.com,Agadir,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-10459,2026-02-04,Yasmine Idrissi,customer394@gmail.com,Marrakech,Electronics,Wireless Headphones,2,349.0,Bank Transfer,Shipped,698.0
+ORD-10321,2026-02-05,Sara Mansouri,customer269@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10309,2026-02-05,Salma Idrissi,customer316@gmail.com,Marrakech,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10170,2026-02-05,Salma Berrada,customer357@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10817,2026-02-05,Youssef Berrada,customer133@gmail.com,Oujda,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10582,2026-02-05,Salma Benali,customer47@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10479,2026-02-06,Karim Mansouri,customer134@gmail.com,Fes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10807,2026-02-06,Salma Berrada,customer249@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10119,2026-02-07,Karim Alaoui,customer26@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10500,2026-02-07,Lina Mansouri,customer122@gmail.com,Casablanca,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10872,2026-02-07,Yasmine Haddad,customer354@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11019,2026-02-08,Karim Alaoui,customer223@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10725,2026-02-08,Salma Alaoui,customer372@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Returned,599.0
+ORD-10537,2026-02-08,Sara Berrada,customer270@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10364,2026-02-08,Mehdi Haddad,customer50@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Card,Delivered,558.0
+ORD-10197,2026-02-08,Nour Berrada,customer12@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Card,Delivered,447.0
+ORD-10496,2026-02-09,Lina Alaoui,customer247@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-11049,2026-02-09,Salma Tazi,customer336@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-10945,2026-02-09,Youssef El Amrani,customer98@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10312,2026-02-09,Sara Mansouri,customer331@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10723,2026-02-09,Omar El Amrani,customer383@gmail.com,Meknes,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10777,2026-02-09,Omar Alaoui,customer241@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10862,2026-02-09,Mehdi Idrissi,customer276@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-11156,2026-02-09,Adam Mansouri,customer57@gmail.com,Oujda,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10435,2026-02-10,Adam Haddad,customer398@gmail.com,Tangier,Beauty,Hair Dryer,2,229.0,Card,Delivered,458.0
+ORD-10782,2026-02-10,Adam Idrissi,customer145@gmail.com,Meknes,Fashion,Sunglasses,2,149.0,Card,Shipped,298.0
+ORD-10417,2026-02-10,Mehdi Tazi,customer124@gmail.com,Rabat,Beauty,Makeup Kit,2,159.0,Card,Delivered,318.0
+ORD-10783,2026-02-10,Mehdi El Amrani,customer285@gmail.com,Fes,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10385,2026-02-10,Lina Idrissi,customer300@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10873,2026-02-11,Omar Alaoui,customer246@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10156,2026-02-11,Karim Idrissi,customer79@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Delivered,558.0
+ORD-10073,2026-02-12,Adam Berrada,customer139@gmail.com,Rabat,Home,Bedding Set,3,299.0,Card,Delivered,897.0
+ORD-11004,2026-02-12,Nour Idrissi,customer395@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10704,2026-02-12,Omar Haddad,customer373@gmail.com,Fes,Home,Storage Box,3,89.0,Cash on Delivery,Shipped,267.0
+ORD-10758,2026-02-12,Omar Mansouri,,Fes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10220,2026-02-12,Nan,customer69@gmail.com,Fes,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10017,2026-02-12,Adam Berrada,customer265@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10944,2026-02-12,Sara Berrada,customer157@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10442,2026-02-13,Yasmine Tazi,customer264@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10669,2026-02-13,Nour Alaoui,customer100@gmail.com,Casablanca,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10433,2026-02-13,Lina Haddad,customer381@gmail.com,Marrakech,Electronics,Bluetooth Speaker,2,279.0,Card,Delivered,558.0
+ORD-10413,2026-02-13,Karim Alaoui,customer351@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10603,2026-02-14,Youssef Tazi,customer232@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10947,2026-02-14,Omar Idrissi,customer290@gmail.com,Casablanca,Electronics,Phone Case,2,79.0,Cash on Delivery,Returned,158.0
+ORD-10720,2026-02-15,Omar Idrissi,customer354@gmail.com,Tangier,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10681,2026-02-15,Yasmine Idrissi,customer112@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10822,2026-02-15,Nour El Amrani,customer44@gmail.com,Casablanca,Electronics,Smart Watch,2,599.0,Cash on Delivery,Delivered,1198.0
+ORD-11089,2026-02-16,Sara Tazi,customer355@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Shipped,159.0
+ORD-10619,2026-02-16,Omar Benali,customer351@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Cash on Delivery,Returned,79.0
+ORD-10461,2026-02-16,Adam Alaoui,customer340@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Bank Transfer,Delivered,149.0
+ORD-10328,2026-02-16,Yasmine Haddad,customer278@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Cash on Delivery,Cancelled,249.0
+ORD-10240,2026-02-16,Adam Idrissi,customer403@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10305,2026-02-16,Youssef Idrissi,customer336@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-11186,2026-02-16,Omar Haddad,customer18@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10117,2026-02-16,Nour Alaoui,customer354@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-10768,2026-02-16,Salma Berrada,customer406@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10099,2026-02-16,Salma Benali,customer241@gmail.com,Tangier,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-11062,2026-02-17,Salma El Amrani,customer241@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Shipped,349.0
+ORD-10923,2026-02-17,Mehdi El Amrani,customer242@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10255,2026-02-17,Adam Mansouri,customer408@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10527,2026-02-17,Omar Haddad,customer325@gmail.com,Rabat,Home,Desk Lamp,2,129.0,Card,Delivered,258.0
+ORD-10407,2026-02-17,Omar Benali,customer132@gmail.com,Marrakech,Beauty,Hair Dryer,3,229.0,Cash on Delivery,Delivered,687.0
+ORD-10833,2026-02-17,Karim El Amrani,customer366@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10521,2026-02-18,Salma Berrada,customer373@gmail.com,Casablanca,Electronics,Smart Watch,3,599.0,Card,Delivered,1797.0
+ORD-10974,2026-02-18,Yasmine Tazi,,Agadir,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10456,2026-02-18,Adam Idrissi,customer87@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10751,2026-02-18,Mehdi Mansouri,customer327@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Cash on Delivery,Returned,149.0
+ORD-10937,2026-02-18,Nour Alaoui,customer118@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Returned,129.0
+ORD-10272,2026-02-19,Adam Mansouri,customer377@gmail.com,Marrakech,Fashion,Sunglasses,1,149.0,Cash on Delivery,Returned,149.0
+ORD-11103,2026-02-19,Karim Idrissi,customer27@gmail.com,Tangier,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10389,2026-02-20,Lina Berrada,customer344@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10960,2026-02-20,Adam Haddad,customer185@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Card,Cancelled,319.0
+ORD-11045,2026-02-20,Nour El Amrani,customer322@gmail.com,Marrakech,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10181,2026-02-20,Lina Benali,customer135@gmail.com,Tangier,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10356,2026-02-20,Adam El Amrani,customer326@gmail.com,Fes,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10057,2026-02-20,Sara Haddad,customer250@gmail.com,Casablanca,Home,Storage Box,2,89.0,Card,Shipped,178.0
+ORD-10535,2026-02-20,Lina El Amrani,customer314@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10883,2026-02-21,Salma Alaoui,customer122@gmail.com,Agadir,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10846,2026-02-21,Yasmine Benali,customer338@gmail.com,Meknes,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-10532,2026-02-21,Adam Berrada,customer141@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10749,2026-02-22,Nour Mansouri,customer222@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Card,Shipped,159.0
+ORD-10936,2026-02-22,Youssef Berrada,customer379@gmail.com,Fes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10286,2026-02-23,Karim Benali,customer179@gmail.com,Rabat,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10082,2026-02-23,Nour Berrada,customer37@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Bank Transfer,Delivered,159.0
+ORD-10177,2026-02-23,Yasmine Benali,customer344@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Card,Returned,299.0
+ORD-10186,2026-02-24,Mehdi Idrissi,customer394@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Returned,349.0
+ORD-10531,2026-02-24,Yasmine Berrada,customer362@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10466,2026-02-24,Nan,customer181@gmail.com,Tangier,Electronics,Bluetooth Speaker,1,279.0,Card,Cancelled,279.0
+ORD-10622,2026-02-24,Nour Idrissi,customer368@gmail.com,Oujda,Home,Storage Box,1,89.0,Card,Cancelled,89.0
+ORD-10040,2026-02-24,Youssef Haddad,customer13@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Card,Shipped,319.0
+ORD-11075,2026-02-24,Omar El Amrani,customer291@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10349,2026-02-24,Yasmine Haddad,customer309@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-11077,2026-02-24,Adam Benali,customer37@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10684,2026-02-25,Karim Haddad,customer404@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10167,2026-02-25,Youssef Idrissi,customer96@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10702,2026-02-25,Mehdi Benali,customer263@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10261,2026-02-26,Nan,customer28@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10703,2026-02-26,Sara Tazi,customer198@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-11192,2026-02-26,Omar Berrada,customer135@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10543,2026-02-27,Adam Tazi,customer282@gmail.com,Oujda,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-11031,2026-02-27,Omar Idrissi,customer35@gmail.com,Agadir,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-10258,2026-02-27,Omar Alaoui,customer118@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10410,2026-02-27,Nan,customer418@gmail.com,Rabat,Home,Bedding Set,3,299.0,Card,Delivered,897.0
+ORD-10907,2026-02-27,Mehdi Tazi,customer174@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10660,2026-02-28,Yasmine El Amrani,customer324@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10760,2026-02-28,Karim Alaoui,customer252@gmail.com,Agadir,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-11173,2026-02-28,Salma Haddad,customer88@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10229,2026-02-28,Mehdi Benali,customer349@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Shipped,249.0
+ORD-10391,2026-03-01,Sara Tazi,customer191@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Shipped,199.0
+ORD-10563,2026-03-01,Sara Haddad,customer195@gmail.com,Agadir,Home,Desk Lamp,1,129.0,Cash on Delivery,Shipped,129.0
+ORD-10250,2026-03-01,Salma El Amrani,customer369@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Card,Shipped,159.0
+ORD-10348,2026-03-01,Karim El Amrani,customer289@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-11105,2026-03-01,Nour El Amrani,customer166@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Card,Shipped,499.0
+ORD-10468,2026-03-01,Omar Haddad,customer213@gmail.com,Tangier,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10634,2026-03-02,Salma Alaoui,customer337@gmail.com,Oujda,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10022,2026-03-02,Salma Idrissi,customer94@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10911,2026-03-02,Nan,customer106@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Cancelled,599.0
+ORD-10252,2026-03-04,Adam Alaoui,customer317@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-10071,2026-03-04,Nan,customer331@gmail.com,Marrakech,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-11112,2026-03-05,Karim Alaoui,customer61@gmail.com,Oujda,Fashion,Hoodie,1,249.0,Bank Transfer,Cancelled,249.0
+ORD-11177,2026-03-05,Yasmine El Amrani,customer184@gmail.com,Agadir,Fashion,Sunglasses,2,149.0,Cash on Delivery,Delivered,298.0
+ORD-10887,2026-03-05,Yasmine Tazi,customer6@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10522,2026-03-05,Mehdi Tazi,customer238@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10542,2026-03-06,Sara Benali,customer86@gmail.com,Tangier,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10051,2026-03-06,Lina Berrada,customer26@gmail.com,Agadir,Electronics,Wireless Headphones,2,349.0,Bank Transfer,Delivered,698.0
+ORD-10397,2026-03-06,Lina Haddad,customer10@gmail.com,Marrakech,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-11114,2026-03-06,Youssef Alaoui,customer168@gmail.com,Casablanca,Fashion,Hoodie,2,249.0,Card,Delivered,498.0
+ORD-10101,2026-03-07,Nour Haddad,customer383@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Bank Transfer,Delivered,189.0
+ORD-10425,2026-03-07,Lina El Amrani,customer256@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10837,2026-03-07,Mehdi El Amrani,customer361@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10992,2026-03-07,Yasmine Haddad,customer19@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10223,2026-03-08,Youssef Alaoui,customer134@gmail.com,Rabat,Electronics,Smart Watch,3,599.0,Card,Delivered,1797.0
+ORD-11084,2026-03-08,Omar Mansouri,customer233@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10008,2026-03-08,Sara Mansouri,customer34@gmail.com,Casablanca,Electronics,Smart Watch,2,599.0,Bank Transfer,Shipped,1198.0
+ORD-10871,2026-03-08,Nan,customer273@gmail.com,Rabat,Home,Desk Lamp,2,129.0,Card,Delivered,258.0
+ORD-10652,2026-03-08,Mehdi Berrada,customer224@gmail.com,Rabat,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10338,2026-03-08,Yasmine Alaoui,customer400@gmail.com,Oujda,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-10663,2026-03-08,Yasmine El Amrani,customer172@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Card,Shipped,398.0
+ORD-11071,2026-03-10,Salma Benali,customer170@gmail.com,Rabat,Fashion,Backpack,2,199.0,Cash on Delivery,Delivered,398.0
+ORD-10734,2026-03-10,Salma Alaoui,customer51@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10141,2026-03-12,Omar Idrissi,customer11@gmail.com,Oujda,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10963,2026-03-13,Adam Alaoui,customer325@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10902,2026-03-14,Nour Haddad,customer362@gmail.com,Marrakech,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10362,2026-03-15,Youssef Idrissi,customer357@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Bank Transfer,Delivered,229.0
+ORD-10031,2026-03-16,Adam Benali,customer126@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10077,2026-03-16,Yasmine Mansouri,customer245@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10975,2026-03-16,Nour Idrissi,customer31@gmail.com,Oujda,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10325,2026-03-17,Omar Alaoui,customer92@gmail.com,Casablanca,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-10566,2026-03-17,Lina Mansouri,customer416@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10411,2026-03-17,Mehdi Idrissi,customer333@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10485,2026-03-18,Youssef Mansouri,customer100@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10625,2026-03-18,Sara Haddad,customer340@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-11111,2026-03-18,Sara Idrissi,customer161@gmail.com,Marrakech,Electronics,Phone Case,3,79.0,Cash on Delivery,Delivered,237.0
+ORD-10147,2026-03-19,Adam Mansouri,,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Bank Transfer,Delivered,279.0
+ORD-10636,2026-03-19,Karim El Amrani,customer338@gmail.com,Rabat,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10718,2026-03-19,Adam El Amrani,customer419@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Bank Transfer,Delivered,499.0
+ORD-10188,2026-03-20,Yasmine Benali,customer266@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Cancelled,249.0
+ORD-10509,2026-03-20,Karim Idrissi,customer139@gmail.com,Fes,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10326,2026-03-20,Nour Mansouri,customer168@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10853,2026-03-20,Sara Benali,customer248@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10565,2026-03-20,Adam Berrada,customer202@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10592,2026-03-21,Nan,customer270@gmail.com,Rabat,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10096,2026-03-21,Youssef Haddad,customer293@gmail.com,Rabat,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10831,2026-03-21,Nour Tazi,customer64@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Cash on Delivery,Shipped,378.0
+ORD-11046,2026-03-21,Omar Haddad,customer72@gmail.com,Agadir,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Shipped,349.0
+ORD-10383,2026-03-21,Yasmine Berrada,customer68@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Shipped,299.0
+ORD-11123,2026-03-22,Lina Haddad,customer53@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10856,2026-03-22,Lina Berrada,customer22@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-11106,2026-03-22,Yasmine Benali,customer293@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10314,2026-03-22,Karim Idrissi,customer188@gmail.com,Agadir,Home,Storage Box,1,89.0,Card,Shipped,89.0
+ORD-10924,2026-03-23,Omar Idrissi,customer87@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10988,2026-03-23,Salma El Amrani,customer3@gmail.com,Agadir,Electronics,Smart Watch,3,599.0,Cash on Delivery,Cancelled,1797.0
+ORD-10830,2026-03-23,Nan,customer124@gmail.com,Fes,Fashion,Sneakers,1,499.0,Card,Shipped,499.0
+ORD-10118,2026-03-23,Lina Tazi,customer32@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11012,2026-03-23,Salma Idrissi,customer182@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10507,2026-03-23,Mehdi Berrada,customer41@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10616,2026-03-24,Nour Berrada,customer206@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10482,2026-03-24,Salma Benali,customer110@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10567,2026-03-24,Youssef El Amrani,customer175@gmail.com,Fes,Beauty,Skincare Set,3,189.0,Cash on Delivery,Cancelled,567.0
+ORD-10695,2026-03-25,Salma Mansouri,customer94@gmail.com,Oujda,Home,Bedding Set,3,299.0,Cash on Delivery,Delivered,897.0
+ORD-10918,2026-03-25,Karim Benali,customer202@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10345,2026-03-26,Youssef Alaoui,customer416@gmail.com,Tangier,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10932,2026-03-26,Adam Idrissi,customer348@gmail.com,Meknes,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-11178,2026-03-27,Lina Benali,customer90@gmail.com,Marrakech,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10208,2026-03-28,Karim Berrada,customer377@gmail.com,Tangier,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10210,2026-03-28,Youssef Mansouri,customer286@gmail.com,Casablanca,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10379,2026-03-28,Yasmine Haddad,customer17@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Bank Transfer,Shipped,599.0
+ORD-10205,2026-03-29,Sara Mansouri,customer408@gmail.com,Fes,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10617,2026-03-29,Adam Haddad,customer417@gmail.com,Marrakech,Fashion,Hoodie,3,249.0,Card,Delivered,747.0
+ORD-11010,2026-03-30,Youssef Alaoui,customer378@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10291,2026-03-30,Youssef Mansouri,customer17@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-11122,2026-03-30,Adam Haddad,,Agadir,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10508,2026-03-30,Sara Idrissi,customer37@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Cancelled,249.0
+ORD-10215,2026-03-31,Youssef Haddad,customer27@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Cancelled,249.0
+ORD-10778,2026-03-31,Karim Mansouri,customer38@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10889,2026-03-31,Salma Tazi,customer284@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10743,2026-03-31,Nour Benali,customer173@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10504,2026-04-01,Lina Alaoui,customer204@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10280,2026-04-02,Salma Tazi,customer160@gmail.com,Rabat,Home,Bedding Set,3,299.0,Cash on Delivery,Delivered,897.0
+ORD-10949,2026-04-02,Adam Alaoui,customer358@gmail.com,Marrakech,Fashion,Hoodie,1,249.0,Card,Cancelled,249.0
+ORD-10142,2026-04-02,Youssef Idrissi,customer302@gmail.com,Rabat,Beauty,Perfume,1,319.0,Card,Shipped,319.0
+ORD-10110,2026-04-02,Youssef El Amrani,customer403@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Bank Transfer,Delivered,279.0
+ORD-10038,2026-04-02,Salma Idrissi,customer13@gmail.com,Casablanca,Fashion,Hoodie,2,249.0,Bank Transfer,Returned,498.0
+ORD-11191,2026-04-02,Salma Mansouri,customer39@gmail.com,Agadir,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10412,2026-04-03,Omar Idrissi,,Agadir,Fashion,Sneakers,3,499.0,Cash on Delivery,Shipped,1497.0
+ORD-10313,2026-04-03,Karim Benali,customer271@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10398,2026-04-03,Salma Benali,customer197@gmail.com,Agadir,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-11027,2026-04-03,Lina El Amrani,customer170@gmail.com,Rabat,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10151,2026-04-03,Sara Mansouri,customer130@gmail.com,Tangier,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10533,2026-04-04,Nour Tazi,customer233@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10813,2026-04-04,Sara Idrissi,customer345@gmail.com,Marrakech,Beauty,Hair Dryer,2,229.0,Card,Delivered,458.0
+ORD-10298,2026-04-04,Youssef Idrissi,customer251@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10572,2026-04-04,Salma Alaoui,customer391@gmail.com,Oujda,Home,Coffee Maker,2,449.0,Cash on Delivery,Delivered,898.0
+ORD-10449,2026-04-05,Salma Idrissi,customer408@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10854,2026-04-05,Omar Haddad,customer391@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10840,2026-04-06,Karim Idrissi,customer25@gmail.com,Meknes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10480,2026-04-06,Nan,customer283@gmail.com,Tangier,Home,Storage Box,3,89.0,Cash on Delivery,Delivered,267.0
+ORD-10494,2026-04-06,Youssef Berrada,customer378@gmail.com,Casablanca,Home,Coffee Maker,3,449.0,Cash on Delivery,Delivered,1347.0
+ORD-10659,2026-04-06,Omar Alaoui,customer377@gmail.com,Casablanca,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Delivered,458.0
+ORD-10095,2026-04-06,Nour Berrada,customer77@gmail.com,Rabat,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-10153,2026-04-07,Adam El Amrani,customer344@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Bank Transfer,Delivered,279.0
+ORD-10341,2026-04-07,Sara El Amrani,,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-11113,2026-04-07,Omar Haddad,customer311@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10270,2026-04-08,Yasmine Idrissi,customer171@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10637,2026-04-08,Yasmine Tazi,customer44@gmail.com,Oujda,Home,Coffee Maker,1,449.0,Cash on Delivery,Shipped,449.0
+ORD-10418,2026-04-08,Mehdi Berrada,customer411@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10795,2026-04-08,Adam El Amrani,customer223@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10262,2026-04-09,Karim Idrissi,customer397@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10970,2026-04-09,Omar Mansouri,customer45@gmail.com,Casablanca,Beauty,Makeup Kit,2,159.0,Card,Delivered,318.0
+ORD-10352,2026-04-09,Adam El Amrani,customer81@gmail.com,Tangier,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10927,2026-04-10,Yasmine Idrissi,customer15@gmail.com,Oujda,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10306,2026-04-10,Lina Berrada,customer5@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10801,2026-04-10,Mehdi Mansouri,customer175@gmail.com,Oujda,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10441,2026-04-10,Youssef Haddad,customer21@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10189,2026-04-10,Nour Benali,customer129@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Bank Transfer,Cancelled,449.0
+ORD-10951,2026-04-11,Omar Haddad,customer217@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Returned,159.0
+ORD-10135,2026-04-11,Adam Benali,customer27@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10225,2026-04-11,Lina Mansouri,customer354@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-11154,2026-04-11,Lina Berrada,customer270@gmail.com,Casablanca,Beauty,Skincare Set,3,189.0,Bank Transfer,Shipped,567.0
+ORD-10238,2026-04-12,Youssef Alaoui,customer72@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-11104,2026-04-12,Adam El Amrani,customer224@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-11185,2026-04-12,Youssef El Amrani,customer223@gmail.com,Tangier,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10525,2026-04-13,Lina Haddad,customer243@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-10332,2026-04-13,Youssef Mansouri,customer134@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Bank Transfer,Returned,349.0
+ORD-11059,2026-04-13,Lina Idrissi,customer125@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Shipped,199.0
+ORD-10399,2026-04-13,Lina Tazi,customer223@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Bank Transfer,Delivered,349.0
+ORD-10748,2026-04-14,Karim Benali,customer304@gmail.com,Rabat,Beauty,Hair Dryer,1,229.0,Card,Returned,229.0
+ORD-11033,2026-04-14,Lina Benali,customer85@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10087,2026-04-14,Omar Berrada,customer179@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10747,2026-04-14,Omar Haddad,customer148@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Returned,149.0
+ORD-10446,2026-04-14,Nour Idrissi,customer199@gmail.com,Rabat,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11013,2026-04-14,Nan,,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Cancelled,499.0
+ORD-10367,2026-04-15,Omar Benali,customer343@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10987,2026-04-15,Sara Berrada,customer33@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10308,2026-04-15,Salma El Amrani,customer36@gmail.com,Agadir,Home,Storage Box,2,89.0,Card,Delivered,178.0
+ORD-10798,2026-04-15,Yasmine Benali,customer24@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10967,2026-04-15,Omar Benali,customer223@gmail.com,Oujda,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10553,2026-04-15,Salma El Amrani,customer173@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Shipped,599.0
+ORD-10337,2026-04-15,Sara Berrada,customer285@gmail.com,Tangier,Home,Storage Box,2,89.0,Card,Delivered,178.0
+ORD-11176,2026-04-15,Karim Berrada,customer22@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Card,Cancelled,129.0
+ORD-10320,2026-04-16,Nour El Amrani,customer191@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-10524,2026-04-16,Youssef Idrissi,customer395@gmail.com,Oujda,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10402,2026-04-16,Yasmine Alaoui,customer354@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10594,2026-04-16,Lina Tazi,,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10606,2026-04-17,Sara Benali,customer3@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10166,2026-04-17,Karim Alaoui,customer324@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Card,Cancelled,189.0
+ORD-10065,2026-04-18,Karim Benali,customer408@gmail.com,Oujda,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10253,2026-04-19,Sara Alaoui,customer9@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-11094,2026-04-19,Nour Mansouri,customer258@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10645,2026-04-19,Karim Haddad,customer307@gmail.com,Marrakech,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10631,2026-04-19,Karim Benali,customer126@gmail.com,Agadir,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10076,2026-04-19,Salma Berrada,customer53@gmail.com,Fes,Home,Desk Lamp,3,129.0,Cash on Delivery,Delivered,387.0
+ORD-10293,2026-04-20,Youssef Idrissi,customer53@gmail.com,Tangier,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-11144,2026-04-20,Karim Idrissi,customer201@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10370,2026-04-21,Sara Benali,customer350@gmail.com,Rabat,Fashion,Hoodie,2,249.0,Bank Transfer,Delivered,498.0
+ORD-10168,2026-04-21,Lina Alaoui,customer200@gmail.com,Fes,Home,Desk Lamp,3,129.0,Card,Delivered,387.0
+ORD-11068,2026-04-21,Omar Benali,customer109@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10486,2026-04-21,Yasmine El Amrani,customer45@gmail.com,Oujda,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-11029,2026-04-21,Youssef Haddad,customer361@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Cancelled,349.0
+ORD-10737,2026-04-21,Omar Idrissi,customer231@gmail.com,Rabat,Electronics,Wireless Headphones,3,349.0,Card,Cancelled,1047.0
+ORD-11141,2026-04-22,Yasmine Berrada,customer140@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10626,2026-04-22,Salma El Amrani,customer6@gmail.com,Casablanca,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10198,2026-04-22,Yasmine Mansouri,customer254@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-11175,2026-04-22,Yasmine Mansouri,customer235@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-11159,2026-04-23,Nour El Amrani,customer45@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10196,2026-04-24,Salma Tazi,customer296@gmail.com,Tangier,Beauty,Makeup Kit,1,159.0,Card,Shipped,159.0
+ORD-10990,2026-04-24,Lina El Amrani,customer217@gmail.com,Oujda,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10267,2026-04-25,Sara Idrissi,customer399@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Bank Transfer,Delivered,558.0
+ORD-10138,2026-04-25,Youssef El Amrani,customer392@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10978,2026-04-26,Lina Idrissi,customer50@gmail.com,Casablanca,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10043,2026-04-27,Sara Haddad,customer131@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10520,2026-04-29,Nour Berrada,customer97@gmail.com,Rabat,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10997,2026-04-30,Sara Benali,customer169@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10764,2026-04-30,Nour Mansouri,,Meknes,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10193,2026-04-30,Mehdi Idrissi,customer248@gmail.com,Agadir,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10300,2026-05-01,Yasmine Benali,customer375@gmail.com,Oujda,Home,Bedding Set,3,299.0,Cash on Delivery,Delivered,897.0
+ORD-10629,2026-05-01,Nan,customer211@gmail.com,Meknes,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-10745,2026-05-01,Karim Benali,customer414@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-11051,2026-05-01,Yasmine El Amrani,customer92@gmail.com,Rabat,Electronics,Bluetooth Speaker,3,279.0,Card,Cancelled,837.0
+ORD-10062,2026-05-01,Yasmine El Amrani,customer123@gmail.com,Casablanca,Electronics,Wireless Headphones,3,349.0,Cash on Delivery,Delivered,1047.0
+ORD-10052,2026-05-01,Lina Tazi,customer387@gmail.com,Fes,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10200,2026-05-01,Youssef Tazi,customer284@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11137,2026-05-01,Lina Benali,customer67@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10392,2026-05-02,Karim Benali,customer242@gmail.com,Fes,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10627,2026-05-02,Salma Idrissi,customer234@gmail.com,Fes,Beauty,Makeup Kit,3,159.0,Cash on Delivery,Delivered,477.0
+ORD-11043,2026-05-03,Karim Haddad,customer36@gmail.com,Casablanca,Home,Coffee Maker,2,449.0,Card,Shipped,898.0
+ORD-10908,2026-05-03,Yasmine El Amrani,customer79@gmail.com,Oujda,Beauty,Perfume,1,319.0,Bank Transfer,Delivered,319.0
+ORD-10067,2026-05-03,Lina Mansouri,customer316@gmail.com,Tangier,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11150,2026-05-03,Adam Berrada,customer252@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Bank Transfer,Shipped,499.0
+ORD-10331,2026-05-03,Karim Benali,,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10021,2026-05-03,Omar Alaoui,customer207@gmail.com,Tangier,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10497,2026-05-04,Lina Mansouri,customer204@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10373,2026-05-04,Nour Tazi,customer211@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10575,2026-05-04,Youssef Haddad,customer34@gmail.com,Casablanca,Electronics,Bluetooth Speaker,3,279.0,Bank Transfer,Delivered,837.0
+ORD-10769,2026-05-05,Salma Haddad,customer265@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10912,2026-05-05,Salma Tazi,,Rabat,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-10187,2026-05-06,Lina Tazi,customer66@gmail.com,Fes,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10633,2026-05-06,Nour Mansouri,customer86@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Bank Transfer,Returned,299.0
+ORD-10378,2026-05-06,Salma Benali,customer160@gmail.com,Marrakech,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10757,2026-05-07,Sara Tazi,customer344@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Card,Shipped,279.0
+ORD-11158,2026-05-07,Karim Benali,customer28@gmail.com,Agadir,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11016,2026-05-07,Sara Tazi,,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-11065,2026-05-08,Omar Idrissi,customer65@gmail.com,Tangier,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10613,2026-05-08,Mehdi Berrada,customer119@gmail.com,Meknes,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10093,2026-05-08,Nour Idrissi,customer248@gmail.com,Oujda,Fashion,Sunglasses,3,149.0,Card,Delivered,447.0
+ORD-10808,2026-05-10,Sara Alaoui,customer171@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Shipped,249.0
+ORD-11093,2026-05-10,Sara El Amrani,customer308@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Returned,349.0
+ORD-10551,2026-05-10,Yasmine Idrissi,customer28@gmail.com,Rabat,Electronics,Smart Watch,2,599.0,Card,Shipped,1198.0
+ORD-11172,2026-05-10,Lina Mansouri,customer314@gmail.com,Marrakech,Beauty,Makeup Kit,3,159.0,Cash on Delivery,Shipped,477.0
+ORD-11167,2026-05-12,Omar Tazi,customer305@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10439,2026-05-12,Lina Benali,customer403@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Card,Returned,279.0
+ORD-10026,2026-05-13,Yasmine Alaoui,customer383@gmail.com,Rabat,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10956,2026-05-13,Youssef Mansouri,customer210@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10584,2026-05-14,Salma El Amrani,customer75@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10941,2026-05-14,Salma Haddad,customer156@gmail.com,Casablanca,Home,Coffee Maker,2,449.0,Card,Delivered,898.0
+ORD-10961,2026-05-15,Yasmine Berrada,customer358@gmail.com,Rabat,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Shipped,558.0
+ORD-10163,2026-05-15,Adam El Amrani,customer71@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Bank Transfer,Delivered,499.0
+ORD-10143,2026-05-15,Omar Benali,customer272@gmail.com,Agadir,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10686,2026-05-15,Omar Haddad,customer71@gmail.com,Oujda,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-11130,2026-05-15,Sara Haddad,customer88@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10959,2026-05-16,Sara Mansouri,customer249@gmail.com,Agadir,Electronics,Wireless Headphones,1,349.0,Card,Shipped,349.0
+ORD-10906,2026-05-16,Youssef Berrada,customer231@gmail.com,Fes,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10162,2026-05-16,Sara Tazi,customer121@gmail.com,Rabat,Beauty,Perfume,3,319.0,Card,Delivered,957.0
+ORD-10064,2026-05-16,Sara Idrissi,customer367@gmail.com,Casablanca,Electronics,Wireless Headphones,3,349.0,Cash on Delivery,Delivered,1047.0
+ORD-10372,2026-05-16,Karim Idrissi,customer58@gmail.com,Rabat,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10495,2026-05-17,Karim Tazi,customer80@gmail.com,Tangier,Home,Coffee Maker,1,449.0,Card,Shipped,449.0
+ORD-11190,2026-05-18,Adam Alaoui,customer115@gmail.com,Fes,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-11042,2026-05-18,Youssef Berrada,customer374@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Shipped,149.0
+ORD-10424,2026-05-18,Youssef Tazi,customer56@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Card,Shipped,79.0
+ORD-11078,2026-05-18,Mehdi El Amrani,customer64@gmail.com,Oujda,Home,Bedding Set,3,299.0,Cash on Delivery,Delivered,897.0
+ORD-10164,2026-05-18,Karim Alaoui,customer41@gmail.com,Casablanca,Beauty,Hair Dryer,2,229.0,Card,Delivered,458.0
+ORD-10247,2026-05-18,Mehdi Tazi,customer105@gmail.com,Rabat,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-10623,2026-05-18,Salma Mansouri,customer32@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10274,2026-05-18,Youssef Berrada,customer409@gmail.com,Casablanca,Fashion,Sneakers,3,499.0,Cash on Delivery,Delivered,1497.0
+ORD-10571,2026-05-18,Yasmine Tazi,customer212@gmail.com,Oujda,Electronics,Smart Watch,1,599.0,Card,Shipped,599.0
+ORD-10971,2026-05-19,Adam Idrissi,customer296@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10928,2026-05-19,Salma El Amrani,customer23@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Card,Cancelled,499.0
+ORD-10463,2026-05-19,Nour Tazi,customer120@gmail.com,Casablanca,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-11184,2026-05-19,Sara El Amrani,customer327@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10731,2026-05-19,Omar El Amrani,customer34@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10776,2026-05-20,Yasmine Mansouri,customer135@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Shipped,149.0
+ORD-11058,2026-05-21,Salma Benali,customer31@gmail.com,Meknes,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10499,2026-05-21,Yasmine Alaoui,customer346@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10953,2026-05-22,Sara Mansouri,customer4@gmail.com,Oujda,Fashion,Backpack,2,199.0,Cash on Delivery,Cancelled,398.0
+ORD-10546,2026-05-22,Nour Haddad,customer110@gmail.com,Fes,Electronics,Smart Watch,3,599.0,Card,Delivered,1797.0
+ORD-10004,2026-05-23,Lina Mansouri,customer322@gmail.com,Marrakech,Beauty,Skincare Set,3,189.0,Cash on Delivery,Delivered,567.0
+ORD-10794,2026-05-23,Adam Haddad,customer251@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10237,2026-05-23,Yasmine Berrada,customer307@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10993,2026-05-23,Adam Mansouri,customer66@gmail.com,Tangier,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-11152,2026-05-23,Yasmine El Amrani,,Fes,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10472,2026-05-23,Salma El Amrani,customer320@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10620,2026-05-24,Omar Haddad,customer419@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10154,2026-05-24,Nour El Amrani,customer110@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10090,2026-05-24,Mehdi Berrada,customer390@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10632,2026-05-24,Lina Alaoui,customer241@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Bank Transfer,Cancelled,279.0
+ORD-10434,2026-05-24,Adam Alaoui,customer7@gmail.com,Tangier,Home,Desk Lamp,3,129.0,Card,Delivered,387.0
+ORD-10406,2026-05-24,Youssef Alaoui,customer7@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Bank Transfer,Delivered,229.0
+ORD-10353,2026-05-24,Karim Tazi,customer115@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Cash on Delivery,Returned,319.0
+ORD-11099,2026-05-24,Mehdi Idrissi,customer59@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Delivered,558.0
+ORD-10003,2026-05-25,Adam Tazi,customer310@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10139,2026-05-25,Sara Haddad,customer257@gmail.com,Agadir,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-10755,2026-05-25,Sara Alaoui,,Casablanca,Home,Bedding Set,1,299.0,Card,Returned,299.0
+ORD-10297,2026-05-25,Sara Alaoui,customer142@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11038,2026-05-25,Adam Alaoui,customer321@gmail.com,Tangier,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10081,2026-05-25,Youssef El Amrani,customer283@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10799,2026-05-26,Nour Tazi,customer131@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10284,2026-05-26,Youssef Haddad,customer143@gmail.com,Tangier,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10120,2026-05-26,Youssef Haddad,customer417@gmail.com,Fes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10029,2026-05-27,Youssef Mansouri,customer203@gmail.com,Casablanca,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10688,2026-05-27,Mehdi Berrada,customer257@gmail.com,Agadir,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10934,2026-05-27,Lina Alaoui,customer120@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-11091,2026-05-28,Salma Berrada,customer163@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Bank Transfer,Delivered,129.0
+ORD-10868,2026-05-28,Omar El Amrani,customer133@gmail.com,Meknes,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10185,2026-05-28,Lina Tazi,customer240@gmail.com,Tangier,Fashion,Hoodie,2,249.0,Cash on Delivery,Delivered,498.0
+ORD-10266,2026-05-28,Lina Idrissi,customer53@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-11183,2026-05-28,Yasmine Benali,customer227@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10218,2026-05-28,Yasmine El Amrani,customer214@gmail.com,Fes,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10046,2026-05-28,Nour Mansouri,customer108@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Shipped,199.0
+ORD-10922,2026-05-28,Salma Tazi,customer344@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10882,2026-05-29,Salma El Amrani,,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-11056,2026-05-29,Youssef Idrissi,customer215@gmail.com,Agadir,Beauty,Perfume,1,319.0,Cash on Delivery,Cancelled,319.0
+ORD-10213,2026-05-29,Omar Tazi,customer227@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Cash on Delivery,Returned,199.0
+ORD-10030,2026-05-29,Yasmine Berrada,customer319@gmail.com,Oujda,Beauty,Perfume,3,319.0,Bank Transfer,Cancelled,957.0
+ORD-10019,2026-05-29,Omar Haddad,customer143@gmail.com,Marrakech,Fashion,Sneakers,2,499.0,Card,Shipped,998.0
+ORD-10505,2026-05-30,Mehdi Tazi,customer134@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10791,2026-05-30,Nour Tazi,customer409@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10832,2026-05-30,Mehdi Tazi,customer121@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-10221,2026-05-31,Nour El Amrani,customer8@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10536,2026-05-31,Yasmine El Amrani,customer92@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10204,2026-05-31,Lina Berrada,customer363@gmail.com,Agadir,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10870,2026-05-31,Sara Mansouri,,Marrakech,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10113,2026-06-01,Nour Idrissi,customer327@gmail.com,Meknes,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10797,2026-06-01,Mehdi Mansouri,customer77@gmail.com,Oujda,Home,Bedding Set,1,299.0,Cash on Delivery,Cancelled,299.0
+ORD-10904,2026-06-01,Salma Idrissi,customer117@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Returned,79.0
+ORD-10915,2026-06-01,Sara Haddad,customer270@gmail.com,Rabat,Fashion,Sneakers,3,499.0,Cash on Delivery,Delivered,1497.0
+ORD-10646,2026-06-01,Karim El Amrani,customer57@gmail.com,Marrakech,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10334,2026-06-01,Sara Benali,customer275@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10484,2026-06-02,Yasmine Idrissi,customer206@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10611,2026-06-02,Yasmine Benali,customer197@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10072,2026-06-02,Youssef Mansouri,customer340@gmail.com,Marrakech,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10230,2026-06-02,Lina Idrissi,customer234@gmail.com,Agadir,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-10938,2026-06-02,Youssef Haddad,customer312@gmail.com,Fes,Fashion,Hoodie,1,249.0,Cash on Delivery,Cancelled,249.0
+ORD-10175,2026-06-02,Karim El Amrani,customer280@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Card,Delivered,258.0
+ORD-10709,2026-06-03,Yasmine Alaoui,customer79@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Bank Transfer,Delivered,299.0
+ORD-10069,2026-06-04,Sara Tazi,customer15@gmail.com,Agadir,Beauty,Hair Dryer,2,229.0,Card,Delivered,458.0
+ORD-10366,2026-06-04,Salma Berrada,customer23@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10276,2026-06-04,Sara Alaoui,customer405@gmail.com,Oujda,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-11101,2026-06-04,Sara Haddad,customer3@gmail.com,Meknes,Home,Storage Box,2,89.0,Card,Delivered,178.0
+ORD-10473,2026-06-04,Sara Idrissi,customer68@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-11074,2026-06-04,Adam Idrissi,customer21@gmail.com,Fes,Home,Bedding Set,2,299.0,Cash on Delivery,Delivered,598.0
+ORD-10053,2026-06-04,Mehdi Berrada,customer133@gmail.com,Tangier,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10108,2026-06-05,Youssef Tazi,customer113@gmail.com,Marrakech,Electronics,Phone Case,2,79.0,Cash on Delivery,Cancelled,158.0
+ORD-10123,2026-06-05,Nan,customer232@gmail.com,Agadir,Beauty,Skincare Set,2,189.0,Bank Transfer,Delivered,378.0
+ORD-10943,2026-06-06,Yasmine Idrissi,customer219@gmail.com,Fes,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Shipped,458.0
+ORD-10973,2026-06-06,Adam El Amrani,customer418@gmail.com,Meknes,Electronics,Phone Case,1,79.0,Cash on Delivery,Shipped,79.0
+ORD-10075,2026-06-06,Adam El Amrani,customer155@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10289,2026-06-06,Adam Berrada,customer318@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10518,2026-06-06,Sara Idrissi,customer113@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10972,2026-06-07,Adam El Amrani,customer267@gmail.com,Marrakech,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-10784,2026-06-07,Salma Alaoui,customer241@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10708,2026-06-07,Lina Berrada,customer22@gmail.com,Fes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10621,2026-06-07,Nour Idrissi,customer316@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10767,2026-06-08,Lina Benali,customer181@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-11100,2026-06-08,Sara Idrissi,customer4@gmail.com,Meknes,Electronics,Bluetooth Speaker,3,279.0,Cash on Delivery,Cancelled,837.0
+ORD-10643,2026-06-08,Salma Tazi,customer281@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10275,2026-06-09,Nour El Amrani,customer367@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-11145,2026-06-09,Adam Mansouri,,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Shipped,299.0
+ORD-11030,2026-06-10,Youssef El Amrani,customer23@gmail.com,Casablanca,Home,Storage Box,2,89.0,Card,Returned,178.0
+ORD-10281,2026-06-10,Mehdi Tazi,customer35@gmail.com,Rabat,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10443,2026-06-11,Lina Benali,customer50@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Bank Transfer,Delivered,558.0
+ORD-10728,2026-06-11,Adam Berrada,customer60@gmail.com,Rabat,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10650,2026-06-11,Mehdi Mansouri,customer53@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-11115,2026-06-11,Omar Tazi,customer363@gmail.com,Agadir,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10283,2026-06-11,Salma El Amrani,customer328@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10717,2026-06-12,Youssef Benali,customer214@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10234,2026-06-12,Sara El Amrani,customer373@gmail.com,Oujda,Fashion,Backpack,1,199.0,Cash on Delivery,Returned,199.0
+ORD-11119,2026-06-12,Omar Berrada,customer86@gmail.com,Fes,Fashion,Backpack,1,199.0,Bank Transfer,Delivered,199.0
+ORD-10562,2026-06-12,Omar Idrissi,customer339@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Cash on Delivery,Cancelled,129.0
+ORD-11017,2026-06-13,Mehdi El Amrani,customer167@gmail.com,Tangier,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10202,2026-06-13,Lina Idrissi,customer257@gmail.com,Casablanca,Home,Storage Box,2,89.0,Card,Delivered,178.0
+ORD-10251,2026-06-13,Yasmine Alaoui,customer212@gmail.com,Casablanca,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Delivered,698.0
+ORD-10184,2026-06-13,Salma Tazi,customer261@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Bank Transfer,Cancelled,449.0
+ORD-10182,2026-06-14,Youssef Benali,,Fes,Fashion,Backpack,1,199.0,Cash on Delivery,Returned,199.0
+ORD-10404,2026-06-14,Lina Benali,customer145@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Cancelled,449.0
+ORD-11161,2026-06-14,Nour Mansouri,customer306@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Cancelled,159.0
+ORD-10452,2026-06-14,Lina El Amrani,customer83@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10054,2026-06-14,Omar Mansouri,customer121@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-11090,2026-06-15,Nan,customer341@gmail.com,Oujda,Fashion,Sneakers,2,499.0,Bank Transfer,Delivered,998.0
+ORD-10179,2026-06-15,Karim El Amrani,customer348@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-11052,2026-06-15,Nour Mansouri,customer179@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10020,2026-06-15,Sara Haddad,customer49@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10405,2026-06-15,Youssef Tazi,customer361@gmail.com,Rabat,Fashion,Hoodie,2,249.0,Card,Shipped,498.0
+ORD-11007,2026-06-16,Yasmine Idrissi,customer360@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10628,2026-06-16,Mehdi Idrissi,customer182@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10555,2026-06-16,Karim Haddad,customer125@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10114,2026-06-16,Lina Tazi,customer313@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Cancelled,149.0
+ORD-10158,2026-06-16,Mehdi Haddad,customer189@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10875,2026-06-16,Karim Benali,customer44@gmail.com,Oujda,Electronics,Phone Case,2,79.0,Bank Transfer,Delivered,158.0
+ORD-10666,2026-06-16,Mehdi El Amrani,customer106@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-11151,2026-06-16,Adam Mansouri,customer364@gmail.com,Rabat,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11050,2026-06-17,Youssef Benali,,Rabat,Beauty,Skincare Set,1,189.0,Cash on Delivery,Returned,189.0
+ORD-10444,2026-06-17,Youssef Idrissi,customer54@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10419,2026-06-17,Yasmine Benali,customer207@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Returned,159.0
+ORD-10939,2026-06-17,Mehdi Benali,customer99@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Bank Transfer,Delivered,149.0
+ORD-10896,2026-06-18,Nour Idrissi,customer327@gmail.com,Meknes,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10607,2026-06-19,Lina Mansouri,,Agadir,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10343,2026-06-19,Sara Haddad,customer330@gmail.com,Fes,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10016,2026-06-19,Salma Mansouri,customer271@gmail.com,Fes,Fashion,Hoodie,1,249.0,Card,Cancelled,249.0
+ORD-10999,2026-06-19,Lina Mansouri,customer302@gmail.com,Fes,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10548,2026-06-20,Sara Haddad,customer376@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10802,2026-06-20,Karim Mansouri,customer345@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-11164,2026-06-20,Sara Berrada,,Meknes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10716,2026-06-20,Adam Berrada,customer211@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Bank Transfer,Delivered,449.0
+ORD-10700,2026-06-21,Yasmine El Amrani,customer348@gmail.com,Agadir,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10448,2026-06-21,Nour Benali,customer145@gmail.com,Tangier,Electronics,Bluetooth Speaker,3,279.0,Card,Delivered,837.0
+ORD-10365,2026-06-21,Sara Berrada,customer251@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11009,2026-06-21,Adam Benali,customer174@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10295,2026-06-21,Adam Idrissi,customer85@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-11014,2026-06-21,Adam Idrissi,customer94@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10577,2026-06-22,Karim Alaoui,customer267@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Cancelled,319.0
+ORD-10892,2026-06-22,Salma Haddad,customer99@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Cash on Delivery,Cancelled,189.0
+ORD-10678,2026-06-22,Nan,customer303@gmail.com,Agadir,Fashion,Hoodie,1,249.0,Cash on Delivery,Shipped,249.0
+ORD-10711,2026-06-22,Omar Tazi,customer298@gmail.com,Agadir,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-11194,2026-06-23,Karim Alaoui,customer178@gmail.com,Oujda,Electronics,Smart Watch,1,599.0,Bank Transfer,Shipped,599.0
+ORD-10010,2026-06-23,Youssef El Amrani,customer261@gmail.com,Agadir,Home,Bedding Set,2,299.0,Cash on Delivery,Delivered,598.0
+ORD-11073,2026-06-23,Youssef El Amrani,customer394@gmail.com,Marrakech,Electronics,Wireless Headphones,3,349.0,Bank Transfer,Delivered,1047.0
+ORD-10996,2026-06-23,Sara Idrissi,customer14@gmail.com,Oujda,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10994,2026-06-24,Sara Berrada,customer43@gmail.com,Meknes,Home,Storage Box,1,89.0,Cash on Delivery,Cancelled,89.0
+ORD-11163,2026-06-25,Sara Benali,customer71@gmail.com,Agadir,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11146,2026-06-25,Mehdi Mansouri,customer353@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10746,2026-06-25,Adam El Amrani,customer315@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Bank Transfer,Shipped,199.0
+ORD-10350,2026-06-25,Salma Tazi,customer368@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Delivered,558.0
+ORD-10655,2026-06-25,Yasmine Idrissi,customer339@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10487,2026-06-25,Yasmine Benali,customer47@gmail.com,Agadir,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10506,2026-06-25,Karim Haddad,customer296@gmail.com,Agadir,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10605,2026-06-26,Lina Mansouri,customer398@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10647,2026-06-26,Nour Idrissi,customer355@gmail.com,Meknes,Beauty,Skincare Set,1,189.0,Cash on Delivery,Cancelled,189.0
+ORD-10930,2026-06-27,Adam Alaoui,,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10560,2026-06-27,Lina Berrada,customer319@gmail.com,Tangier,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10288,2026-06-28,Salma Idrissi,customer217@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10538,2026-06-28,Yasmine Haddad,,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10876,2026-06-28,Salma Alaoui,customer411@gmail.com,Rabat,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10926,2026-06-28,Karim Alaoui,customer25@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-11139,2026-06-28,Omar Haddad,customer9@gmail.com,Fes,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10028,2026-06-29,Karim Alaoui,customer318@gmail.com,Casablanca,Beauty,Skincare Set,3,189.0,Cash on Delivery,Delivered,567.0
+ORD-10806,2026-06-29,Lina Haddad,customer45@gmail.com,Rabat,Fashion,Sunglasses,2,149.0,Cash on Delivery,Shipped,298.0
+ORD-10294,2026-06-29,Nour Tazi,customer419@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Cash on Delivery,Delivered,398.0
+ORD-10304,2026-06-29,Nour Benali,customer336@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Cancelled,199.0
+ORD-10788,2026-06-29,Mehdi Benali,customer169@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-10916,2026-06-29,Omar Mansouri,customer331@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10228,2026-06-30,Karim Benali,customer32@gmail.com,Fes,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-10982,2026-06-30,Karim Idrissi,customer77@gmail.com,Marrakech,Electronics,Wireless Headphones,3,349.0,Card,Delivered,1047.0
+ORD-10330,2026-06-30,Nour Benali,customer23@gmail.com,Meknes,Beauty,Skincare Set,3,189.0,Cash on Delivery,Delivered,567.0
+ORD-10056,2026-06-30,Sara Alaoui,customer392@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Shipped,159.0
+ORD-10878,2026-06-30,Karim Alaoui,customer233@gmail.com,Rabat,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Shipped,458.0
+ORD-10991,2026-07-01,Nour Berrada,customer72@gmail.com,Agadir,Fashion,Backpack,1,199.0,Cash on Delivery,Cancelled,199.0
+ORD-10307,2026-07-02,Youssef Idrissi,customer46@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10131,2026-07-02,Omar Tazi,customer285@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10761,2026-07-02,Youssef Mansouri,customer402@gmail.com,Meknes,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10654,2026-07-02,Omar Tazi,customer274@gmail.com,Fes,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10033,2026-07-03,Adam Haddad,customer352@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11083,2026-07-03,Sara Idrissi,customer103@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10754,2026-07-03,Youssef Benali,customer77@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10455,2026-07-03,Nour Benali,customer100@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10157,2026-07-03,Youssef Berrada,customer313@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10112,2026-07-03,Sara Tazi,customer47@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Card,Returned,189.0
+ORD-10329,2026-07-03,Nour Benali,customer106@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-11128,2026-07-03,Adam Berrada,customer314@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-11002,2026-07-04,Adam Haddad,customer348@gmail.com,Marrakech,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10133,2026-07-04,Nour Tazi,,Casablanca,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10130,2026-07-06,Sara Alaoui,customer148@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-11188,2026-07-06,Mehdi Tazi,customer183@gmail.com,Marrakech,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Delivered,458.0
+ORD-10979,2026-07-06,Salma Berrada,customer357@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-11028,2026-07-06,Sara Benali,customer55@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10705,2026-07-06,Sara Idrissi,customer72@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Shipped,159.0
+ORD-10078,2026-07-06,Salma El Amrani,customer416@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10125,2026-07-06,Salma Benali,customer65@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10436,2026-07-07,Salma Benali,customer194@gmail.com,Casablanca,Beauty,Hair Dryer,3,229.0,Card,Delivered,687.0
+ORD-10115,2026-07-07,Yasmine Alaoui,customer156@gmail.com,Oujda,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10921,2026-07-08,Mehdi Idrissi,customer176@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10707,2026-07-08,Nour Idrissi,customer90@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10569,2026-07-08,Salma Haddad,customer71@gmail.com,Rabat,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10977,2026-07-08,Mehdi Tazi,customer388@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10287,2026-07-08,Salma Tazi,customer61@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10128,2026-07-09,Salma Berrada,customer35@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10929,2026-07-10,Youssef Idrissi,customer220@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10534,2026-07-10,Adam Haddad,customer165@gmail.com,Tangier,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Delivered,458.0
+ORD-10265,2026-07-11,Yasmine Mansouri,customer228@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10676,2026-07-11,Karim Alaoui,customer144@gmail.com,Casablanca,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10423,2026-07-11,Salma Idrissi,customer55@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10596,2026-07-11,Sara Alaoui,customer171@gmail.com,Rabat,Electronics,Smart Watch,2,599.0,Cash on Delivery,Returned,1198.0
+ORD-10227,2026-07-11,Lina Haddad,customer391@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Cancelled,299.0
+ORD-11160,2026-07-12,Youssef Alaoui,customer243@gmail.com,Meknes,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10241,2026-07-12,Lina Berrada,customer124@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10259,2026-07-13,Nour Alaoui,customer92@gmail.com,Meknes,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10984,2026-07-13,Nour Berrada,customer189@gmail.com,Casablanca,Electronics,Phone Case,2,79.0,Card,Delivered,158.0
+ORD-11155,2026-07-13,Nour Mansouri,customer98@gmail.com,Casablanca,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-11117,2026-07-13,Karim Mansouri,customer85@gmail.com,Tangier,Home,Bedding Set,1,299.0,Bank Transfer,Shipped,299.0
+ORD-10965,2026-07-14,Youssef El Amrani,customer267@gmail.com,Fes,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10697,2026-07-14,Mehdi El Amrani,customer274@gmail.com,Rabat,Electronics,Bluetooth Speaker,3,279.0,Bank Transfer,Delivered,837.0
+ORD-10785,2026-07-14,Yasmine Berrada,customer183@gmail.com,Oujda,Beauty,Skincare Set,3,189.0,Cash on Delivery,Cancelled,567.0
+ORD-10980,2026-07-14,Yasmine Tazi,customer372@gmail.com,Fes,Fashion,Hoodie,2,249.0,Card,Delivered,498.0
+ORD-10269,2026-07-15,Omar Tazi,customer129@gmail.com,Meknes,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10687,2026-07-15,Youssef Haddad,customer165@gmail.com,Rabat,Electronics,Phone Case,2,79.0,Card,Delivered,158.0
+ORD-10547,2026-07-15,Salma El Amrani,customer136@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10914,2026-07-15,Karim Haddad,customer258@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Cancelled,229.0
+ORD-10467,2026-07-16,Salma Haddad,customer40@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10454,2026-07-16,Omar Haddad,customer372@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Bank Transfer,Delivered,189.0
+ORD-10519,2026-07-16,Nour Idrissi,customer97@gmail.com,Fes,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10664,2026-07-17,Mehdi Haddad,customer298@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10530,2026-07-17,Lina Tazi,customer413@gmail.com,Fes,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10719,2026-07-17,Omar Haddad,customer66@gmail.com,Fes,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10393,2026-07-17,Salma El Amrani,customer103@gmail.com,Rabat,Beauty,Perfume,1,319.0,Bank Transfer,Shipped,319.0
+ORD-11187,2026-07-17,Adam El Amrani,customer350@gmail.com,Tangier,Home,Bedding Set,1,299.0,Bank Transfer,Shipped,299.0
+ORD-10966,2026-07-18,Lina Berrada,customer87@gmail.com,Fes,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-11047,2026-07-18,Youssef Alaoui,customer279@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10136,2026-07-18,Mehdi Berrada,customer213@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10493,2026-07-19,Omar El Amrani,customer244@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Card,Shipped,79.0
+ORD-10624,2026-07-19,Adam Benali,customer145@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Card,Shipped,349.0
+ORD-10489,2026-07-19,Omar Mansouri,customer175@gmail.com,Meknes,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10849,2026-07-19,Omar El Amrani,customer147@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10192,2026-07-20,Nour Berrada,customer126@gmail.com,Tangier,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-11180,2026-07-20,Nan,customer67@gmail.com,Marrakech,Beauty,Makeup Kit,3,159.0,Cash on Delivery,Delivered,477.0
+ORD-10895,2026-07-21,Lina Tazi,customer256@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10955,2026-07-21,Mehdi El Amrani,customer258@gmail.com,Meknes,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10268,2026-07-22,Nour Mansouri,customer138@gmail.com,Agadir,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10952,2026-07-22,Omar Benali,customer326@gmail.com,Agadir,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11134,2026-07-22,Adam Berrada,customer116@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Returned,149.0
+ORD-10671,2026-07-22,Mehdi Alaoui,customer54@gmail.com,Tangier,Home,Storage Box,1,89.0,Bank Transfer,Cancelled,89.0
+ORD-10766,2026-07-22,Mehdi Berrada,customer378@gmail.com,Rabat,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Shipped,558.0
+ORD-10322,2026-07-22,Mehdi El Amrani,customer189@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10899,2026-07-23,Mehdi Berrada,customer222@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10701,2026-07-23,Yasmine Haddad,customer299@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10600,2026-07-23,Yasmine Mansouri,customer290@gmail.com,Tangier,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10986,2026-07-23,Mehdi Idrissi,customer153@gmail.com,Agadir,Home,Desk Lamp,2,129.0,Card,Delivered,258.0
+ORD-11199,2026-07-24,Yasmine Haddad,customer119@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10674,2026-07-25,Youssef Benali,customer242@gmail.com,Marrakech,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10824,2026-07-25,Lina Tazi,customer16@gmail.com,Rabat,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Returned,318.0
+ORD-10342,2026-07-25,Karim Haddad,customer332@gmail.com,Casablanca,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10995,2026-07-26,Youssef Tazi,customer289@gmail.com,Marrakech,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-11170,2026-07-27,Omar Alaoui,customer79@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10191,2026-07-27,Yasmine Mansouri,customer334@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-10084,2026-07-27,Nour Idrissi,customer140@gmail.com,Agadir,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10239,2026-07-27,Lina Haddad,customer212@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Shipped,89.0
+ORD-10244,2026-07-27,Lina Haddad,customer246@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Bank Transfer,Delivered,349.0
+ORD-10879,2026-07-27,Yasmine Berrada,customer265@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10598,2026-07-27,Karim Alaoui,,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10657,2026-07-28,Nour Berrada,customer274@gmail.com,Oujda,Fashion,Sunglasses,1,149.0,Cash on Delivery,Shipped,149.0
+ORD-11110,2026-07-28,Youssef Idrissi,customer52@gmail.com,Agadir,Electronics,Phone Case,2,79.0,Card,Cancelled,158.0
+ORD-10039,2026-07-28,Omar Idrissi,customer20@gmail.com,Fes,Beauty,Hair Dryer,1,229.0,Card,Shipped,229.0
+ORD-11171,2026-07-28,Lina Berrada,customer201@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10457,2026-07-29,Adam Berrada,customer237@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-11195,2026-07-29,Yasmine Benali,customer19@gmail.com,Agadir,Electronics,Phone Case,3,79.0,Card,Delivered,237.0
+ORD-10742,2026-07-29,Adam Alaoui,customer339@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10672,2026-07-29,Omar Benali,customer121@gmail.com,Tangier,Fashion,Hoodie,2,249.0,Cash on Delivery,Delivered,498.0
+ORD-10129,2026-07-29,Salma Alaoui,customer301@gmail.com,Oujda,Beauty,Skincare Set,2,189.0,Cash on Delivery,Delivered,378.0
+ORD-10957,2026-07-29,Omar Mansouri,customer33@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10474,2026-07-29,Karim Alaoui,customer402@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10340,2026-07-29,Adam Benali,customer22@gmail.com,Meknes,Fashion,Sunglasses,2,149.0,Card,Delivered,298.0
+ORD-10098,2026-07-30,Nan,customer52@gmail.com,Fes,Fashion,Sunglasses,3,149.0,Card,Delivered,447.0
+ORD-10919,2026-07-30,Omar Haddad,customer253@gmail.com,Rabat,Fashion,Backpack,2,199.0,Cash on Delivery,Delivered,398.0
+ORD-11127,2026-07-30,Mehdi Benali,customer411@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10781,2026-07-30,Adam Idrissi,customer73@gmail.com,Casablanca,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10615,2026-07-31,Nour Tazi,customer310@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Shipped,279.0
+ORD-11067,2026-07-31,Sara Haddad,customer139@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Shipped,159.0
+ORD-10025,2026-08-01,Nour Idrissi,customer357@gmail.com,Oujda,Beauty,Perfume,3,319.0,Bank Transfer,Shipped,957.0
+ORD-10599,2026-08-01,Mehdi El Amrani,customer322@gmail.com,Agadir,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10568,2026-08-01,Youssef Idrissi,customer124@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10983,2026-08-02,Karim El Amrani,customer335@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10823,2026-08-03,Lina Idrissi,customer404@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10243,2026-08-03,Youssef Alaoui,customer138@gmail.com,Rabat,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-11088,2026-08-03,Adam Mansouri,customer85@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Bank Transfer,Cancelled,499.0
+ORD-11129,2026-08-03,Omar Tazi,customer317@gmail.com,Casablanca,Beauty,Makeup Kit,2,159.0,Card,Returned,318.0
+ORD-10933,2026-08-03,Adam Berrada,customer35@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10985,2026-08-04,Youssef Alaoui,customer301@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Cash on Delivery,Cancelled,79.0
+ORD-10501,2026-08-04,Sara Tazi,customer187@gmail.com,Fes,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10651,2026-08-04,Yasmine Alaoui,,Rabat,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10122,2026-08-04,Youssef Tazi,customer9@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Shipped,599.0
+ORD-10770,2026-08-04,Mehdi El Amrani,customer134@gmail.com,Casablanca,Fashion,Sunglasses,2,149.0,Cash on Delivery,Delivered,298.0
+ORD-10002,2026-08-05,Yasmine El Amrani,customer358@gmail.com,Rabat,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10841,2026-08-05,Yasmine Benali,customer281@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10254,2026-08-06,Sara El Amrani,customer55@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10729,2026-08-06,Sara Haddad,customer36@gmail.com,Fes,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10315,2026-08-06,Nour Haddad,customer21@gmail.com,Meknes,Beauty,Skincare Set,1,189.0,Bank Transfer,Delivered,189.0
+ORD-10478,2026-08-07,Yasmine Benali,customer267@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10236,2026-08-07,Omar Alaoui,customer415@gmail.com,Marrakech,Home,Coffee Maker,3,449.0,Cash on Delivery,Delivered,1347.0
+ORD-10445,2026-08-07,Mehdi Tazi,customer20@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-10371,2026-08-07,Omar Benali,customer199@gmail.com,Agadir,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10155,2026-08-07,Nour Benali,customer260@gmail.com,Tangier,Fashion,Hoodie,3,249.0,Cash on Delivery,Delivered,747.0
+ORD-10310,2026-08-08,Sara Tazi,customer220@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10107,2026-08-08,Nour Alaoui,customer338@gmail.com,Rabat,Beauty,Perfume,1,319.0,Card,Returned,319.0
+ORD-10821,2026-08-08,Salma Benali,customer104@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10818,2026-08-08,Lina Benali,customer362@gmail.com,Casablanca,Electronics,Bluetooth Speaker,2,279.0,Bank Transfer,Shipped,558.0
+ORD-10161,2026-08-08,Nan,customer224@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Bank Transfer,Delivered,258.0
+ORD-10858,2026-08-09,Yasmine El Amrani,customer379@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-11048,2026-08-09,Nour Benali,,Fes,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10121,2026-08-09,Salma Mansouri,customer409@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Returned,499.0
+ORD-10282,2026-08-10,Salma Haddad,customer265@gmail.com,Casablanca,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10311,2026-08-10,Karim Mansouri,customer399@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-11131,2026-08-10,Nour Alaoui,customer57@gmail.com,Casablanca,Home,Desk Lamp,3,129.0,Card,Shipped,387.0
+ORD-10079,2026-08-10,Karim Haddad,customer398@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10640,2026-08-10,Mehdi Mansouri,customer75@gmail.com,Agadir,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10735,2026-08-10,Adam El Amrani,customer156@gmail.com,Marrakech,Beauty,Skincare Set,3,189.0,Card,Delivered,567.0
+ORD-11070,2026-08-11,Nour Alaoui,customer183@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-10048,2026-08-12,Karim Tazi,,Tangier,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10415,2026-08-12,Adam Benali,customer222@gmail.com,Marrakech,Electronics,Smart Watch,3,599.0,Card,Delivered,1797.0
+ORD-10256,2026-08-12,Youssef Mansouri,customer351@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Card,Returned,159.0
+ORD-10826,2026-08-13,Lina Mansouri,customer215@gmail.com,Rabat,Fashion,Sneakers,3,499.0,Cash on Delivery,Returned,1497.0
+ORD-10710,2026-08-13,Sara El Amrani,customer252@gmail.com,Meknes,Beauty,Skincare Set,1,189.0,Cash on Delivery,Cancelled,189.0
+ORD-10549,2026-08-13,Karim Benali,customer305@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Card,Cancelled,229.0
+ORD-10812,2026-08-14,Youssef Tazi,customer309@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10190,2026-08-14,Omar El Amrani,customer304@gmail.com,Meknes,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10097,2026-08-14,Sara Idrissi,customer340@gmail.com,Tangier,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10059,2026-08-14,Omar Idrissi,customer70@gmail.com,Fes,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10635,2026-08-15,Omar Mansouri,customer130@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10074,2026-08-15,Salma Haddad,customer111@gmail.com,Tangier,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10787,2026-08-15,Karim Haddad,customer299@gmail.com,Oujda,Fashion,Hoodie,2,249.0,Card,Shipped,498.0
+ORD-10614,2026-08-15,Adam Tazi,customer233@gmail.com,Agadir,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-11061,2026-08-15,Salma Alaoui,customer76@gmail.com,Rabat,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10940,2026-08-16,Youssef Haddad,customer260@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-11182,2026-08-16,Youssef Benali,customer90@gmail.com,Tangier,Beauty,Perfume,2,319.0,Card,Returned,638.0
+ORD-11148,2026-08-16,Yasmine Tazi,customer243@gmail.com,Marrakech,Fashion,Backpack,2,199.0,Cash on Delivery,Delivered,398.0
+ORD-10586,2026-08-16,Mehdi Berrada,customer256@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10665,2026-08-18,Yasmine Alaoui,customer92@gmail.com,Meknes,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10174,2026-08-18,Salma Berrada,customer355@gmail.com,Agadir,Beauty,Makeup Kit,2,159.0,Bank Transfer,Delivered,318.0
+ORD-10183,2026-08-18,Adam Tazi,customer364@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Cash on Delivery,Returned,378.0
+ORD-10421,2026-08-18,Nan,customer367@gmail.com,Marrakech,Home,Desk Lamp,2,129.0,Cash on Delivery,Shipped,258.0
+ORD-10203,2026-08-19,Lina El Amrani,customer168@gmail.com,Meknes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10865,2026-08-19,Adam Haddad,customer47@gmail.com,Tangier,Electronics,Smart Watch,2,599.0,Cash on Delivery,Delivered,1198.0
+ORD-10874,2026-08-19,Adam Alaoui,customer171@gmail.com,Agadir,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10007,2026-08-19,Lina Haddad,customer351@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10931,2026-08-19,Sara Mansouri,customer393@gmail.com,Marrakech,Home,Storage Box,1,89.0,Bank Transfer,Cancelled,89.0
+ORD-10085,2026-08-20,Karim Mansouri,customer14@gmail.com,Casablanca,Electronics,Wireless Headphones,2,349.0,Bank Transfer,Delivered,698.0
+ORD-10981,2026-08-20,Salma Alaoui,customer50@gmail.com,Rabat,Fashion,Sunglasses,3,149.0,Cash on Delivery,Delivered,447.0
+ORD-10042,2026-08-20,Karim Mansouri,customer20@gmail.com,Casablanca,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10222,2026-08-21,Sara Idrissi,customer264@gmail.com,Rabat,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10109,2026-08-21,Nour Berrada,customer18@gmail.com,Agadir,Fashion,Sneakers,2,499.0,Cash on Delivery,Delivered,998.0
+ORD-11193,2026-08-21,Yasmine El Amrani,customer105@gmail.com,Agadir,Beauty,Perfume,1,319.0,Cash on Delivery,Cancelled,319.0
+ORD-11063,2026-08-21,Yasmine Mansouri,customer57@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11040,2026-08-22,Nour Haddad,customer298@gmail.com,Marrakech,Home,Coffee Maker,2,449.0,Cash on Delivery,Delivered,898.0
+ORD-10540,2026-08-22,Omar Haddad,customer266@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Shipped,258.0
+ORD-10891,2026-08-23,Adam El Amrani,,Oujda,Fashion,Backpack,1,199.0,Bank Transfer,Delivered,199.0
+ORD-11076,2026-08-23,Omar Berrada,customer49@gmail.com,Rabat,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-11044,2026-08-23,Yasmine Benali,customer194@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10905,2026-08-23,Mehdi Berrada,customer175@gmail.com,Tangier,Beauty,Hair Dryer,1,229.0,Card,Shipped,229.0
+ORD-11196,2026-08-24,Youssef Alaoui,customer29@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Shipped,299.0
+ORD-10773,2026-08-25,Nour El Amrani,customer46@gmail.com,Oujda,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10014,2026-08-25,Lina Alaoui,customer307@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10176,2026-08-25,Sara El Amrani,customer354@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10211,2026-08-25,Mehdi Tazi,customer246@gmail.com,Rabat,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10429,2026-08-25,Adam El Amrani,customer364@gmail.com,Marrakech,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10235,2026-08-26,Sara Idrissi,customer118@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10394,2026-08-26,Omar Berrada,customer171@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10696,2026-08-27,Adam El Amrani,customer226@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10792,2026-08-27,Sara Benali,customer11@gmail.com,Fes,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10680,2026-08-27,Mehdi Alaoui,customer218@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10460,2026-08-27,Sara Haddad,customer396@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10173,2026-08-27,Adam Mansouri,customer64@gmail.com,Tangier,Home,Storage Box,2,89.0,Card,Delivered,178.0
+ORD-10224,2026-08-27,Yasmine Mansouri,customer335@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-11118,2026-08-27,Nour Tazi,customer319@gmail.com,Casablanca,Beauty,Makeup Kit,2,159.0,Card,Delivered,318.0
+ORD-10726,2026-08-27,Omar El Amrani,,Oujda,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-11136,2026-08-28,Mehdi Benali,customer175@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10317,2026-08-28,Youssef El Amrani,customer275@gmail.com,Rabat,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10675,2026-08-28,Salma Idrissi,customer192@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10730,2026-08-29,Omar Idrissi,customer225@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10759,2026-08-29,Sara Haddad,customer217@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10712,2026-08-29,Adam Alaoui,customer133@gmail.com,Casablanca,Home,Bedding Set,3,299.0,Card,Shipped,897.0
+ORD-10316,2026-08-29,Sara Idrissi,customer360@gmail.com,Rabat,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-11032,2026-08-30,Salma Mansouri,customer24@gmail.com,Oujda,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10736,2026-08-30,Mehdi Berrada,customer259@gmail.com,Casablanca,Electronics,Phone Case,2,79.0,Card,Delivered,158.0
+ORD-10885,2026-08-31,Adam Mansouri,customer215@gmail.com,Rabat,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-11008,2026-08-31,Lina Haddad,customer90@gmail.com,Casablanca,Electronics,Phone Case,3,79.0,Cash on Delivery,Delivered,237.0
+ORD-10012,2026-08-31,Lina Mansouri,customer394@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10556,2026-08-31,Adam Tazi,customer98@gmail.com,Rabat,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10661,2026-08-31,Omar Benali,customer59@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Cash on Delivery,Shipped,79.0
+ORD-10756,2026-09-01,Yasmine Berrada,customer401@gmail.com,Casablanca,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10602,2026-09-01,Karim Benali,customer401@gmail.com,Tangier,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10738,2026-09-01,Nour El Amrani,customer252@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-11001,2026-09-01,Yasmine El Amrani,customer337@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10214,2026-09-01,Lina Mansouri,customer71@gmail.com,Casablanca,Fashion,Hoodie,2,249.0,Cash on Delivery,Delivered,498.0
+ORD-10376,2026-09-01,Youssef El Amrani,customer154@gmail.com,Oujda,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10804,2026-09-01,Adam Idrissi,customer412@gmail.com,Rabat,Beauty,Perfume,1,319.0,Card,Returned,319.0
+ORD-10630,2026-09-01,Omar Berrada,customer354@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10470,2026-09-01,Karim El Amrani,customer29@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10431,2026-09-01,Yasmine Idrissi,customer75@gmail.com,Casablanca,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-11138,2026-09-03,Nour Idrissi,customer85@gmail.com,Marrakech,Beauty,Hair Dryer,2,229.0,Bank Transfer,Delivered,458.0
+ORD-10058,2026-09-03,Sara El Amrani,customer240@gmail.com,Meknes,Electronics,Phone Case,1,79.0,Bank Transfer,Delivered,79.0
+ORD-10877,2026-09-03,Yasmine Mansouri,customer196@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10061,2026-09-03,Yasmine Tazi,customer115@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-11035,2026-09-03,Nour Benali,customer88@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10511,2026-09-04,Omar Berrada,customer281@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10377,2026-09-04,Omar Haddad,customer227@gmail.com,Casablanca,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-10390,2026-09-04,Nour El Amrani,customer349@gmail.com,Fes,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10462,2026-09-05,Karim El Amrani,customer377@gmail.com,Tangier,Fashion,Hoodie,1,249.0,Bank Transfer,Delivered,249.0
+ORD-10894,2026-09-05,Salma Berrada,customer108@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10359,2026-09-05,Karim Haddad,customer84@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Cash on Delivery,Shipped,378.0
+ORD-10492,2026-09-06,Adam Alaoui,customer359@gmail.com,Fes,Fashion,Hoodie,2,249.0,Card,Delivered,498.0
+ORD-11064,2026-09-06,Sara Berrada,customer284@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-11072,2026-09-07,Mehdi Alaoui,customer149@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Shipped,599.0
+ORD-11097,2026-09-07,Omar Benali,customer413@gmail.com,Fes,Beauty,Perfume,1,319.0,Card,Cancelled,319.0
+ORD-10246,2026-09-07,Sara Berrada,customer274@gmail.com,Marrakech,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10233,2026-09-08,Sara Idrissi,customer42@gmail.com,Marrakech,Beauty,Perfume,3,319.0,Cash on Delivery,Delivered,957.0
+ORD-10050,2026-09-08,Sara Berrada,customer205@gmail.com,Casablanca,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10041,2026-09-08,Lina Idrissi,customer348@gmail.com,Oujda,Home,Desk Lamp,3,129.0,Cash on Delivery,Delivered,387.0
+ORD-11133,2026-09-09,Karim Idrissi,customer327@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Card,Shipped,189.0
+ORD-10013,2026-09-09,Nour El Amrani,customer260@gmail.com,Meknes,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Returned,229.0
+ORD-10741,2026-09-09,Karim Alaoui,customer392@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10422,2026-09-10,Adam Tazi,customer325@gmail.com,Oujda,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10488,2026-09-10,Karim Haddad,customer233@gmail.com,Meknes,Home,Storage Box,3,89.0,Cash on Delivery,Delivered,267.0
+ORD-10127,2026-09-10,Adam Berrada,customer205@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10206,2026-09-10,Karim Haddad,customer370@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10656,2026-09-10,Mehdi Haddad,customer72@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Cancelled,279.0
+ORD-10713,2026-09-10,Salma Alaoui,customer140@gmail.com,Rabat,Home,Bedding Set,2,299.0,Cash on Delivery,Delivered,598.0
+ORD-11147,2026-09-11,Salma Alaoui,customer342@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Cancelled,599.0
+ORD-10319,2026-09-11,Salma Benali,customer7@gmail.com,Marrakech,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10088,2026-09-11,Nour Idrissi,customer417@gmail.com,Tangier,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-11060,2026-09-12,Sara Alaoui,customer357@gmail.com,Oujda,Fashion,Sneakers,3,499.0,Card,Delivered,1497.0
+ORD-11057,2026-09-12,Sara Haddad,customer360@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10644,2026-09-12,Mehdi Tazi,customer113@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10369,2026-09-12,Lina El Amrani,customer62@gmail.com,Meknes,Electronics,Phone Case,2,79.0,Card,Delivered,158.0
+ORD-10910,2026-09-12,Lina El Amrani,customer17@gmail.com,Fes,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10172,2026-09-12,Lina Berrada,customer130@gmail.com,Casablanca,Electronics,Bluetooth Speaker,3,279.0,Cash on Delivery,Delivered,837.0
+ORD-10863,2026-09-12,Mehdi Benali,customer181@gmail.com,Oujda,Electronics,Wireless Headphones,2,349.0,Card,Shipped,698.0
+ORD-10733,2026-09-13,Sara Berrada,customer262@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10001,2026-09-13,Lina Alaoui,customer288@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10209,2026-09-14,Sara Tazi,customer89@gmail.com,Rabat,Fashion,Backpack,3,199.0,Cash on Delivery,Delivered,597.0
+ORD-10835,2026-09-14,Salma Berrada,customer110@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10401,2026-09-14,Adam Alaoui,customer193@gmail.com,Fes,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10049,2026-09-14,Yasmine Haddad,customer244@gmail.com,Marrakech,Home,Coffee Maker,2,449.0,Cash on Delivery,Delivered,898.0
+ORD-10814,2026-09-14,Omar Berrada,customer67@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10765,2026-09-15,Mehdi Tazi,customer416@gmail.com,Tangier,Home,Coffee Maker,2,449.0,Card,Delivered,898.0
+ORD-10805,2026-09-15,Youssef Alaoui,customer108@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10601,2026-09-15,Adam Benali,customer77@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10111,2026-09-15,Mehdi Mansouri,customer383@gmail.com,Fes,Home,Coffee Maker,1,449.0,Cash on Delivery,Shipped,449.0
+ORD-10106,2026-09-15,Nour Haddad,customer197@gmail.com,Fes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10597,2026-09-15,Nour Benali,customer158@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10024,2026-09-15,Youssef Idrissi,customer31@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10159,2026-09-16,Lina Idrissi,customer83@gmail.com,Tangier,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10612,2026-09-16,Youssef Benali,customer387@gmail.com,Tangier,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10689,2026-09-16,Omar Haddad,customer235@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-10277,2026-09-16,Adam El Amrani,customer332@gmail.com,Marrakech,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Delivered,698.0
+ORD-10475,2026-09-16,Lina Alaoui,customer397@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Cancelled,79.0
+ORD-10917,2026-09-16,Salma Idrissi,customer128@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Shipped,299.0
+ORD-10954,2026-09-17,Lina Idrissi,customer336@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10248,2026-09-17,Karim Idrissi,customer152@gmail.com,Casablanca,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10105,2026-09-17,Salma Benali,customer227@gmail.com,Meknes,Electronics,Phone Case,2,79.0,Bank Transfer,Delivered,158.0
+ORD-10989,2026-09-17,Salma Benali,customer288@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10015,2026-09-17,Karim Benali,customer44@gmail.com,Tangier,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10724,2026-09-17,Karim Haddad,customer259@gmail.com,Agadir,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10212,2026-09-18,Sara Idrissi,customer420@gmail.com,Rabat,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10558,2026-09-19,Omar Benali,customer379@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Bank Transfer,Delivered,199.0
+ORD-10638,2026-09-19,Sara Haddad,customer339@gmail.com,Rabat,Fashion,Sunglasses,2,149.0,Cash on Delivery,Delivered,298.0
+ORD-10260,2026-09-19,Sara Benali,customer154@gmail.com,Casablanca,Fashion,Hoodie,2,249.0,Card,Delivered,498.0
+ORD-10483,2026-09-20,Omar El Amrani,customer242@gmail.com,Meknes,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-11132,2026-09-20,Sara Mansouri,,Casablanca,Home,Storage Box,1,89.0,Card,Shipped,89.0
+ORD-10134,2026-09-20,Yasmine Benali,customer383@gmail.com,Agadir,Beauty,Skincare Set,1,189.0,Card,Delivered,189.0
+ORD-10744,2026-09-20,Lina Idrissi,customer137@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10104,2026-09-20,Youssef Berrada,customer327@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10691,2026-09-20,Lina El Amrani,customer243@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Card,Returned,499.0
+ORD-10070,2026-09-20,Nour Mansouri,customer285@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Bank Transfer,Delivered,229.0
+ORD-11011,2026-09-21,Mehdi Alaoui,customer183@gmail.com,Casablanca,Home,Desk Lamp,3,129.0,Cash on Delivery,Cancelled,387.0
+ORD-10715,2026-09-21,Nour Mansouri,customer351@gmail.com,Marrakech,Fashion,Backpack,2,199.0,Card,Shipped,398.0
+ORD-10859,2026-09-22,Lina Mansouri,,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Shipped,79.0
+ORD-10590,2026-09-22,Nan,customer234@gmail.com,Tangier,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-11198,2026-09-22,Omar Berrada,customer61@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Bank Transfer,Delivered,149.0
+ORD-10685,2026-09-22,Adam Alaoui,customer57@gmail.com,Rabat,Home,Desk Lamp,1,129.0,Cash on Delivery,Cancelled,129.0
+ORD-10851,2026-09-22,Sara Tazi,customer133@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-11086,2026-09-22,Yasmine Idrissi,customer139@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10595,2026-09-22,Youssef Mansouri,customer100@gmail.com,Casablanca,Beauty,Makeup Kit,2,159.0,Card,Cancelled,318.0
+ORD-10471,2026-09-23,Nour Benali,customer111@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Bank Transfer,Delivered,378.0
+ORD-10550,2026-09-23,Adam Tazi,customer419@gmail.com,Rabat,Beauty,Skincare Set,2,189.0,Bank Transfer,Cancelled,378.0
+ORD-10653,2026-09-23,Mehdi Benali,customer291@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Bank Transfer,Returned,599.0
+ORD-10427,2026-09-23,Youssef Mansouri,customer204@gmail.com,Oujda,Home,Bedding Set,1,299.0,Bank Transfer,Delivered,299.0
+ORD-10102,2026-09-23,Yasmine Alaoui,customer167@gmail.com,Tangier,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10091,2026-09-23,Omar Alaoui,customer323@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10290,2026-09-24,Lina Berrada,customer210@gmail.com,Marrakech,Electronics,Phone Case,1,79.0,Card,Shipped,79.0
+ORD-11000,2026-09-24,Yasmine El Amrani,customer163@gmail.com,Meknes,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10836,2026-09-24,Sara Berrada,customer353@gmail.com,Meknes,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10335,2026-09-24,Omar El Amrani,customer414@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Cash on Delivery,Shipped,319.0
+ORD-10226,2026-09-24,Salma Berrada,customer79@gmail.com,Rabat,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10165,2026-09-26,Nour Benali,customer25@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10884,2026-09-26,Youssef Benali,customer175@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Returned,79.0
+ORD-10740,2026-09-27,Sara Tazi,customer393@gmail.com,Oujda,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10513,2026-09-27,Yasmine Tazi,customer167@gmail.com,Fes,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10866,2026-09-28,Yasmine Mansouri,customer253@gmail.com,Meknes,Fashion,Hoodie,3,249.0,Cash on Delivery,Returned,747.0
+ORD-10848,2026-09-28,Adam Idrissi,customer93@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Cash on Delivery,Cancelled,189.0
+ORD-11024,2026-09-29,Yasmine Mansouri,customer57@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10148,2026-09-29,Yasmine Berrada,customer415@gmail.com,Agadir,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10027,2026-09-29,Salma Benali,customer305@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Cash on Delivery,Delivered,229.0
+ORD-10432,2026-09-30,Salma Alaoui,customer354@gmail.com,Tangier,Home,Coffee Maker,3,449.0,Card,Delivered,1347.0
+ORD-10301,2026-09-30,Sara Haddad,customer254@gmail.com,Casablanca,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-11039,2026-09-30,Lina Benali,customer370@gmail.com,Tangier,Fashion,Backpack,1,199.0,Card,Returned,199.0
+ORD-10604,2026-09-30,Youssef Benali,customer228@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Cash on Delivery,Shipped,449.0
+ORD-10523,2026-09-30,Omar Berrada,customer93@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10793,2026-09-30,Salma Benali,customer153@gmail.com,Agadir,Beauty,Perfume,1,319.0,Card,Returned,319.0
+ORD-10552,2026-10-01,Yasmine Idrissi,,Tangier,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10333,2026-10-01,Omar Haddad,customer70@gmail.com,Tangier,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10037,2026-10-01,Omar Tazi,customer400@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10481,2026-10-01,Adam Idrissi,customer377@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10083,2026-10-02,Salma Mansouri,customer73@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10089,2026-10-02,Sara Alaoui,customer337@gmail.com,Fes,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10544,2026-10-02,Adam Haddad,customer289@gmail.com,Agadir,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10100,2026-10-02,Lina Idrissi,customer163@gmail.com,Marrakech,Beauty,Skincare Set,2,189.0,Cash on Delivery,Shipped,378.0
+ORD-10387,2026-10-02,Youssef Alaoui,customer413@gmail.com,Fes,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-11079,2026-10-03,Salma Berrada,customer188@gmail.com,Agadir,Home,Storage Box,1,89.0,Cash on Delivery,Shipped,89.0
+ORD-10610,2026-10-03,Karim Haddad,customer88@gmail.com,Casablanca,Home,Coffee Maker,3,449.0,Cash on Delivery,Shipped,1347.0
+ORD-11096,2026-10-03,Karim El Amrani,customer278@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10581,2026-10-03,Salma Berrada,customer303@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-11085,2026-10-04,Yasmine Idrissi,customer32@gmail.com,Meknes,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10588,2026-10-04,Youssef Alaoui,customer95@gmail.com,Casablanca,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-11015,2026-10-04,Sara Alaoui,customer184@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10815,2026-10-04,Mehdi Mansouri,customer121@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Card,Cancelled,378.0
+ORD-10867,2026-10-04,Sara Benali,customer143@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Cash on Delivery,Shipped,499.0
+ORD-10962,2026-10-05,Nour Haddad,customer189@gmail.com,Rabat,Fashion,Sneakers,1,499.0,Cash on Delivery,Shipped,499.0
+ORD-10512,2026-10-05,Sara Mansouri,customer118@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10018,2026-10-05,Karim Haddad,customer4@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10092,2026-10-05,Omar Haddad,customer59@gmail.com,Agadir,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11023,2026-10-05,Lina Mansouri,customer359@gmail.com,Marrakech,Fashion,Sneakers,2,499.0,Card,Delivered,998.0
+ORD-11124,2026-10-05,Adam Haddad,customer101@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10458,2026-10-05,Nour El Amrani,customer276@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10589,2026-10-06,Karim Mansouri,customer170@gmail.com,Meknes,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-11143,2026-10-06,Youssef Benali,customer28@gmail.com,Fes,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Returned,349.0
+ORD-10722,2026-10-06,Nour Alaoui,customer387@gmail.com,Casablanca,Beauty,Skincare Set,2,189.0,Card,Delivered,378.0
+ORD-11092,2026-10-06,Mehdi El Amrani,customer325@gmail.com,Rabat,Beauty,Perfume,1,319.0,Bank Transfer,Delivered,319.0
+ORD-11125,2026-10-06,Salma Tazi,customer303@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10360,2026-10-07,Omar Benali,customer176@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-11162,2026-10-07,Salma Idrissi,customer284@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10774,2026-10-07,Mehdi Berrada,customer61@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10476,2026-10-07,Sara Haddad,customer411@gmail.com,Agadir,Beauty,Perfume,2,319.0,Cash on Delivery,Delivered,638.0
+ORD-10864,2026-10-07,Yasmine Benali,customer237@gmail.com,Rabat,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-11157,2026-10-08,Nour El Amrani,customer156@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-11006,2026-10-08,Lina El Amrani,customer246@gmail.com,Agadir,Beauty,Skincare Set,3,189.0,Cash on Delivery,Delivered,567.0
+ORD-10881,2026-10-08,Yasmine Alaoui,customer66@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10559,2026-10-08,Omar Mansouri,customer231@gmail.com,Agadir,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10649,2026-10-08,Youssef Idrissi,customer92@gmail.com,Marrakech,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10779,2026-10-08,Karim Alaoui,customer3@gmail.com,Casablanca,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10296,2026-10-08,Karim El Amrani,customer166@gmail.com,Oujda,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10855,2026-10-08,Lina Haddad,customer401@gmail.com,Oujda,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-11126,2026-10-09,Yasmine Berrada,customer146@gmail.com,Casablanca,Home,Desk Lamp,1,129.0,Bank Transfer,Shipped,129.0
+ORD-10642,2026-10-09,Omar Mansouri,customer336@gmail.com,Marrakech,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10834,2026-10-09,Adam Berrada,customer51@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10145,2026-10-09,Mehdi Berrada,customer387@gmail.com,Agadir,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-11149,2026-10-09,Karim Mansouri,customer117@gmail.com,Agadir,Fashion,Sunglasses,1,149.0,Card,Shipped,149.0
+ORD-10609,2026-10-10,Karim Benali,customer106@gmail.com,Agadir,Fashion,Hoodie,1,249.0,Cash on Delivery,Delivered,249.0
+ORD-10231,2026-10-10,Youssef Benali,customer24@gmail.com,Rabat,Home,Desk Lamp,1,129.0,Cash on Delivery,Shipped,129.0
+ORD-10124,2026-10-10,Yasmine Berrada,customer206@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Card,Returned,279.0
+ORD-11041,2026-10-10,Sara Tazi,customer76@gmail.com,Meknes,Beauty,Hair Dryer,1,229.0,Card,Delivered,229.0
+ORD-10150,2026-10-10,Adam Tazi,customer145@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10005,2026-10-11,Nour Benali,,Fes,Fashion,Sneakers,1,499.0,Card,Delivered,499.0
+ORD-10036,2026-10-11,Salma Idrissi,customer66@gmail.com,Casablanca,Fashion,Sneakers,2,499.0,Card,Delivered,998.0
+ORD-10828,2026-10-12,Sara Haddad,customer155@gmail.com,Casablanca,Beauty,Perfume,2,319.0,Cash on Delivery,Shipped,638.0
+ORD-10667,2026-10-12,Yasmine El Amrani,customer368@gmail.com,Agadir,Beauty,Makeup Kit,1,159.0,Bank Transfer,Delivered,159.0
+ORD-10426,2026-10-13,Salma El Amrani,customer375@gmail.com,Tangier,Beauty,Makeup Kit,3,159.0,Card,Shipped,477.0
+ORD-10503,2026-10-14,Salma Berrada,customer413@gmail.com,Casablanca,Beauty,Hair Dryer,1,229.0,Card,Returned,229.0
+ORD-11022,2026-10-14,Yasmine Mansouri,customer99@gmail.com,Meknes,Fashion,Hoodie,1,249.0,Card,Delivered,249.0
+ORD-10491,2026-10-14,Mehdi Benali,,Casablanca,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Shipped,318.0
+ORD-10920,2026-10-15,Adam Idrissi,customer231@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10557,2026-10-16,Mehdi El Amrani,customer226@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10395,2026-10-16,Salma El Amrani,customer251@gmail.com,Tangier,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10780,2026-10-17,Lina Alaoui,customer298@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10811,2026-10-18,Adam Berrada,customer358@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10516,2026-10-18,Salma Tazi,customer147@gmail.com,Agadir,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-11140,2026-10-18,Nour Benali,,Casablanca,Electronics,Phone Case,1,79.0,Card,Delivered,79.0
+ORD-10903,2026-10-19,Adam Idrissi,customer208@gmail.com,Fes,Home,Desk Lamp,2,129.0,Cash on Delivery,Delivered,258.0
+ORD-11003,2026-10-20,Lina Mansouri,customer142@gmail.com,Oujda,Fashion,Sunglasses,3,149.0,Cash on Delivery,Shipped,447.0
+ORD-10374,2026-10-20,Karim Idrissi,customer20@gmail.com,Rabat,Beauty,Skincare Set,1,189.0,Cash on Delivery,Delivered,189.0
+ORD-10361,2026-10-21,Mehdi Alaoui,customer221@gmail.com,Meknes,Electronics,Wireless Headphones,1,349.0,Card,Returned,349.0
+ORD-10564,2026-10-21,Salma Haddad,customer257@gmail.com,Oujda,Home,Bedding Set,2,299.0,Cash on Delivery,Delivered,598.0
+ORD-10034,2026-10-21,Omar Idrissi,customer142@gmail.com,Casablanca,Beauty,Perfume,2,319.0,Card,Shipped,638.0
+ORD-10357,2026-10-22,Omar Tazi,customer132@gmail.com,Tangier,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10388,2026-10-22,Mehdi Mansouri,customer133@gmail.com,Meknes,Beauty,Perfume,1,319.0,Card,Delivered,319.0
+ORD-10047,2026-10-22,Lina Berrada,customer407@gmail.com,Meknes,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10578,2026-10-22,Yasmine Idrissi,customer265@gmail.com,Tangier,Electronics,Smart Watch,1,599.0,Bank Transfer,Delivered,599.0
+ORD-10363,2026-10-22,Sara Berrada,customer79@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10303,2026-10-23,Mehdi Berrada,customer1@gmail.com,Oujda,Beauty,Skincare Set,1,189.0,Card,Shipped,189.0
+ORD-10094,2026-10-24,Salma Benali,customer142@gmail.com,Tangier,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10739,2026-10-24,Mehdi Berrada,customer244@gmail.com,Agadir,Beauty,Makeup Kit,2,159.0,Card,Delivered,318.0
+ORD-10827,2026-10-24,Nour El Amrani,customer359@gmail.com,Rabat,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-11036,2026-10-25,Nour El Amrani,customer139@gmail.com,Fes,Home,Desk Lamp,1,129.0,Card,Cancelled,129.0
+ORD-10591,2026-10-25,Sara Benali,customer389@gmail.com,Rabat,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Delivered,698.0
+ORD-10219,2026-10-25,Nour Alaoui,customer5@gmail.com,Casablanca,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-10178,2026-10-25,Mehdi Alaoui,customer65@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10344,2026-10-26,Lina Berrada,customer177@gmail.com,Meknes,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-10066,2026-10-26,Adam Alaoui,customer216@gmail.com,Fes,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-11107,2026-10-27,Salma Haddad,customer335@gmail.com,Fes,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10201,2026-10-27,Karim Benali,customer66@gmail.com,Oujda,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-11153,2026-10-28,Sara Tazi,,Tangier,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10842,2026-10-28,Adam Idrissi,customer244@gmail.com,Fes,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10839,2026-10-28,Salma Benali,customer191@gmail.com,Rabat,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10942,2026-10-29,Adam Idrissi,customer194@gmail.com,Casablanca,Fashion,Backpack,2,199.0,Card,Delivered,398.0
+ORD-10152,2026-10-30,Adam Mansouri,customer336@gmail.com,Marrakech,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10528,2026-10-30,Yasmine Berrada,customer353@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10323,2026-10-30,Yasmine Haddad,customer24@gmail.com,Agadir,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-10641,2026-10-30,Lina Alaoui,customer50@gmail.com,Meknes,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-11169,2026-10-30,Salma Mansouri,customer322@gmail.com,Rabat,Beauty,Hair Dryer,1,229.0,Bank Transfer,Delivered,229.0
+ORD-11080,2026-10-31,Mehdi Mansouri,customer350@gmail.com,Casablanca,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10968,2026-10-31,Nour Berrada,customer344@gmail.com,Casablanca,Home,Bedding Set,2,299.0,Card,Delivered,598.0
+ORD-10803,2026-10-31,Mehdi Berrada,customer355@gmail.com,Rabat,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-11005,2026-10-31,Salma Alaoui,customer44@gmail.com,Tangier,Electronics,Wireless Headphones,2,349.0,Cash on Delivery,Cancelled,698.0
+ORD-11102,2026-10-31,Lina Tazi,customer172@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10529,2026-10-31,Karim Tazi,customer389@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10714,2026-10-31,Omar Haddad,customer393@gmail.com,Marrakech,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10668,2026-10-31,Youssef Benali,customer272@gmail.com,Oujda,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10060,2026-11-01,Adam Idrissi,customer143@gmail.com,Tangier,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10732,2026-11-01,Mehdi Mansouri,customer392@gmail.com,Marrakech,Fashion,Sunglasses,1,149.0,Cash on Delivery,Shipped,149.0
+ORD-10526,2026-11-01,Lina Benali,customer130@gmail.com,Agadir,Home,Coffee Maker,1,449.0,Card,Delivered,449.0
+ORD-10585,2026-11-02,Mehdi Mansouri,customer321@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Cash on Delivery,Delivered,319.0
+ORD-10451,2026-11-02,Lina Benali,customer157@gmail.com,Casablanca,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10023,2026-11-02,Omar Alaoui,customer334@gmail.com,Oujda,Electronics,Phone Case,2,79.0,Cash on Delivery,Shipped,158.0
+ORD-10263,2026-11-02,Sara Idrissi,customer96@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-11066,2026-11-02,Lina Benali,customer419@gmail.com,Marrakech,Electronics,Smart Watch,1,599.0,Cash on Delivery,Shipped,599.0
+ORD-10498,2026-11-02,Lina Tazi,customer202@gmail.com,Fes,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10576,2026-11-02,Youssef Idrissi,customer208@gmail.com,Tangier,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Shipped,159.0
+ORD-10420,2026-11-03,Nour Haddad,customer336@gmail.com,Marrakech,Electronics,Wireless Headphones,2,349.0,Bank Transfer,Returned,698.0
+ORD-10861,2026-11-03,Salma Alaoui,customer312@gmail.com,Agadir,Fashion,Sunglasses,3,149.0,Bank Transfer,Delivered,447.0
+ORD-11181,2026-11-03,Salma Haddad,customer50@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10437,2026-11-03,Nan,customer239@gmail.com,Marrakech,Home,Coffee Maker,1,449.0,Card,Shipped,449.0
+ORD-10721,2026-11-04,Omar Alaoui,customer407@gmail.com,Marrakech,Electronics,Phone Case,2,79.0,Cash on Delivery,Delivered,158.0
+ORD-11142,2026-11-04,Salma Mansouri,customer272@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10490,2026-11-04,Karim Berrada,customer395@gmail.com,Casablanca,Home,Storage Box,1,89.0,Card,Returned,89.0
+ORD-10692,2026-11-04,Youssef Tazi,customer211@gmail.com,Agadir,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10469,2026-11-04,Sara Alaoui,customer125@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10408,2026-11-05,Salma Alaoui,customer149@gmail.com,Rabat,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10679,2026-11-05,Adam Idrissi,customer297@gmail.com,Casablanca,Electronics,Phone Case,2,79.0,Bank Transfer,Delivered,158.0
+ORD-10347,2026-11-05,Sara Tazi,customer89@gmail.com,Casablanca,Electronics,Smart Watch,1,599.0,Cash on Delivery,Returned,599.0
+ORD-10763,2026-11-05,Adam Benali,customer274@gmail.com,Fes,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10753,2026-11-05,Omar Haddad,customer212@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Card,Shipped,159.0
+ORD-10285,2026-11-06,Adam Tazi,customer101@gmail.com,Rabat,Electronics,Wireless Headphones,2,349.0,Card,Delivered,698.0
+ORD-10318,2026-11-06,Youssef Alaoui,customer126@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Card,Delivered,279.0
+ORD-10381,2026-11-06,Lina Tazi,customer177@gmail.com,Casablanca,Beauty,Hair Dryer,3,229.0,Cash on Delivery,Delivered,687.0
+ORD-10180,2026-11-06,Sara Tazi,customer333@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Bank Transfer,Delivered,189.0
+ORD-10935,2026-11-07,Youssef Benali,customer31@gmail.com,Casablanca,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-11108,2026-11-07,Nour Benali,customer74@gmail.com,Marrakech,Fashion,Sunglasses,2,149.0,Cash on Delivery,Delivered,298.0
+ORD-10080,2026-11-07,Nan,customer313@gmail.com,Oujda,Beauty,Perfume,2,319.0,Card,Returned,638.0
+ORD-10925,2026-11-09,Yasmine Haddad,customer227@gmail.com,Marrakech,Home,Coffee Maker,1,449.0,Cash on Delivery,Delivered,449.0
+ORD-10948,2026-11-09,Adam Alaoui,customer334@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10693,2026-11-09,Lina Berrada,customer235@gmail.com,Rabat,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-10382,2026-11-09,Karim Haddad,customer114@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10639,2026-11-10,Omar Alaoui,customer86@gmail.com,Agadir,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10570,2026-11-10,Salma El Amrani,customer163@gmail.com,Casablanca,Fashion,Sunglasses,3,149.0,Cash on Delivery,Returned,447.0
+ORD-10964,2026-11-10,Karim Benali,customer179@gmail.com,Rabat,Home,Bedding Set,1,299.0,Bank Transfer,Delivered,299.0
+ORD-10762,2026-11-10,Karim Alaoui,customer379@gmail.com,Marrakech,Home,Storage Box,1,89.0,Bank Transfer,Returned,89.0
+ORD-10775,2026-11-10,Sara Haddad,customer308@gmail.com,Casablanca,Home,Storage Box,2,89.0,Cash on Delivery,Delivered,178.0
+ORD-10339,2026-11-11,Omar Mansouri,customer417@gmail.com,Casablanca,Beauty,Perfume,1,319.0,Bank Transfer,Cancelled,319.0
+ORD-10292,2026-11-11,Mehdi Benali,customer294@gmail.com,Casablanca,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10670,2026-11-11,Yasmine Alaoui,customer331@gmail.com,Rabat,Beauty,Makeup Kit,1,159.0,Card,Delivered,159.0
+ORD-10447,2026-11-12,Yasmine Benali,customer388@gmail.com,Tangier,Home,Desk Lamp,1,129.0,Card,Delivered,129.0
+ORD-10682,2026-11-13,Mehdi Alaoui,customer233@gmail.com,Agadir,Electronics,Wireless Headphones,1,349.0,Card,Delivered,349.0
+ORD-10648,2026-11-13,Yasmine Idrissi,customer199@gmail.com,Rabat,Home,Storage Box,1,89.0,Card,Delivered,89.0
+ORD-10450,2026-11-13,Adam Alaoui,customer284@gmail.com,Fes,Fashion,Backpack,1,199.0,Card,Cancelled,199.0
+ORD-10514,2026-11-13,Lina El Amrani,customer303@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Cancelled,299.0
+ORD-10683,2026-11-13,Mehdi Alaoui,customer322@gmail.com,Casablanca,Beauty,Hair Dryer,2,229.0,Cash on Delivery,Delivered,458.0
+ORD-11082,2026-11-13,Omar Tazi,customer239@gmail.com,Agadir,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-10273,2026-11-13,Sara Tazi,customer59@gmail.com,Meknes,Fashion,Backpack,1,199.0,Card,Shipped,199.0
+ORD-10194,2026-11-13,Adam Idrissi,customer67@gmail.com,Tangier,Fashion,Backpack,2,199.0,Cash on Delivery,Delivered,398.0
+ORD-11053,2026-11-13,Omar Alaoui,customer77@gmail.com,Tangier,Beauty,Perfume,3,319.0,Card,Shipped,957.0
+ORD-10199,2026-11-14,Sara El Amrani,customer136@gmail.com,Tangier,Beauty,Perfume,1,319.0,Cash on Delivery,Shipped,319.0
+ORD-10750,2026-11-14,Lina El Amrani,customer10@gmail.com,Marrakech,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10336,2026-11-14,Omar Haddad,customer183@gmail.com,Rabat,Electronics,Smart Watch,2,599.0,Card,Delivered,1198.0
+ORD-10852,2026-11-14,Karim Haddad,customer253@gmail.com,Agadir,Electronics,Wireless Headphones,1,349.0,Cash on Delivery,Delivered,349.0
+ORD-10502,2026-11-14,Omar Mansouri,customer412@gmail.com,Casablanca,Fashion,Hoodie,3,249.0,Card,Delivered,747.0
+ORD-10998,2026-11-14,Nour Alaoui,customer51@gmail.com,Rabat,Home,Storage Box,1,89.0,Bank Transfer,Shipped,89.0
+ORD-10465,2026-11-15,Sara Idrissi,customer188@gmail.com,Marrakech,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10063,2026-11-16,Salma Benali,customer399@gmail.com,Tangier,Fashion,Sunglasses,1,149.0,Bank Transfer,Delivered,149.0
+ORD-10207,2026-11-16,Karim Benali,customer98@gmail.com,Casablanca,Beauty,Hair Dryer,2,229.0,Card,Delivered,458.0
+ORD-10796,2026-11-16,Salma Berrada,customer270@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10608,2026-11-16,Lina Tazi,customer396@gmail.com,Rabat,Fashion,Backpack,1,199.0,Card,Delivered,199.0
+ORD-10354,2026-11-16,Salma Alaoui,customer360@gmail.com,Meknes,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10860,2026-11-16,Mehdi Mansouri,customer126@gmail.com,Marrakech,Home,Storage Box,1,89.0,Card,Returned,89.0
+ORD-10416,2026-11-16,Karim Alaoui,customer6@gmail.com,Marrakech,Home,Bedding Set,1,299.0,Card,Shipped,299.0
+ORD-10403,2026-11-17,Yasmine Mansouri,customer216@gmail.com,Marrakech,Electronics,Bluetooth Speaker,1,279.0,Cash on Delivery,Delivered,279.0
+ORD-10958,2026-11-17,Yasmine Mansouri,customer385@gmail.com,Oujda,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10045,2026-11-17,Nour El Amrani,customer99@gmail.com,Rabat,Home,Storage Box,1,89.0,Bank Transfer,Delivered,89.0
+ORD-10946,2026-11-18,Sara Tazi,customer197@gmail.com,Agadir,Home,Bedding Set,1,299.0,Cash on Delivery,Delivered,299.0
+ORD-10324,2026-11-18,Lina Idrissi,customer115@gmail.com,Rabat,Fashion,Hoodie,3,249.0,Card,Shipped,747.0
+ORD-10011,2026-11-18,Sara Benali,customer198@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Bank Transfer,Shipped,599.0
+ORD-10440,2026-11-18,Adam Tazi,customer185@gmail.com,Casablanca,Beauty,Skincare Set,1,189.0,Bank Transfer,Cancelled,189.0
+ORD-11197,2026-11-20,Lina Berrada,customer27@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Card,Delivered,149.0
+ORD-10913,2026-11-20,Youssef El Amrani,customer106@gmail.com,Rabat,Fashion,Sunglasses,1,149.0,Cash on Delivery,Delivered,149.0
+ORD-10850,2026-11-20,Salma Alaoui,customer315@gmail.com,Oujda,Electronics,Smart Watch,1,599.0,Card,Delivered,599.0
+ORD-10893,2026-11-20,Yasmine Haddad,customer275@gmail.com,Casablanca,Home,Bedding Set,3,299.0,Card,Delivered,897.0
+ORD-10593,2026-11-20,Lina Benali,customer248@gmail.com,Tangier,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10554,2026-11-21,Sara El Amrani,customer391@gmail.com,Casablanca,Electronics,Phone Case,1,79.0,Cash on Delivery,Delivered,79.0
+ORD-10140,2026-11-21,Nan,customer236@gmail.com,Meknes,Home,Desk Lamp,1,129.0,Cash on Delivery,Delivered,129.0
+ORD-10771,2026-11-22,Salma Idrissi,,Meknes,Home,Storage Box,1,89.0,Cash on Delivery,Delivered,89.0
+ORD-10264,2026-11-23,Omar Mansouri,customer79@gmail.com,Rabat,Electronics,Bluetooth Speaker,2,279.0,Cash on Delivery,Delivered,558.0
+ORD-11081,2026-11-23,Salma Benali,customer149@gmail.com,Rabat,Electronics,Smart Watch,1,599.0,Cash on Delivery,Delivered,599.0
+ORD-11087,2026-11-23,Mehdi Idrissi,customer269@gmail.com,Casablanca,Fashion,Sneakers,1,499.0,Cash on Delivery,Delivered,499.0
+ORD-10346,2026-11-24,Salma Benali,customer127@gmail.com,Marrakech,Beauty,Perfume,2,319.0,Card,Returned,638.0
+ORD-10144,2026-11-24,Salma Haddad,customer53@gmail.com,Casablanca,Home,Storage Box,2,89.0,Card,Shipped,178.0
+ORD-10355,2026-11-24,Karim Haddad,,Agadir,Electronics,Smart Watch,1,599.0,Bank Transfer,Cancelled,599.0
+ORD-10160,2026-11-25,Nan,customer365@gmail.com,Fes,Fashion,Backpack,1,199.0,Cash on Delivery,Delivered,199.0
+ORD-10690,2026-11-25,Salma Mansouri,customer58@gmail.com,Marrakech,Fashion,Backpack,3,199.0,Cash on Delivery,Delivered,597.0
+ORD-11116,2026-11-25,Youssef Mansouri,customer89@gmail.com,Casablanca,Beauty,Makeup Kit,1,159.0,Cash on Delivery,Delivered,159.0
+ORD-10510,2026-11-25,Yasmine El Amrani,customer373@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Card,Delivered,299.0
+ORD-11055,2026-11-25,Salma Idrissi,customer181@gmail.com,Rabat,Home,Coffee Maker,1,449.0,Card,Returned,449.0
+ORD-11168,2026-11-26,Karim Alaoui,customer360@gmail.com,Casablanca,Beauty,Perfume,2,319.0,Card,Delivered,638.0
+ORD-10400,2026-11-26,Sara Alaoui,customer117@gmail.com,Casablanca,Home,Bedding Set,1,299.0,Bank Transfer,Delivered,299.0
+ORD-10809,2026-11-26,Karim Mansouri,customer19@gmail.com,Agadir,Beauty,Makeup Kit,2,159.0,Cash on Delivery,Delivered,318.0
+ORD-10819,2026-11-26,Karim Benali,customer288@gmail.com,Casablanca,Beauty,Skincare Set,3,189.0,Card,Shipped,567.0

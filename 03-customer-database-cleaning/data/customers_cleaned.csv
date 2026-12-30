@@ -1,0 +1,2001 @@
+customer_id,full_name,email,phone,city,signup_date,total_orders,total_spent_mad,email_valid
+CUST-6884,Lina Benali,lina.benali89@gmail.com,0649466359,Rabat,2025-01-01,11,8314.0,True
+CUST-5805,Hamza Chraibi,hamza.chraibi28@gmail.com,0644437827,Casablanca,2025-01-01,6,5814.0,True
+CUST-6536,Fatima Haddad,fatima.haddad14@gmail.com,0611482787,Oujda,2025-01-02,10,8287.0,True
+CUST-6057,Omar El Amrani,omar.elamrani36@gmail.com,0613795131,Casablanca,2025-01-02,10,12494.0,True
+CUST-6414,Youssef Alaoui,youssef.alaoui12@gmail.com,0648296887,Casablanca,2025-01-02,11,12868.0,True
+CUST-6240,Omar Tazi,omar.tazi52@gmail.com,0613947843,Marrakech,2025-01-02,0,3188.0,True
+CUST-6869,Sara Benali,sara.benali57@gmail.com,0605650099,Marrakech,2025-01-03,0,2257.0,True
+CUST-6833,Nour Fassi,nour.fassi31@gmail.com,0608737857,Agadir,2025-01-03,9,13980.0,True
+CUST-5577,Youssef Tazi,youssef.tazi86@gmail.com,0640267647,Meknes,2025-01-03,9,528.0,True
+CUST-5025,Yasmine Benali,yasmine.benali89@gmail.com,,Casablanca,2025-01-03,15,12450.0,True
+CUST-5984,Salma Fassi,salma.fassi31@gmail.com,0647092680,Casablanca,2025-01-04,11,3644.0,True
+CUST-5731,Nour Berrada,nour.berrada16@gmail.com,0663887529,Kenitra,2025-01-05,20,5582.0,True
+CUST-6253,Hamza Mansouri,hamza.mansouri83@gmail.com,0672344210,Tetouan,2025-01-05,13,3473.0,True
+CUST-6173,Salma Alaoui,salma.alaoui53@gmail.com,0625746331,Meknes,2025-01-06,6,4882.0,True
+CUST-6491,Sara Berrada,sara.berrada29@gmail.com,0640957810,Fes,2025-01-06,18,10912.0,True
+CUST-6620,Karim Fassi,karim.fassi58@gmail.com,0618956197,Casablanca,2025-01-07,2,736.0,True
+CUST-5585,Omar Mansouri,,0634589651,Casablanca,2025-01-07,14,3675.0,False
+CUST-6014,Lina Fassi,lina.fassi5@gmail.com,0651029325,Tangier,2025-01-07,3,9226.0,True
+CUST-6546,Adam Alaoui,adam.alaoui82@gmail.com,0648126242,Agadir,2025-01-07,6,4694.0,True
+CUST-6521,Khadija Benali,khadija.benali15@gmail.com,0632535226,Agadir,2025-01-07,3,8001.0,True
+CUST-6997,Youssef Mansouri,youssef.mansouri70@gmail.com,0694570695,Marrakech,2025-01-08,13,7991.0,True
+CUST-5690,Mehdi Alaoui,mehdi.alaoui82@gmail.com,0652583459,Rabat,2025-01-09,24,4175.0,True
+CUST-5757,Hamza Tazi,hamza.tazi85@gmail.com,0675055629,Rabat,2025-01-09,12,2901.0,True
+CUST-5462,Youssef Benali,youssef.benali4@gmail.com,,Casablanca,2025-01-09,3,2666.0,True
+CUST-6730,Fatima Alaoui,fatima.alaoui25@gmail.com,0607524480,Fes,2025-01-09,10,9013.0,True
+CUST-6355,Anas Benali,,0690605430,Casablanca,2025-01-10,21,14954.0,False
+CUST-5406,Hamza Tazi,hamza.tazi17@gmail.com,0661462099,Casablanca,2025-01-10,6,6368.0,True
+CUST-6175,Anas Idrissi,anas.idrissi7@gmail.com,0664663165,Marrakech,2025-01-10,24,7486.0,True
+CUST-6561,Mehdi Benali,mehdi.benali27@gmail.com,0664981865,Rabat,2025-01-10,16,10732.0,True
+CUST-5675,Karim Chraibi,karim.chraibi75@gmail.com,0696583095,Marrakech,2025-01-10,6,3954.0,True
+CUST-5372,Hamza Mansouri,hamza.mansouri4@gmail.com,0631689179,Casablanca,2025-01-10,4,6008.0,True
+CUST-5693,Khadija Tazi,khadija.tazi88@gmail.com,0620608634,Rabat,2025-01-11,16,2420.0,True
+CUST-5283,Adam Alaoui,adam.alaoui80@gmail.com,0672468335,Casablanca,2025-01-11,16,14375.0,True
+CUST-6712,Khadija Fassi,khadija.fassi3@gmail.com,0686183561,Casablanca,2025-01-11,15,4029.0,True
+CUST-6694,Meryem Mansouri,meryem.mansouri57@gmail.com,0627307571,Casablanca,2025-01-11,17,13975.0,True
+CUST-5874,Sara Benali,,0620450028,Fes,2025-01-11,16,8842.0,False
+CUST-5643,Omar Tazi,omar.tazi69@gmail.com,0649974134,Casablanca,2025-01-13,19,8101.0,True
+CUST-6757,Lina Chraibi,lina.chraibi2@gmail.com,0645449761,Marrakech,2025-01-14,5,3694.0,True
+CUST-6685,Anas Mansouri,anas.mansouri3@gmail.com,0677792664,Marrakech,2025-01-15,1,1692.0,True
+CUST-5131,Yasmine Mansouri,yasmine.mansouri39@gmail.com,0636346081,Meknes,2025-01-15,11,4658.0,True
+CUST-5125,Sara Berrada,sara.berrada74@gmail.com,0691227913,Agadir,2025-01-15,6,3791.0,True
+CUST-6549,Anas Alaoui,anas.alaoui91@gmail.com,0664423996,Agadir,2025-01-15,16,13795.0,True
+CUST-6471,Sara Mansouri,sara.mansouri96@gmail.com,0654941138,Rabat,2025-01-16,22,7239.0,True
+CUST-5925,Karim Fassi,karim.fassi75@gmail.com,0658541477,Agadir,2025-01-16,4,10450.0,True
+CUST-6912,Yasmine Mansouri,,0660321213,Rabat,2025-01-16,15,10253.0,False
+CUST-5376,Anas Idrissi,anas.idrissi34@gmail.com,,Agadir,2025-01-17,6,11450.0,True
+CUST-6994,Fatima Alaoui,,0650903151,Fes,2025-01-17,18,3860.0,False
+CUST-6127,Salma El Amrani,salma.elamrani53@gmail.com,0689681833,Casablanca,2025-01-17,22,4028.0,True
+CUST-6327,Fatima Fassi,fatima.fassi93@gmail.com,0615883354,Meknes,2025-01-17,15,4481.0,True
+CUST-5591,Sara Fassi,sara.fassi86@gmail.com,0620197218,Tangier,2025-01-18,2,1892.0,True
+CUST-6534,Mehdi Idrissi,mehdi.idrissi40@gmail.com,0643400923,Casablanca,2025-01-19,1,12619.0,True
+CUST-5157,Karim Fassi,karim.fassi60@gmail.com,0637829483,Fes,2025-01-19,12,9762.0,True
+CUST-5384,Youssef Chraibi,youssef.chraibi30@gmail.com,0619115580,Rabat,2025-01-19,16,14742.0,True
+CUST-6858,Anas Berrada,anas.berrada52@gmail.com,0678501716,Casablanca,2025-01-20,21,1824.0,True
+CUST-5691,Yasmine Fassi,yasmine.fassi60@gmail.com,0685018254,Oujda,2025-01-21,17,4513.0,True
+CUST-5721,Mehdi Benali,mehdi.benali40@gmail.com,0684910309,Rabat,2025-01-22,2,14918.0,True
+CUST-6816,Sara Tazi,sara.tazi30@gmail.com,0636826065,Casablanca,2025-01-23,13,4705.0,True
+CUST-5210,Omar Chraibi,omar.chraibi91@gmail.com,0608770710,Casablanca,2025-01-23,20,3785.0,True
+CUST-5746,Anas Mansouri,,0656264751,Fes,2025-01-24,11,599.0,False
+CUST-6900,Khadija Haddad,khadija.haddad71@gmail.com,0651770114,Rabat,2025-01-24,2,1916.0,True
+CUST-5235,Fatima Mansouri,fatima.mansouri53@gmail.com,0672456795,Tangier,2025-01-24,24,7550.0,True
+CUST-5509,Salma El Amrani,salma.elamrani25@gmail.com,0628768469,Meknes,2025-01-24,6,4966.0,True
+CUST-6454,Fatima Haddad,fatima.haddad88@gmail.com,0697880340,Kenitra,2025-01-25,23,12511.0,True
+CUST-6645,Fatima Alaoui,,0694653386,Rabat,2025-01-26,17,13753.0,False
+CUST-6775,Khadija Alaoui,khadija.alaoui32@gmail.com,0614090840,Marrakech,2025-01-27,11,13223.0,True
+CUST-6940,Youssef Haddad,youssef.haddad27@gmail.com,0625389920,Oujda,2025-01-27,17,8438.0,True
+CUST-5137,Fatima Benali,fatima.benali13@gmail.com,0613600798,Agadir,2025-01-28,5,12024.0,True
+CUST-6740,Karim Berrada,karim.berrada36@gmail.com,,Tetouan,2025-01-29,23,14660.0,True
+CUST-5827,Lina El Amrani,lina.elamrani81@gmail.com,0672453449,Casablanca,2025-01-30,23,1377.0,True
+CUST-5030,Karim Mansouri,karim.mansouri24@gmail.com,0650979120,Casablanca,2025-01-30,18,7102.0,True
+CUST-5461,Nour Tazi,nour.tazi23@gmail.com,0686537515,Oujda,2025-01-30,18,5883.0,True
+CUST-5573,Fatima Idrissi,fatima.idrissi50@gmail.com,,Casablanca,2025-01-30,20,7817.0,True
+CUST-5280,Mehdi Berrada,mehdi.berrada67@gmail.com,0671501466,Rabat,2025-01-31,13,7984.0,True
+CUST-6343,Fatima Tazi,fatima.tazi23@gmail.com,0678950636,Marrakech,2025-02-01,11,13512.0,True
+CUST-5358,Mehdi Fassi,mehdi.fassi50@gmail.com,0653100672,Agadir,2025-02-01,8,11907.0,True
+CUST-6518,Sara Tazi,sara.tazi40@gmail.com,0624518178,Casablanca,2025-02-01,2,8018.0,True
+CUST-6214,Khadija Alaoui,,0691446528,Fes,2025-02-01,2,919.0,False
+CUST-6473,Fatima Fassi,fatima.fassi32@gmail.com,0602085599,Marrakech,2025-02-04,8,4409.0,True
+CUST-6733,Nour Berrada,nour.berrada59@gmail.com,0631611231,Casablanca,2025-02-04,4,10087.0,True
+CUST-5670,Khadija Alaoui,khadija.alaoui91@gmail.com,0697254272,Casablanca,2025-02-04,12,14301.0,True
+CUST-6489,Meryem Chraibi,meryem.chraibi38@gmail.com,0668649307,Agadir,2025-02-04,14,3826.0,True
+CUST-5829,Hamza Benali,hamza.benali50@gmail.com,0620856883,Rabat,2025-02-05,4,7564.0,True
+CUST-6406,Salma Fassi,salma.fassi30@gmail.com,0627919515,Casablanca,2025-02-05,12,13273.0,True
+CUST-6943,Youssef Chraibi,youssef.chraibi42@gmail.com,,Casablanca,2025-02-05,21,1306.0,True
+CUST-6911,Youssef Haddad,youssef.haddad68@gmail.com,0693677102,Casablanca,2025-02-05,5,3263.0,True
+CUST-5044,Hamza Chraibi,hamza.chraibi97@gmail.com,0680574882,Casablanca,2025-02-06,10,12392.0,True
+CUST-6115,Hamza Tazi,hamza.tazi59@gmail.com,0659751417,Casablanca,2025-02-07,22,13513.0,True
+CUST-5064,Sara Tazi,sara.tazi65@gmail.com,0620346177,Casablanca,2025-02-08,0,10805.0,True
+CUST-6236,Adam Berrada,,0692399367,Tetouan,2025-02-10,13,324.0,False
+CUST-5885,Hamza Benali,hamza.benali31@gmail.com,0626303643,Kenitra,2025-02-10,1,11577.0,True
+CUST-6148,Youssef Benali,youssef.benali77@gmail.com,0605697166,Casablanca,2025-02-10,19,1785.0,True
+CUST-5412,Anas Tazi,anas.tazi6@gmail.com,0666002372,Oujda,2025-02-10,19,727.0,True
+CUST-6689,Meryem El Amrani,,0635771708,Fes,2025-02-11,9,13374.0,False
+CUST-5035,Lina Haddad,lina.haddad65@gmail.com,0652466658,Rabat,2025-02-11,16,5814.0,True
+CUST-5871,Lina Tazi,lina.tazi52@gmail.com,0615368899,Rabat,2025-02-12,23,11864.0,True
+CUST-5058,Meryem Haddad,meryem.haddad17@gmail.com,0608364389,Casablanca,2025-02-12,9,14749.0,True
+CUST-6071,Hamza Mansouri,hamza.mansouri52@gmail.com,0676441295,Rabat,2025-02-12,19,6095.0,True
+CUST-6743,Youssef Alaoui,youssef.alaoui23@gmail.com,0690244975,Marrakech,2025-02-12,1,13431.0,True
+CUST-5822,Adam Tazi,adam.tazi46@gmail.com,,Fes,2025-02-13,22,4545.0,True
+CUST-5662,Nour Tazi,nour.tazi61@gmail.com,0631535660,Agadir,2025-02-13,24,6566.0,True
+CUST-6655,Salma Berrada,salma.berrada49@gmail.com,0672023516,Casablanca,2025-02-14,7,13199.0,True
+CUST-5776,Lina Alaoui,lina.alaoui67@gmail.com,0610660883,Casablanca,2025-02-14,3,4225.0,True
+CUST-5668,Omar Fassi,omar.fassi76@gmail.com,0690659713,Rabat,2025-02-15,15,5633.0,True
+CUST-6333,Hamza Mansouri,hamza.mansouri94@gmail.com,0662083888,Tangier,2025-02-15,14,3473.0,True
+CUST-6064,Anas Haddad,anas.haddad26@gmail.com,0695258392,Casablanca,2025-02-16,15,5730.0,True
+CUST-6739,Mehdi Idrissi,mehdi.idrissi32@gmail.com,0638144175,Casablanca,2025-02-16,12,5762.0,True
+CUST-6977,Sara Idrissi,sara.idrissi71@gmail.com,0643789293,Casablanca,2025-02-16,10,10723.0,True
+CUST-6279,Meryem Berrada,meryem.berrada52@gmail.com,0653890575,Casablanca,2025-02-16,3,11544.0,True
+CUST-6407,Khadija Alaoui,khadija.alaoui28@gmail.com,0667884991,Casablanca,2025-02-16,9,1817.0,True
+CUST-5451,Anas Haddad,anas.haddad77@gmail.com,0625400782,Agadir,2025-02-16,21,8922.0,True
+CUST-5225,Khadija Mansouri,khadija.mansouri68@gmail.com,0660703139,Meknes,2025-02-17,6,7101.0,True
+CUST-5732,Adam Chraibi,adam.chraibi70@gmail.com,0686884376,Marrakech,2025-02-17,24,6006.0,True
+CUST-6494,Salma Tazi,salma.tazi95@gmail.com,0637897926,Casablanca,2025-02-17,5,2384.0,True
+CUST-5366,Nour Alaoui,nour.alaoui9@gmail.com,0608666710,Tangier,2025-02-18,3,5752.0,True
+CUST-6732,Mehdi Chraibi,mehdi.chraibi56@gmail.com,0658704854,Agadir,2025-02-18,2,10189.0,True
+CUST-6159,Sara Fassi,sara.fassi86@gmail.com,0644824721,Casablanca,2025-02-18,17,3074.0,True
+CUST-5987,Fatima Benali,fatima.benali77@gmail.com,0667658032,Marrakech,2025-02-18,10,7422.0,True
+CUST-5659,Fatima Berrada,fatima.berrada74@gmail.com,0691250354,Marrakech,2025-02-18,13,3875.0,True
+CUST-6017,Salma Fassi,salma.fassi62@gmail.com,0685709519,Fes,2025-02-18,14,5490.0,True
+CUST-6369,Fatima Mansouri,fatima.mansouri71@gmail.com,,Tangier,2025-02-18,20,11025.0,True
+CUST-5292,Yasmine Mansouri,yasmine.mansouri27@gmail.com,,Meknes,2025-02-18,13,11418.0,True
+CUST-6828,Karim Berrada,karim.berrada97@gmail.com,0621359657,Oujda,2025-02-19,5,2647.0,True
+CUST-5489,Youssef Benali,youssef.benali71@gmail.com,0633643265,Fes,2025-02-19,19,2569.0,True
+CUST-5581,Yasmine Mansouri,yasmine.mansouri55@gmail.com,0625913635,Casablanca,2025-02-19,12,462.0,True
+CUST-6264,Nour Chraibi,nour.chraibi44@gmail.com,0634398723,Marrakech,2025-02-20,17,10171.0,True
+CUST-5293,Yasmine El Amrani,yasmine.elamrani72@gmail.com,0646080519,Tangier,2025-02-21,19,8898.0,True
+CUST-5723,Yasmine El Amrani,,0613223156,Casablanca,2025-02-21,22,7455.0,False
+CUST-5899,Yasmine Benali,yasmine.benali65@gmail.com,0650759868,Casablanca,2025-02-21,23,9853.0,True
+CUST-6699,Khadija Mansouri,,0657722257,Tetouan,2025-02-22,7,3699.0,False
+CUST-6351,Meryem Benali,meryem.benali93@gmail.com,0690947257,Agadir,2025-02-22,17,1997.0,True
+CUST-5446,Karim Chraibi,karim.chraibi74@gmail.com,0642909717,Rabat,2025-02-23,14,8281.0,True
+CUST-5579,Salma Idrissi,salma.idrissi59@gmail.com,0671710252,Kenitra,2025-02-23,18,3037.0,True
+CUST-6808,Mehdi Fassi,mehdi.fassi72@gmail.com,0670294429,Agadir,2025-02-24,20,4901.0,True
+CUST-6059,Fatima Mansouri,fatima.mansouri87@gmail.com,0696007146,Casablanca,2025-02-25,9,4733.0,True
+CUST-6547,Fatima Alaoui,fatima.alaoui30@gmail.com,0683648392,Rabat,2025-02-25,20,7008.0,True
+CUST-5264,Karim El Amrani,karim.elamrani32@gmail.com,0649791300,Casablanca,2025-02-26,18,11752.0,True
+CUST-5177,Hamza Haddad,hamza.haddad23@gmail.com,0628642430,Casablanca,2025-02-26,18,13595.0,True
+CUST-5463,Anas Idrissi,anas.idrissi55@gmail.com,0617213699,Marrakech,2025-02-27,1,8517.0,True
+CUST-5171,Salma El Amrani,salma.elamrani98@gmail.com,0685216887,Casablanca,2025-02-27,8,11290.0,True
+CUST-5154,Anas Chraibi,anas.chraibi30@gmail.com,0669305727,Rabat,2025-02-28,18,4716.0,True
+CUST-5875,Mehdi Idrissi,mehdi.idrissi91@gmail.com,0615164772,Agadir,2025-02-28,6,9937.0,True
+CUST-6221,Sara Idrissi,sara.idrissi38@gmail.com,0654509438,Meknes,2025-02-28,12,6584.0,True
+CUST-6618,Adam Idrissi,adam.idrissi29@gmail.com,0610355869,Fes,2025-02-28,6,10209.0,True
+CUST-5799,Adam Alaoui,adam.alaoui7@gmail.com,0690631572,Fes,2025-03-01,1,3100.0,True
+CUST-5544,Omar Idrissi,omar.idrissi65@gmail.com,0621043640,Casablanca,2025-03-01,11,6174.0,True
+CUST-5695,Khadija Berrada,khadija.berrada1@gmail.com,0659452494,Rabat,2025-03-02,13,7079.0,True
+CUST-6265,Youssef Mansouri,youssef.mansouri21@gmail.com,,Fes,2025-03-02,6,14430.0,True
+CUST-5763,Anas Idrissi,anas.idrissi83@gmail.com,0600929700,Fes,2025-03-02,2,6934.0,True
+CUST-6724,Nour Tazi,nour.tazi98@gmail.com,0625032087,Oujda,2025-03-02,21,2362.0,True
+CUST-6375,Omar Berrada,omar.berrada53@gmail.com,0679547045,Casablanca,2025-03-02,4,2692.0,True
+CUST-6610,Mehdi Berrada,mehdi.berrada21@gmail.com,0652972203,Casablanca,2025-03-02,9,1445.0,True
+CUST-6417,Meryem Fassi,meryem.fassi6@gmail.com,0610873965,Rabat,2025-03-03,8,2688.0,True
+CUST-5936,Youssef Berrada,youssef.berrada61@gmail.com,0630444109,Rabat,2025-03-03,23,12111.0,True
+CUST-6451,Hamza Mansouri,hamza.mansouri85@gmail.com,0607217575,Tetouan,2025-03-03,4,9441.0,True
+CUST-6708,Sara El Amrani,sara.elamrani52@gmail.com,0620399330,Tetouan,2025-03-05,20,5788.0,True
+CUST-5933,Nour El Amrani,nour.elamrani3@gmail.com,0688530189,Rabat,2025-03-05,3,6941.0,True
+CUST-5872,Mehdi Idrissi,mehdi.idrissi53@gmail.com,0623580865,Tangier,2025-03-05,20,4986.0,True
+CUST-5031,Salma Idrissi,salma.idrissi36@gmail.com,0686945543,Casablanca,2025-03-06,6,8117.0,True
+CUST-6139,Lina El Amrani,lina.elamrani7@gmail.com,0659942548,Marrakech,2025-03-06,8,8792.0,True
+CUST-6852,Adam Idrissi,adam.idrissi13@gmail.com,0646305750,Tangier,2025-03-06,21,10298.0,True
+CUST-6680,Lina Berrada,lina.berrada70@gmail.com,0613165965,Tangier,2025-03-06,6,11044.0,True
+CUST-5410,Mehdi Haddad,mehdi.haddad63@gmail.com,0696247711,Casablanca,2025-03-06,19,14160.0,True
+CUST-5852,Lina Mansouri,lina.mansouri98@gmail.com,0699367606,Casablanca,2025-03-07,12,13533.0,True
+CUST-5689,Sara Chraibi,sara.chraibi70@gmail.com,0651260127,Rabat,2025-03-08,21,2052.0,True
+CUST-6887,Anas Alaoui,anas.alaoui90@gmail.com,0672434095,Marrakech,2025-03-08,9,3373.0,True
+CUST-5752,Hamza Mansouri,hamza.mansouri60@gmail.com,0665560492,Casablanca,2025-03-08,17,13332.0,True
+CUST-6525,Salma Tazi,salma.tazi26@gmail.com,0605682870,Oujda,2025-03-08,1,7409.0,True
+CUST-5623,Sara Alaoui,sara.alaoui32@gmail.com,0609291951,Casablanca,2025-03-09,4,688.0,True
+CUST-5045,Hamza Berrada,hamza.berrada19@gmail.com,0643467660,Rabat,2025-03-09,10,14517.0,True
+CUST-5916,Lina Haddad,lina.haddad17@gmail.com,0614888920,Rabat,2025-03-09,20,115.0,True
+CUST-6102,Anas Chraibi,anas.chraibi34@gmail.com,0628382252,Casablanca,2025-03-09,23,9552.0,True
+CUST-6668,Yasmine Alaoui,yasmine.alaoui27@gmail.com,,Oujda,2025-03-10,15,3052.0,True
+CUST-6898,Meryem Berrada,meryem.berrada68@gmail.com,0679376355,Casablanca,2025-03-10,23,3645.0,True
+CUST-6469,Omar Chraibi,omar.chraibi99@gmail.com,0616523532,Casablanca,2025-03-10,3,4870.0,True
+CUST-6218,Lina Mansouri,lina.mansouri54@gmail.com,0637240738,Rabat,2025-03-10,24,5875.0,True
+CUST-5022,Nour Chraibi,nour.chraibi75@gmail.com,0625241934,Fes,2025-03-10,4,14535.0,True
+CUST-5661,Salma Alaoui,salma.alaoui42@gmail.com,0611538486,Casablanca,2025-03-10,14,10041.0,True
+CUST-6863,Adam Haddad,,0627613586,Oujda,2025-03-11,5,334.0,False
+CUST-6728,Fatima Fassi,fatima.fassi71@gmail.com,0677455092,Marrakech,2025-03-11,6,14929.0,True
+CUST-5813,Karim Benali,karim.benali30@gmail.com,0622830691,Agadir,2025-03-11,9,10911.0,True
+CUST-5593,Hamza Alaoui,hamza.alaoui54@gmail.com,0641717485,Casablanca,2025-03-12,6,2336.0,True
+CUST-5304,Mehdi Mansouri,mehdi.mansouri21@gmail.com,0610814514,Marrakech,2025-03-12,13,4363.0,True
+CUST-5272,Anas Mansouri,anas.mansouri82@gmail.com,0633493341,Casablanca,2025-03-12,7,8767.0,True
+CUST-5163,Meryem Berrada,meryem.berrada14@gmail.com,0601796257,Agadir,2025-03-12,14,5708.0,True
+CUST-5258,Nour Berrada,nour.berrada36@gmail.com,0677379425,Casablanca,2025-03-12,19,11856.0,True
+CUST-6404,Yasmine Chraibi,yasmine.chraibi43@gmail.com,0641466893,Agadir,2025-03-12,12,11127.0,True
+CUST-5989,Meryem Tazi,meryem.tazi56@gmail.com,0609801982,Marrakech,2025-03-13,12,2927.0,True
+CUST-6066,Karim Alaoui,karim.alaoui78@gmail.com,0628416498,Marrakech,2025-03-13,21,10938.0,True
+CUST-6421,Lina Idrissi,lina.idrissi63@gmail.com,0659938382,Tangier,2025-03-13,23,6979.0,True
+CUST-6190,Karim El Amrani,karim.elamrani25@gmail.com,0623493057,Rabat,2025-03-14,8,18.0,True
+CUST-5525,Meryem Benali,meryem.benali65@gmail.com,0645883700,Casablanca,2025-03-14,17,1389.0,True
+CUST-5969,Lina Benali,lina.benali79@gmail.com,0691552063,Casablanca,2025-03-14,12,5237.0,True
+CUST-6539,Yasmine Fassi,yasmine.fassi81@gmail.com,0667295538,Casablanca,2025-03-14,20,11094.0,True
+CUST-6033,Khadija Haddad,khadija.haddad24@gmail.com,0672326284,Agadir,2025-03-14,15,12117.0,True
+CUST-5774,Meryem Mansouri,meryem.mansouri65@gmail.com,0607573007,Tangier,2025-03-15,12,473.0,True
+CUST-6470,Karim Idrissi,karim.idrissi89@gmail.com,0676681295,Agadir,2025-03-15,19,5251.0,True
+CUST-6458,Omar El Amrani,omar.elamrani11@gmail.com,0672408332,Meknes,2025-03-15,17,534.0,True
+CUST-5557,Salma Fassi,salma.fassi3@gmail.com,0648616316,Tangier,2025-03-16,24,10456.0,True
+CUST-6392,Meryem Idrissi,meryem.idrissi41@gmail.com,0639918535,Agadir,2025-03-16,18,13007.0,True
+CUST-5906,Hamza Chraibi,hamza.chraibi59@gmail.com,0637581347,Fes,2025-03-16,2,3088.0,True
+CUST-6255,Lina Haddad,lina.haddad92@gmail.com,0615563177,Agadir,2025-03-17,11,11483.0,True
+CUST-6314,Lina Haddad,lina.haddad46@gmail.com,0650582675,Agadir,2025-03-18,24,5881.0,True
+CUST-5830,Hamza Haddad,hamza.haddad72@gmail.com,0634334809,Agadir,2025-03-18,18,12902.0,True
+CUST-6630,Meryem Berrada,meryem.berrada82@gmail.com,0687930663,Casablanca,2025-03-19,3,4184.0,True
+CUST-6993,Fatima Tazi,fatima.tazi12@gmail.com,,Casablanca,2025-03-19,7,8555.0,True
+CUST-5109,Hamza Alaoui,hamza.alaoui9@gmail.com,0667053888,Meknes,2025-03-20,18,9056.0,True
+CUST-5705,Fatima Tazi,fatima.tazi15@gmail.com,0632503424,Marrakech,2025-03-21,17,8453.0,True
+CUST-6149,Hamza Alaoui,hamza.alaoui81@gmail.com,0601043181,Rabat,2025-03-21,13,3081.0,True
+CUST-6383,Hamza Haddad,hamza.haddad1@gmail.com,0690965254,Agadir,2025-03-22,12,1589.0,True
+CUST-5130,Nour Chraibi,nour.chraibi87@gmail.com,0667472769,Casablanca,2025-03-22,16,1321.0,True
+CUST-6304,Adam Benali,adam.benali48@gmail.com,0618462863,Rabat,2025-03-22,20,5584.0,True
+CUST-5880,Sara Idrissi,sara.idrissi4@gmail.com,0663164489,Tangier,2025-03-22,18,5775.0,True
+CUST-5898,Youssef El Amrani,youssef.elamrani9@gmail.com,0627411767,Casablanca,2025-03-23,9,4000.0,True
+CUST-5219,Lina Mansouri,lina.mansouri12@gmail.com,0611722913,Casablanca,2025-03-23,4,2652.0,True
+CUST-5598,Fatima Alaoui,fatima.alaoui56@gmail.com,0665475144,Casablanca,2025-03-23,13,10082.0,True
+CUST-6972,Khadija Idrissi,,0666695292,Tangier,2025-03-23,24,14027.0,False
+CUST-6381,Yasmine Benali,yasmine.benali19@gmail.com,0690578998,Marrakech,2025-03-23,7,4047.0,True
+CUST-6998,Yasmine Tazi,,0627221991,Kenitra,2025-03-24,15,3484.0,False
+CUST-5634,Hamza Tazi,hamza.tazi41@gmail.com,0681708849,Tetouan,2025-03-24,5,6203.0,True
+CUST-6002,Fatima Fassi,fatima.fassi98@gmail.com,0659790555,Rabat,2025-03-25,4,4972.0,True
+CUST-5006,Mehdi Benali,mehdi.benali58@gmail.com,0689460769,Rabat,2025-03-25,11,12246.0,True
+CUST-5733,Youssef Alaoui,youssef.alaoui48@gmail.com,0692651050,Tangier,2025-03-25,10,13047.0,True
+CUST-6876,Anas Fassi,anas.fassi74@gmail.com,0621425285,Fes,2025-03-25,2,4317.0,True
+CUST-6777,Khadija Idrissi,,0638911902,Fes,2025-03-25,17,8946.0,False
+CUST-6846,Mehdi Fassi,mehdi.fassi45@gmail.com,0649181314,Casablanca,2025-03-25,21,5035.0,True
+CUST-6122,Anas Idrissi,anas.idrissi74@gmail.com,0695775497,Casablanca,2025-03-26,0,10497.0,True
+CUST-6480,Nour El Amrani,nour.elamrani56@gmail.com,0659430377,Fes,2025-03-26,21,10616.0,True
+CUST-6288,Hamza El Amrani,,0647809060,Rabat,2025-03-26,7,10155.0,False
+CUST-6364,Hamza Chraibi,,0614664145,Marrakech,2025-03-27,4,14696.0,False
+CUST-6795,Karim Idrissi,karim.idrissi68@gmail.com,0630067724,Tangier,2025-03-27,24,4521.0,True
+CUST-6983,Nour Mansouri,nour.mansouri23@gmail.com,0671675382,Oujda,2025-03-27,1,7941.0,True
+CUST-6242,Anas El Amrani,anas.elamrani29@gmail.com,0654846683,Rabat,2025-03-27,3,12859.0,True
+CUST-5432,Sara Tazi,sara.tazi94@gmail.com,0636318508,Agadir,2025-03-27,0,4886.0,True
+CUST-6698,Karim Berrada,karim.berrada65@gmail.com,,Casablanca,2025-03-27,5,13276.0,True
+CUST-5546,Adam Benali,adam.benali49@gmail.com,0655032605,Casablanca,2025-03-28,10,11049.0,True
+CUST-5217,Omar Idrissi,omar.idrissi44@gmail.com,0663782094,Tangier,2025-03-28,10,1377.0,True
+CUST-6144,Meryem Mansouri,meryem.mansouri47@gmail.com,0645070267,Casablanca,2025-03-29,11,764.0,True
+CUST-6441,Nour Mansouri,nour.mansouri61@gmail.com,0659642703,Casablanca,2025-03-29,1,14828.0,True
+CUST-5798,Salma Fassi,salma.fassi44@gmail.com,0680149127,Marrakech,2025-03-30,23,58.0,True
+CUST-5903,Yasmine Berrada,yasmine.berrada51@gmail.com,0659852952,Rabat,2025-03-30,6,13374.0,True
+CUST-6146,Nour Berrada,nour.berrada51@gmail.com,0673302857,Casablanca,2025-03-31,7,13591.0,True
+CUST-6496,Youssef Alaoui,youssef.alaoui46@gmail.com,0624456838,Rabat,2025-03-31,18,8671.0,True
+CUST-6297,Anas Tazi,anas.tazi30@gmail.com,0692199390,Marrakech,2025-03-31,17,2492.0,True
+CUST-6768,Meryem Berrada,meryem.berrada30@gmail.com,0642674380,Agadir,2025-03-31,0,9670.0,True
+CUST-5417,Adam Berrada,adam.berrada4@gmail.com,0677823213,Oujda,2025-04-01,7,12225.0,True
+CUST-5196,Salma Haddad,salma.haddad22@gmail.com,0694469358,Rabat,2025-04-01,18,6079.0,True
+CUST-6370,Yasmine Alaoui,yasmine.alaoui84@gmail.com,0672497751,Casablanca,2025-04-01,16,2374.0,True
+CUST-5214,Khadija Fassi,khadija.fassi6@gmail.com,0677001133,Marrakech,2025-04-01,3,5080.0,True
+CUST-5175,Anas Tazi,anas.tazi4@gmail.com,0678582174,Agadir,2025-04-02,12,1998.0,True
+CUST-6964,Karim Mansouri,karim.mansouri76@gmail.com,0604106514,Casablanca,2025-04-02,10,14560.0,True
+CUST-5330,Meryem Alaoui,meryem.alaoui71@gmail.com,0608539220,Casablanca,2025-04-02,1,3352.0,True
+CUST-6182,Adam Haddad,adam.haddad84@gmail.com,0685167594,Casablanca,2025-04-03,15,1749.0,True
+CUST-5403,Hamza Mansouri,hamza.mansouri60@gmail.com,0606005198,Casablanca,2025-04-03,13,2764.0,True
+CUST-6220,Khadija Tazi,khadija.tazi52@gmail.com,0606646562,Tangier,2025-04-03,5,5453.0,True
+CUST-6928,Mehdi Idrissi,mehdi.idrissi66@gmail.com,0689749943,Tetouan,2025-04-04,1,8839.0,True
+CUST-6008,Sara Chraibi,sara.chraibi42@gmail.com,0659286926,Oujda,2025-04-04,23,5364.0,True
+CUST-5915,Youssef Idrissi,youssef.idrissi55@gmail.com,0694441137,Rabat,2025-04-04,23,4386.0,True
+CUST-5882,Karim Mansouri,karim.mansouri55@gmail.com,0657844870,Casablanca,2025-04-05,13,10883.0,True
+CUST-6018,Adam Benali,adam.benali18@gmail.com,0636272478,Tangier,2025-04-05,19,8134.0,True
+CUST-5247,Khadija Benali,khadija.benali19@gmail.com,0687663278,Tangier,2025-04-06,8,1697.0,True
+CUST-6938,Meryem Idrissi,meryem.idrissi66@gmail.com,0699411235,Marrakech,2025-04-07,20,1949.0,True
+CUST-5156,Sara Fassi,sara.fassi90@gmail.com,0652835220,Rabat,2025-04-07,4,5204.0,True
+CUST-5369,Anas Haddad,anas.haddad25@gmail.com,0608288620,Casablanca,2025-04-07,8,2605.0,True
+CUST-5606,Karim Mansouri,karim.mansouri28@gmail.com,0647272654,Tangier,2025-04-08,3,5625.0,True
+CUST-5547,Omar Idrissi,omar.idrissi98@gmail.com,0664450747,Rabat,2025-04-08,3,915.0,True
+CUST-5517,Salma Idrissi,salma.idrissi66@gmail.com,0698202999,Meknes,2025-04-08,24,6568.0,True
+CUST-5863,Mehdi Mansouri,mehdi.mansouri34@gmail.com,0644483371,Rabat,2025-04-08,0,14480.0,True
+CUST-6040,Yasmine Alaoui,yasmine.alaoui78@gmail.com,0663724627,Marrakech,2025-04-08,22,11897.0,True
+CUST-5503,Mehdi Fassi,mehdi.fassi71@gmail.com,0672987209,Agadir,2025-04-08,4,4268.0,True
+CUST-5493,Lina Chraibi,lina.chraibi73@gmail.com,0643828336,Casablanca,2025-04-09,22,5304.0,True
+CUST-5911,Lina El Amrani,lina.elamrani48@gmail.com,0671026477,Tangier,2025-04-09,7,8698.0,True
+CUST-6443,Karim Tazi,karim.tazi82@gmail.com,0697588529,Agadir,2025-04-10,0,3639.0,True
+CUST-6705,Meryem Alaoui,meryem.alaoui82@gmail.com,0656019069,Casablanca,2025-04-10,1,14336.0,True
+CUST-5388,Khadija Mansouri,khadija.mansouri10@gmail.com,,Tangier,2025-04-11,2,4148.0,True
+CUST-6894,Omar Berrada,,0602806009,Marrakech,2025-04-11,17,5738.0,False
+CUST-6303,Hamza Mansouri,hamza.mansouri98@gmail.com,0613296563,Rabat,2025-04-12,8,3896.0,True
+CUST-5053,Fatima Idrissi,fatima.idrissi83@gmail.com,0699570747,Meknes,2025-04-12,14,2886.0,True
+CUST-6891,Hamza Benali,hamza.benali59@gmail.com,0679433650,Tetouan,2025-04-13,15,7778.0,True
+CUST-6301,Mehdi Fassi,mehdi.fassi77@gmail.com,,Casablanca,2025-04-13,3,11313.0,True
+CUST-5480,Anas Chraibi,anas.chraibi94@gmail.com,0655280236,Agadir,2025-04-13,2,12445.0,True
+CUST-5204,Anas Berrada,anas.berrada29@gmail.com,0636949237,Rabat,2025-04-13,9,5104.0,True
+CUST-6342,Omar Alaoui,omar.alaoui34@gmail.com,0698161156,Rabat,2025-04-14,19,8912.0,True
+CUST-5996,Fatima El Amrani,,0672796346,Casablanca,2025-04-16,10,37.0,False
+CUST-6425,Sara Haddad,sara.haddad57@gmail.com,0628719215,Rabat,2025-04-16,19,9399.0,True
+CUST-6798,Nour Haddad,nour.haddad54@gmail.com,0656759825,Rabat,2025-04-16,2,14777.0,True
+CUST-5037,Khadija Mansouri,khadija.mansouri6@gmail.com,0640635956,Agadir,2025-04-16,9,12245.0,True
+CUST-5075,Omar Haddad,omar.haddad96@gmail.com,0604742466,Agadir,2025-04-16,10,14001.0,True
+CUST-6559,Sara Haddad,,0681591080,Marrakech,2025-04-16,12,9252.0,False
+CUST-6418,Nour Idrissi,nour.idrissi87@gmail.com,0683879109,Rabat,2025-04-17,21,8139.0,True
+CUST-6753,Salma El Amrani,salma.elamrani73@gmail.com,0629058713,Casablanca,2025-04-17,20,9084.0,True
+CUST-6838,Yasmine El Amrani,yasmine.elamrani15@gmail.com,0659697284,Casablanca,2025-04-17,0,7040.0,True
+CUST-5565,Karim El Amrani,karim.elamrani64@gmail.com,0612507725,Rabat,2025-04-18,5,10598.0,True
+CUST-5226,Khadija El Amrani,khadija.elamrani18@gmail.com,0617363632,Marrakech,2025-04-18,0,1653.0,True
+CUST-5300,Meryem Benali,meryem.benali13@gmail.com,0624779525,Tetouan,2025-04-18,11,12384.0,True
+CUST-6422,Youssef Berrada,youssef.berrada71@gmail.com,0650102498,Oujda,2025-04-19,21,10037.0,True
+CUST-6457,Youssef Tazi,youssef.tazi4@gmail.com,0676428668,Rabat,2025-04-19,14,12911.0,True
+CUST-5784,Khadija El Amrani,khadija.elamrani12@gmail.com,0612550164,Marrakech,2025-04-19,3,4177.0,True
+CUST-5490,Nour Berrada,nour.berrada61@gmail.com,0674903267,Marrakech,2025-04-20,12,14634.0,True
+CUST-6349,Karim Benali,karim.benali24@gmail.com,0626171122,Fes,2025-04-21,22,9066.0,True
+CUST-5558,Omar Haddad,omar.haddad21@gmail.com,0677302748,Agadir,2025-04-21,18,4589.0,True
+CUST-6056,Fatima Idrissi,,0635929045,Casablanca,2025-04-21,9,1001.0,False
+CUST-5524,Youssef Benali,youssef.benali9@gmail.com,0654049357,Casablanca,2025-04-22,22,14706.0,True
+CUST-5975,Omar Mansouri,omar.mansouri41@gmail.com,0654972734,Fes,2025-04-22,16,588.0,True
+CUST-5791,Karim Mansouri,karim.mansouri58@gmail.com,0679454789,Agadir,2025-04-23,16,7160.0,True
+CUST-5381,Fatima El Amrani,fatima.elamrani80@gmail.com,0609245949,Oujda,2025-04-23,15,13857.0,True
+CUST-6643,Adam Benali,,0649389827,Rabat,2025-04-23,3,11171.0,False
+CUST-6135,Anas Idrissi,,0686942433,Rabat,2025-04-24,11,13225.0,False
+CUST-6178,Yasmine Tazi,yasmine.tazi25@gmail.com,0676208123,Kenitra,2025-04-25,9,4892.0,True
+CUST-5373,Youssef Haddad,youssef.haddad48@gmail.com,0678282003,Casablanca,2025-04-26,23,7115.0,True
+CUST-6318,Hamza Alaoui,hamza.alaoui83@gmail.com,0639086625,Casablanca,2025-04-26,7,2111.0,True
+CUST-5265,Fatima Fassi,fatima.fassi57@gmail.com,0654582837,Casablanca,2025-04-27,9,13791.0,True
+CUST-5772,Hamza El Amrani,hamza.elamrani10@gmail.com,0666727912,Casablanca,2025-04-27,17,11312.0,True
+CUST-6119,Yasmine Chraibi,yasmine.chraibi93@gmail.com,0671310529,Rabat,2025-04-28,23,9924.0,True
+CUST-6622,Karim Idrissi,karim.idrissi96@gmail.com,0645910310,Casablanca,2025-04-29,11,1575.0,True
+CUST-5106,Nour Haddad,,0682191363,Kenitra,2025-04-29,1,7042.0,False
+CUST-5270,Omar Tazi,omar.tazi6@gmail.com,0698920702,Casablanca,2025-04-30,24,5733.0,True
+CUST-5124,Salma Mansouri,salma.mansouri42@gmail.com,0684085688,Fes,2025-04-30,0,6518.0,True
+CUST-6274,Mehdi Berrada,mehdi.berrada55@gmail.com,0635098965,Casablanca,2025-04-30,9,6487.0,True
+CUST-6095,Fatima Berrada,fatima.berrada15@gmail.com,0609729504,Agadir,2025-05-01,1,8083.0,True
+CUST-6980,Yasmine Benali,yasmine.benali26@gmail.com,0615158403,Casablanca,2025-05-01,21,7589.0,True
+CUST-5837,Nour El Amrani,nour.elamrani97@gmail.com,0661400389,Tetouan,2025-05-01,13,6150.0,True
+CUST-5647,Anas El Amrani,anas.elamrani86@gmail.com,0623903476,Agadir,2025-05-02,12,13599.0,True
+CUST-6641,Anas Benali,anas.benali99@gmail.com,0661856282,Casablanca,2025-05-02,14,11390.0,True
+CUST-6205,Karim Alaoui,karim.alaoui37@gmail.com,,Rabat,2025-05-04,1,13566.0,True
+CUST-5237,Sara Chraibi,,0619571702,Casablanca,2025-05-04,14,12907.0,False
+CUST-5728,Karim Alaoui,karim.alaoui22@gmail.com,0652071500,Casablanca,2025-05-04,20,9667.0,True
+CUST-6571,Salma Idrissi,salma.idrissi99@gmail.com,,Casablanca,2025-05-04,5,13102.0,True
+CUST-5845,Fatima Fassi,fatima.fassi28@gmail.com,0682180161,Marrakech,2025-05-04,10,6899.0,True
+CUST-6325,Nour Chraibi,nour.chraibi6@gmail.com,0623323066,Agadir,2025-05-05,3,3860.0,True
+CUST-5665,Youssef Fassi,,0688839256,Casablanca,2025-05-05,4,14552.0,False
+CUST-5940,Adam Mansouri,adam.mansouri62@gmail.com,0620574950,Fes,2025-05-05,18,6921.0,True
+CUST-6380,Mehdi Haddad,mehdi.haddad60@gmail.com,0607700938,Meknes,2025-05-05,17,14439.0,True
+CUST-6376,Nour Berrada,nour.berrada51@gmail.com,0640081525,Agadir,2025-05-06,19,3386.0,True
+CUST-6950,Lina Benali,lina.benali60@gmail.com,0686543519,Fes,2025-05-07,14,3148.0,True
+CUST-6266,Adam Berrada,adam.berrada2@gmail.com,0650217925,Rabat,2025-05-07,12,10200.0,True
+CUST-5342,Meryem Haddad,meryem.haddad79@gmail.com,0672782707,Tangier,2025-05-07,18,8928.0,True
+CUST-5182,Sara Idrissi,sara.idrissi35@gmail.com,0679688806,Oujda,2025-05-07,22,13001.0,True
+CUST-6851,Hamza Alaoui,hamza.alaoui62@gmail.com,0683003027,Agadir,2025-05-08,20,4834.0,True
+CUST-5596,Sara Mansouri,sara.mansouri27@gmail.com,0676164405,Fes,2025-05-08,2,9768.0,True
+CUST-6573,Adam Alaoui,adam.alaoui72@gmail.com,0660535803,Rabat,2025-05-08,22,11403.0,True
+CUST-6886,Adam Idrissi,adam.idrissi82@gmail.com,0692166097,Agadir,2025-05-08,13,3525.0,True
+CUST-5472,Hamza Idrissi,hamza.idrissi33@gmail.com,0600012636,Casablanca,2025-05-08,4,8013.0,True
+CUST-6316,Youssef El Amrani,youssef.elamrani56@gmail.com,0698945520,Kenitra,2025-05-08,22,11866.0,True
+CUST-5239,Anas Tazi,anas.tazi95@gmail.com,0617376813,Agadir,2025-05-09,4,10047.0,True
+CUST-6514,Adam Idrissi,,0669849555,Casablanca,2025-05-09,0,70.0,False
+CUST-5566,Anas Haddad,anas.haddad29@gmail.com,0640976606,Rabat,2025-05-09,2,8382.0,True
+CUST-6600,Sara Fassi,sara.fassi14@gmail.com,0622609105,Rabat,2025-05-10,3,9842.0,True
+CUST-5201,Omar Alaoui,omar.alaoui99@gmail.com,0611586800,Marrakech,2025-05-10,21,11392.0,True
+CUST-5823,Salma Alaoui,,0639037664,Casablanca,2025-05-11,6,134.0,False
+CUST-6117,Sara Mansouri,sara.mansouri21@gmail.com,0670966128,Casablanca,2025-05-11,3,6269.0,True
+CUST-5028,Fatima Tazi,fatima.tazi29@gmail.com,0618929349,Casablanca,2025-05-11,12,14096.0,True
+CUST-6930,Lina Benali,lina.benali74@gmail.com,0660548266,Tangier,2025-05-11,22,6587.0,True
+CUST-5127,Khadija Benali,khadija.benali81@gmail.com,0676623009,Tangier,2025-05-12,24,8505.0,True
+CUST-6023,Youssef Haddad,,0664537600,Rabat,2025-05-12,21,14488.0,False
+CUST-5860,Omar Chraibi,omar.chraibi94@gmail.com,0637314140,Casablanca,2025-05-12,13,8790.0,True
+CUST-5181,Salma Tazi,salma.tazi3@gmail.com,0624635045,Casablanca,2025-05-12,0,6522.0,True
+CUST-6840,Sara Idrissi,sara.idrissi86@gmail.com,0649585315,Fes,2025-05-12,5,2497.0,True
+CUST-5677,Hamza Chraibi,hamza.chraibi16@gmail.com,0612704777,Fes,2025-05-13,21,8749.0,True
+CUST-5766,Anas El Amrani,,0625554568,Casablanca,2025-05-13,11,6374.0,False
+CUST-6013,Salma El Amrani,salma.elamrani18@gmail.com,0672927766,Meknes,2025-05-14,22,41.0,True
+CUST-6787,Fatima Mansouri,fatima.mansouri82@gmail.com,0652244616,Kenitra,2025-05-14,11,7876.0,True
+CUST-6648,Hamza Benali,hamza.benali20@gmail.com,0664181491,Rabat,2025-05-15,19,4675.0,True
+CUST-5487,Yasmine Fassi,yasmine.fassi74@gmail.com,0666228925,Oujda,2025-05-15,12,7042.0,True
+CUST-6132,Lina Tazi,,0698771870,Casablanca,2025-05-15,3,9765.0,False
+CUST-6509,Anas El Amrani,anas.elamrani36@gmail.com,0614721257,Casablanca,2025-05-15,15,12754.0,True
+CUST-6168,Karim Tazi,karim.tazi64@gmail.com,0685140012,Agadir,2025-05-16,22,13098.0,True
+CUST-5084,Salma El Amrani,salma.elamrani19@gmail.com,0605690635,Rabat,2025-05-16,4,13649.0,True
+CUST-6093,Youssef Fassi,youssef.fassi43@gmail.com,0668794584,Rabat,2025-05-16,24,4016.0,True
+CUST-6170,Adam Benali,adam.benali11@gmail.com,0676342727,Oujda,2025-05-16,0,11356.0,True
+CUST-5637,Nour Alaoui,nour.alaoui90@gmail.com,0635276090,Casablanca,2025-05-17,7,7066.0,True
+CUST-5422,Meryem Fassi,meryem.fassi26@gmail.com,0682894379,Rabat,2025-05-17,6,11247.0,True
+CUST-6990,Mehdi Mansouri,mehdi.mansouri2@gmail.com,0672279162,Fes,2025-05-17,6,14048.0,True
+CUST-5295,Omar Haddad,omar.haddad8@gmail.com,0679462961,Kenitra,2025-05-17,7,13180.0,True
+CUST-5357,Lina Chraibi,lina.chraibi98@gmail.com,0630788133,Rabat,2025-05-17,3,2053.0,True
+CUST-6191,Nour Haddad,nour.haddad58@gmail.com,0602462396,Rabat,2025-05-18,16,648.0,True
+CUST-6697,Nour Idrissi,,0603537425,Tetouan,2025-05-18,5,12506.0,False
+CUST-5753,Nour Mansouri,nour.mansouri68@gmail.com,0641254154,Agadir,2025-05-18,7,3987.0,True
+CUST-6174,Lina Benali,lina.benali43@gmail.com,0617495104,Rabat,2025-05-19,5,8154.0,True
+CUST-6077,Omar Chraibi,omar.chraibi87@gmail.com,0672418738,Rabat,2025-05-19,3,11928.0,True
+CUST-5333,Adam Benali,adam.benali87@gmail.com,0690052427,Fes,2025-05-19,24,6303.0,True
+CUST-6913,Lina Haddad,lina.haddad35@gmail.com,0648469407,Tangier,2025-05-20,18,3724.0,True
+CUST-5617,Lina El Amrani,lina.elamrani17@gmail.com,0674163114,Rabat,2025-05-20,5,10686.0,True
+CUST-5174,Karim Tazi,karim.tazi46@gmail.com,0607583990,Tangier,2025-05-20,19,13559.0,True
+CUST-6111,Hamza El Amrani,hamza.elamrani92@gmail.com,,Marrakech,2025-05-21,18,186.0,True
+CUST-6709,Fatima Mansouri,fatima.mansouri8@gmail.com,0641904373,Casablanca,2025-05-21,4,6311.0,True
+CUST-6186,Nour Chraibi,nour.chraibi87@gmail.com,0679661176,Agadir,2025-05-21,21,822.0,True
+CUST-5569,Mehdi Berrada,mehdi.berrada28@gmail.com,0604568020,Casablanca,2025-05-21,4,14872.0,True
+CUST-6029,Lina Idrissi,lina.idrissi16@gmail.com,0683091527,Casablanca,2025-05-21,12,6222.0,True
+CUST-5339,Meryem El Amrani,meryem.elamrani66@gmail.com,0605406754,Kenitra,2025-05-21,13,4748.0,True
+CUST-5816,Youssef Tazi,youssef.tazi51@gmail.com,0602922539,Casablanca,2025-05-22,13,417.0,True
+CUST-5351,Khadija Berrada,khadija.berrada82@gmail.com,0650292378,Tangier,2025-05-23,1,14430.0,True
+CUST-6398,Anas Chraibi,anas.chraibi50@gmail.com,0660569789,Casablanca,2025-05-23,21,10270.0,True
+CUST-5604,Karim El Amrani,karim.elamrani80@gmail.com,0675970802,Casablanca,2025-05-24,0,1839.0,True
+CUST-5756,Mehdi Fassi,mehdi.fassi96@gmail.com,0610905162,Casablanca,2025-05-25,23,13736.0,True
+CUST-5251,Karim Benali,karim.benali63@gmail.com,0653349679,Rabat,2025-05-26,18,7597.0,True
+CUST-5740,Meryem Chraibi,meryem.chraibi96@gmail.com,0645817540,Fes,2025-05-26,3,11406.0,True
+CUST-6666,Omar Idrissi,omar.idrissi88@gmail.com,0661594381,Agadir,2025-05-26,20,10334.0,True
+CUST-6841,Sara Tazi,sara.tazi47@gmail.com,0682842691,Casablanca,2025-05-26,15,9820.0,True
+CUST-6387,Khadija Idrissi,khadija.idrissi4@gmail.com,0691368816,Rabat,2025-05-26,12,7824.0,True
+CUST-6226,Anas Idrissi,anas.idrissi66@gmail.com,0657163330,Fes,2025-05-27,20,9014.0,True
+CUST-5192,Lina Chraibi,lina.chraibi19@gmail.com,0656079335,Agadir,2025-05-28,18,9573.0,True
+CUST-6232,Karim Chraibi,karim.chraibi99@gmail.com,0624153735,Tangier,2025-05-28,11,11968.0,True
+CUST-5706,Karim Mansouri,karim.mansouri98@gmail.com,0628882035,Meknes,2025-05-29,19,8050.0,True
+CUST-6034,Sara Berrada,sara.berrada14@gmail.com,0698590865,Casablanca,2025-05-29,13,7163.0,True
+CUST-5382,Youssef Berrada,youssef.berrada86@gmail.com,0629429343,Tangier,2025-05-29,22,8796.0,True
+CUST-5107,Fatima Chraibi,fatima.chraibi28@gmail.com,,Rabat,2025-05-30,7,13731.0,True
+CUST-6679,Youssef Tazi,youssef.tazi62@gmail.com,0697683050,Tangier,2025-05-31,12,10722.0,True
+CUST-6054,Anas Chraibi,anas.chraibi99@gmail.com,0696332252,Casablanca,2025-05-31,18,690.0,True
+CUST-6596,Karim Mansouri,karim.mansouri6@gmail.com,0639469848,Casablanca,2025-06-01,11,8528.0,True
+CUST-5505,Hamza Mansouri,hamza.mansouri97@gmail.com,0632293550,Fes,2025-06-01,23,1951.0,True
+CUST-6069,Youssef Tazi,youssef.tazi15@gmail.com,0615878518,Casablanca,2025-06-01,16,5689.0,True
+CUST-5951,Youssef Idrissi,,0674830287,Rabat,2025-06-02,3,7618.0,False
+CUST-5364,Fatima Chraibi,fatima.chraibi97@gmail.com,0629957662,Oujda,2025-06-02,6,13528.0,True
+CUST-6192,Adam Fassi,adam.fassi79@gmail.com,0628340222,Kenitra,2025-06-03,8,4975.0,True
+CUST-5090,Meryem Berrada,meryem.berrada85@gmail.com,0688403385,Casablanca,2025-06-03,11,3032.0,True
+CUST-6617,Nour Benali,nour.benali18@gmail.com,0651327479,Agadir,2025-06-04,8,4011.0,True
+CUST-6331,Fatima El Amrani,fatima.elamrani58@gmail.com,0631666935,Casablanca,2025-06-04,10,12785.0,True
+CUST-5921,Salma Idrissi,salma.idrissi82@gmail.com,0617255714,Casablanca,2025-06-04,16,5556.0,True
+CUST-6826,Adam Fassi,adam.fassi59@gmail.com,0647396558,Fes,2025-06-05,10,676.0,True
+CUST-6037,Nour El Amrani,,0686757979,Meknes,2025-06-05,23,12875.0,False
+CUST-6761,Yasmine Alaoui,yasmine.alaoui80@gmail.com,0640845622,Marrakech,2025-06-05,13,36.0,True
+CUST-5582,Karim Berrada,karim.berrada24@gmail.com,0643580462,Agadir,2025-06-06,23,14661.0,True
+CUST-5276,Anas Tazi,,0607697288,Agadir,2025-06-08,10,33.0,False
+CUST-6526,Salma Benali,salma.benali61@gmail.com,0691816721,Agadir,2025-06-09,2,6776.0,True
+CUST-6861,Sara Fassi,sara.fassi67@gmail.com,0651140352,Fes,2025-06-09,9,9147.0,True
+CUST-5963,Salma Mansouri,salma.mansouri30@gmail.com,0675025377,Kenitra,2025-06-10,22,14096.0,True
+CUST-5434,Meryem Tazi,meryem.tazi4@gmail.com,0656395411,Marrakech,2025-06-10,5,13585.0,True
+CUST-5414,Fatima Idrissi,fatima.idrissi22@gmail.com,0677598608,Tangier,2025-06-10,6,11387.0,True
+CUST-6123,Yasmine El Amrani,yasmine.elamrani20@gmail.com,0689727780,Tetouan,2025-06-10,1,7719.0,True
+CUST-5551,Hamza Alaoui,,0672912787,Agadir,2025-06-11,12,3506.0,False
+CUST-6510,Youssef Haddad,youssef.haddad15@gmail.com,0645957564,Tangier,2025-06-11,2,7205.0,True
+CUST-6907,Hamza Chraibi,hamza.chraibi99@gmail.com,0645008274,Casablanca,2025-06-11,21,12926.0,True
+CUST-5464,Fatima Idrissi,fatima.idrissi20@gmail.com,0617539211,Casablanca,2025-06-13,23,8576.0,True
+CUST-6749,Nour Alaoui,nour.alaoui60@gmail.com,0675520079,Fes,2025-06-13,20,7776.0,True
+CUST-5114,Yasmine Alaoui,yasmine.alaoui74@gmail.com,0630689595,Kenitra,2025-06-14,15,6182.0,True
+CUST-6410,Lina Fassi,lina.fassi96@gmail.com,0613449382,Marrakech,2025-06-15,14,5344.0,True
+CUST-5833,Youssef Idrissi,youssef.idrissi68@gmail.com,0615064764,Tetouan,2025-06-15,4,13462.0,True
+CUST-6601,Omar Mansouri,omar.mansouri21@gmail.com,0651446974,Casablanca,2025-06-15,18,8941.0,True
+CUST-6027,Lina Haddad,lina.haddad49@gmail.com,0683112095,Agadir,2025-06-15,16,945.0,True
+CUST-6953,Youssef Berrada,youssef.berrada5@gmail.com,0672576512,Casablanca,2025-06-17,9,979.0,True
+CUST-6882,Lina Tazi,lina.tazi25@gmail.com,0665736549,Rabat,2025-06-18,16,296.0,True
+CUST-6330,Khadija Mansouri,khadija.mansouri24@gmail.com,0632763037,Casablanca,2025-06-18,9,3535.0,True
+CUST-6042,Omar El Amrani,omar.elamrani42@gmail.com,0615508899,Tetouan,2025-06-19,21,14875.0,True
+CUST-5128,Adam Fassi,adam.fassi28@gmail.com,0622795283,Casablanca,2025-06-20,0,4587.0,True
+CUST-6693,Salma Benali,salma.benali24@gmail.com,0679503569,Casablanca,2025-06-20,17,10014.0,True
+CUST-6677,Fatima Alaoui,fatima.alaoui44@gmail.com,0649964670,Marrakech,2025-06-20,0,6661.0,True
+CUST-5344,Adam Mansouri,adam.mansouri20@gmail.com,0617640773,Rabat,2025-06-21,1,2152.0,True
+CUST-6267,Sara Idrissi,sara.idrissi60@gmail.com,0648599324,Casablanca,2025-06-21,8,11406.0,True
+CUST-5648,Sara Benali,sara.benali42@gmail.com,0655199173,Kenitra,2025-06-21,24,14509.0,True
+CUST-5411,Anas Chraibi,,0632249183,Tangier,2025-06-21,1,2137.0,False
+CUST-6837,Mehdi Mansouri,,0694674547,Meknes,2025-06-22,4,10344.0,False
+CUST-5820,Adam Tazi,adam.tazi47@gmail.com,0607963389,Fes,2025-06-22,9,12372.0,True
+CUST-6099,Fatima Alaoui,fatima.alaoui2@gmail.com,0601139738,Tangier,2025-06-22,13,10606.0,True
+CUST-6804,Sara Alaoui,sara.alaoui71@gmail.com,0680591601,Marrakech,2025-06-22,5,11401.0,True
+CUST-6225,Omar Tazi,omar.tazi18@gmail.com,0602492076,Rabat,2025-06-23,13,4383.0,True
+CUST-5098,Nour Fassi,nour.fassi73@gmail.com,0664304600,Rabat,2025-06-23,10,2441.0,True
+CUST-5804,Karim Tazi,karim.tazi46@gmail.com,0620741522,Marrakech,2025-06-23,6,9895.0,True
+CUST-5021,Yasmine Alaoui,yasmine.alaoui4@gmail.com,0677171918,Casablanca,2025-06-23,24,176.0,True
+CUST-5169,Sara Mansouri,sara.mansouri82@gmail.com,0699028072,Casablanca,2025-06-23,5,4947.0,True
+CUST-5483,Mehdi Benali,mehdi.benali44@gmail.com,0677111801,Meknes,2025-06-24,18,2605.0,True
+CUST-5918,Meryem Chraibi,meryem.chraibi35@gmail.com,0644216353,Rabat,2025-06-24,21,10595.0,True
+CUST-5678,Omar Tazi,omar.tazi21@gmail.com,0642083891,Tangier,2025-06-25,10,1721.0,True
+CUST-6120,Lina Tazi,lina.tazi40@gmail.com,0650992879,Rabat,2025-06-25,19,6150.0,True
+CUST-5318,Yasmine Idrissi,yasmine.idrissi51@gmail.com,0681293286,Rabat,2025-06-25,14,5687.0,True
+CUST-5498,Adam Mansouri,adam.mansouri79@gmail.com,0651461365,Fes,2025-06-25,0,7242.0,True
+CUST-6388,Nour Alaoui,nour.alaoui17@gmail.com,0693009989,Casablanca,2025-06-26,14,3093.0,True
+CUST-5868,Hamza Fassi,hamza.fassi75@gmail.com,0692682939,Casablanca,2025-06-26,6,5799.0,True
+CUST-6426,Lina Alaoui,lina.alaoui92@gmail.com,0679655613,Rabat,2025-06-26,12,2515.0,True
+CUST-5161,Omar Mansouri,omar.mansouri31@gmail.com,0632095183,Tetouan,2025-06-26,22,6847.0,True
+CUST-6085,Salma Tazi,salma.tazi59@gmail.com,0697472050,Kenitra,2025-06-28,14,3867.0,True
+CUST-6669,Khadija Benali,khadija.benali6@gmail.com,0683290346,Agadir,2025-06-29,19,5644.0,True
+CUST-6348,Nour Haddad,nour.haddad96@gmail.com,0644539246,Tangier,2025-06-29,16,1411.0,True
+CUST-5738,Nour Chraibi,nour.chraibi86@gmail.com,0621903901,Casablanca,2025-06-29,2,5374.0,True
+CUST-5511,Karim Chraibi,karim.chraibi83@gmail.com,0616409848,Marrakech,2025-06-29,5,6068.0,True
+CUST-6442,Mehdi Chraibi,mehdi.chraibi73@gmail.com,0619002962,Tetouan,2025-06-30,20,1703.0,True
+CUST-6922,Nour Benali,nour.benali65@gmail.com,,Agadir,2025-06-30,17,9117.0,True
+CUST-6830,Hamza Alaoui,hamza.alaoui81@gmail.com,0674100411,Tangier,2025-06-30,20,4208.0,True
+CUST-6575,Anas Chraibi,anas.chraibi53@gmail.com,0681237401,Marrakech,2025-06-30,15,14512.0,True
+CUST-6864,Youssef Idrissi,,0666253394,Casablanca,2025-07-01,15,10108.0,False
+CUST-6538,Mehdi Mansouri,mehdi.mansouri98@gmail.com,0615653060,Marrakech,2025-07-01,5,14490.0,True
+CUST-5928,Salma Haddad,salma.haddad76@gmail.com,0673765935,Marrakech,2025-07-02,16,6442.0,True
+CUST-6619,Anas Tazi,anas.tazi62@gmail.com,0621558948,Marrakech,2025-07-02,10,7732.0,True
+CUST-6807,Sara El Amrani,sara.elamrani96@gmail.com,0658770942,Casablanca,2025-07-02,17,6469.0,True
+CUST-6116,Salma Berrada,salma.berrada2@gmail.com,0693742332,Casablanca,2025-07-03,23,12721.0,True
+CUST-6353,Khadija Idrissi,khadija.idrissi67@gmail.com,0648232011,Rabat,2025-07-03,2,11479.0,True
+CUST-6074,Anas Tazi,anas.tazi48@gmail.com,0608111208,Marrakech,2025-07-05,8,10992.0,True
+CUST-5457,Salma Berrada,salma.berrada37@gmail.com,0659353021,Agadir,2025-07-05,7,12189.0,True
+CUST-6172,Yasmine Fassi,yasmine.fassi7@gmail.com,0677764398,Marrakech,2025-07-05,24,1061.0,True
+CUST-6107,Khadija Fassi,khadija.fassi28@gmail.com,0698105929,Meknes,2025-07-05,13,5453.0,True
+CUST-6147,Sara Tazi,sara.tazi32@gmail.com,0677129616,Oujda,2025-07-05,23,3722.0,True
+CUST-5191,Karim El Amrani,karim.elamrani38@gmail.com,0647863447,Rabat,2025-07-06,18,8041.0,True
+CUST-6234,Salma Tazi,salma.tazi66@gmail.com,0607231868,Marrakech,2025-07-06,18,11693.0,True
+CUST-6781,Hamza Alaoui,hamza.alaoui89@gmail.com,0652396045,Rabat,2025-07-06,11,248.0,True
+CUST-5020,Salma Alaoui,,0619818963,Marrakech,2025-07-06,12,5690.0,False
+CUST-6767,Hamza Tazi,hamza.tazi79@gmail.com,0652934505,Rabat,2025-07-06,14,14430.0,True
+CUST-5027,Salma Idrissi,salma.idrissi20@gmail.com,0614020678,Kenitra,2025-07-07,24,13204.0,True
+CUST-6263,Mehdi Benali,mehdi.benali58@gmail.com,0625524161,Marrakech,2025-07-07,5,7785.0,True
+CUST-6986,Karim Mansouri,karim.mansouri3@gmail.com,0697612464,Fes,2025-07-07,16,11390.0,True
+CUST-6569,Khadija Mansouri,khadija.mansouri5@gmail.com,0642819813,Meknes,2025-07-07,18,5832.0,True
+CUST-6026,Karim Tazi,karim.tazi77@gmail.com,0602529553,Marrakech,2025-07-07,2,14539.0,True
+CUST-6082,Mehdi Idrissi,mehdi.idrissi43@gmail.com,0693096823,Rabat,2025-07-08,16,11301.0,True
+CUST-6647,Karim El Amrani,karim.elamrani96@gmail.com,0630034028,Marrakech,2025-07-08,12,452.0,True
+CUST-6302,Youssef Haddad,youssef.haddad61@gmail.com,0690681419,Oujda,2025-07-08,18,10664.0,True
+CUST-6412,Nour Haddad,,0677426877,Marrakech,2025-07-08,18,3412.0,False
+CUST-5404,Adam Benali,adam.benali80@gmail.com,0677864306,Rabat,2025-07-09,7,14598.0,True
+CUST-6249,Youssef Benali,youssef.benali28@gmail.com,0634033358,Rabat,2025-07-09,11,11777.0,True
+CUST-6162,Yasmine Alaoui,yasmine.alaoui29@gmail.com,0661684461,Tetouan,2025-07-09,23,12900.0,True
+CUST-5441,Yasmine El Amrani,yasmine.elamrani57@gmail.com,0618766469,Marrakech,2025-07-09,4,2594.0,True
+CUST-5477,Omar Mansouri,omar.mansouri73@gmail.com,0693978596,Agadir,2025-07-09,19,5584.0,True
+CUST-5656,Nour Chraibi,nour.chraibi44@gmail.com,,Tangier,2025-07-09,20,10398.0,True
+CUST-6875,Yasmine Idrissi,yasmine.idrissi69@gmail.com,0605358257,Marrakech,2025-07-09,4,3575.0,True
+CUST-6932,Fatima Haddad,fatima.haddad51@gmail.com,0692068891,Tetouan,2025-07-10,1,955.0,True
+CUST-5089,Nour Fassi,nour.fassi58@gmail.com,0623351094,Fes,2025-07-10,2,14280.0,True
+CUST-6216,Adam Haddad,adam.haddad10@gmail.com,0695801563,Casablanca,2025-07-12,20,72.0,True
+CUST-6465,Meryem Tazi,meryem.tazi83@gmail.com,0616892381,Rabat,2025-07-12,6,2757.0,True
+CUST-6062,Anas Benali,anas.benali77@gmail.com,0653739985,Rabat,2025-07-13,5,1326.0,True
+CUST-6012,Hamza Berrada,hamza.berrada31@gmail.com,0632863060,Rabat,2025-07-14,8,13332.0,True
+CUST-6854,Lina Berrada,lina.berrada99@gmail.com,0655484844,Marrakech,2025-07-14,23,1704.0,True
+CUST-6219,Hamza Idrissi,hamza.idrissi53@gmail.com,0639300562,Casablanca,2025-07-14,21,7823.0,True
+CUST-5334,Anas El Amrani,anas.elamrani84@gmail.com,0616758878,Rabat,2025-07-14,20,6987.0,True
+CUST-6597,Anas Mansouri,anas.mansouri84@gmail.com,0639086483,Rabat,2025-07-14,8,285.0,True
+CUST-6462,Sara Idrissi,sara.idrissi37@gmail.com,0607569282,Marrakech,2025-07-15,21,8020.0,True
+CUST-5621,Mehdi Berrada,mehdi.berrada68@gmail.com,0660371307,Rabat,2025-07-16,21,14086.0,True
+CUST-5326,Salma Haddad,salma.haddad50@gmail.com,0658171302,Fes,2025-07-16,22,12831.0,True
+CUST-6209,Sara Fassi,sara.fassi55@gmail.com,0613355076,Casablanca,2025-07-16,7,5244.0,True
+CUST-5853,Meryem Benali,meryem.benali3@gmail.com,0633833278,Casablanca,2025-07-16,7,3631.0,True
+CUST-6672,Adam Fassi,adam.fassi50@gmail.com,0678943556,Marrakech,2025-07-18,0,2572.0,True
+CUST-5924,Omar Idrissi,omar.idrissi15@gmail.com,0641556867,Casablanca,2025-07-18,9,12174.0,True
+CUST-6665,Meryem Fassi,meryem.fassi47@gmail.com,0621983532,Casablanca,2025-07-19,8,9512.0,True
+CUST-6856,Karim Fassi,karim.fassi8@gmail.com,0695120964,Rabat,2025-07-19,18,9164.0,True
+CUST-6073,Salma Berrada,salma.berrada39@gmail.com,0640440144,Casablanca,2025-07-20,11,5764.0,True
+CUST-6611,Meryem Berrada,meryem.berrada67@gmail.com,0642852550,Casablanca,2025-07-20,19,3604.0,True
+CUST-6654,Meryem Fassi,meryem.fassi89@gmail.com,0614049499,Tangier,2025-07-20,6,6568.0,True
+CUST-6719,Fatima Alaoui,fatima.alaoui78@gmail.com,0627058513,Casablanca,2025-07-21,7,7694.0,True
+CUST-5913,Youssef Haddad,youssef.haddad42@gmail.com,0676367629,Agadir,2025-07-21,12,12325.0,True
+CUST-6503,Fatima Mansouri,fatima.mansouri89@gmail.com,0676272911,Casablanca,2025-07-22,1,14735.0,True
+CUST-5651,Hamza Fassi,hamza.fassi69@gmail.com,0671086632,Agadir,2025-07-22,14,12046.0,True
+CUST-5681,Mehdi El Amrani,mehdi.elamrani60@gmail.com,0641753899,Casablanca,2025-07-22,19,5987.0,True
+CUST-5671,Meryem Idrissi,meryem.idrissi90@gmail.com,0642394778,Kenitra,2025-07-23,13,1888.0,True
+CUST-5904,Adam Tazi,adam.tazi65@gmail.com,0699499621,Rabat,2025-07-24,3,3681.0,True
+CUST-5748,Khadija Fassi,khadija.fassi35@gmail.com,0664146709,Marrakech,2025-07-24,21,3931.0,True
+CUST-6927,Khadija Chraibi,khadija.chraibi87@gmail.com,0603894010,Casablanca,2025-07-25,0,11826.0,True
+CUST-5427,Lina El Amrani,lina.elamrani28@gmail.com,0621897145,Casablanca,2025-07-25,17,11365.0,True
+CUST-5735,Hamza Berrada,hamza.berrada77@gmail.com,,Casablanca,2025-07-25,6,11672.0,True
+CUST-6113,Hamza Fassi,hamza.fassi31@gmail.com,0613660087,Agadir,2025-07-25,7,8062.0,True
+CUST-5321,Omar Chraibi,omar.chraibi87@gmail.com,0664936635,Casablanca,2025-07-25,6,6461.0,True
+CUST-6760,Anas Haddad,anas.haddad50@gmail.com,0651760078,Fes,2025-07-25,12,2017.0,True
+CUST-6583,Lina Fassi,lina.fassi65@gmail.com,0623808776,Fes,2025-07-26,10,1952.0,True
+CUST-6585,Fatima Berrada,fatima.berrada84@gmail.com,0682663661,Fes,2025-07-26,9,12905.0,True
+CUST-6564,Hamza Chraibi,hamza.chraibi38@gmail.com,0604678173,Oujda,2025-07-27,20,14438.0,True
+CUST-5559,Omar Tazi,omar.tazi59@gmail.com,0641290941,Marrakech,2025-07-27,12,9540.0,True
+CUST-6533,Salma El Amrani,,0606896073,Fes,2025-07-27,7,14765.0,False
+CUST-6455,Khadija Tazi,,0697964169,Tetouan,2025-07-27,5,14098.0,False
+CUST-5168,Omar El Amrani,omar.elamrani26@gmail.com,0690862422,Tetouan,2025-07-27,5,10661.0,True
+CUST-5104,Fatima Berrada,fatima.berrada34@gmail.com,0619261899,Tangier,2025-07-28,8,9284.0,True
+CUST-5842,Hamza Chraibi,hamza.chraibi93@gmail.com,0639484279,Casablanca,2025-07-28,17,11319.0,True
+CUST-6372,Lina Haddad,lina.haddad85@gmail.com,0648021872,Rabat,2025-07-28,5,317.0,True
+CUST-6213,Omar Chraibi,omar.chraibi15@gmail.com,0686767470,Meknes,2025-07-28,5,12134.0,True
+CUST-6007,Karim Chraibi,karim.chraibi98@gmail.com,0680867281,Rabat,2025-07-28,5,12045.0,True
+CUST-5173,Lina Tazi,lina.tazi35@gmail.com,0638840948,Casablanca,2025-07-29,4,1163.0,True
+CUST-6041,Karim Alaoui,,0690834384,Fes,2025-07-29,24,9853.0,False
+CUST-5518,Omar Tazi,omar.tazi39@gmail.com,0684024118,Agadir,2025-07-30,15,11919.0,True
+CUST-6562,Khadija Alaoui,khadija.alaoui21@gmail.com,0661627174,Tangier,2025-07-30,8,4210.0,True
+CUST-5142,Karim Idrissi,karim.idrissi98@gmail.com,0666656264,Casablanca,2025-07-30,15,1893.0,True
+CUST-5003,Hamza Benali,hamza.benali32@gmail.com,0656457493,Fes,2025-07-30,7,13103.0,True
+CUST-5263,Youssef Alaoui,youssef.alaoui64@gmail.com,0622422762,Casablanca,2025-07-31,8,2514.0,True
+CUST-5007,Sara Tazi,sara.tazi51@gmail.com,0604110712,Oujda,2025-08-01,8,4176.0,True
+CUST-5553,Salma Chraibi,salma.chraibi1@gmail.com,0692357018,Rabat,2025-08-01,13,11410.0,True
+CUST-5961,Karim Benali,karim.benali46@gmail.com,0689732476,Rabat,2025-08-02,7,14826.0,True
+CUST-6299,Lina Chraibi,lina.chraibi64@gmail.com,0652742778,Tangier,2025-08-02,18,8780.0,True
+CUST-5727,Hamza Chraibi,hamza.chraibi98@gmail.com,0653780976,Rabat,2025-08-02,22,9033.0,True
+CUST-5724,Omar Mansouri,omar.mansouri83@gmail.com,0685825282,Casablanca,2025-08-02,1,1744.0,True
+CUST-5439,Omar El Amrani,omar.elamrani15@gmail.com,0659001076,Agadir,2025-08-02,12,1155.0,True
+CUST-5353,Lina Fassi,lina.fassi24@gmail.com,0692107197,Casablanca,2025-08-03,5,3844.0,True
+CUST-6280,Karim El Amrani,karim.elamrani35@gmail.com,0636022461,Casablanca,2025-08-03,11,7248.0,True
+CUST-5179,Mehdi Idrissi,mehdi.idrissi7@gmail.com,0618934853,Fes,2025-08-03,18,12491.0,True
+CUST-6140,Omar El Amrani,omar.elamrani75@gmail.com,0651586419,Agadir,2025-08-03,12,9427.0,True
+CUST-6189,Lina Berrada,lina.berrada27@gmail.com,0666330732,Marrakech,2025-08-04,2,13787.0,True
+CUST-6919,Nour Idrissi,nour.idrissi95@gmail.com,0650349603,Tangier,2025-08-04,19,13180.0,True
+CUST-5076,Meryem Benali,meryem.benali31@gmail.com,0672222241,Casablanca,2025-08-04,0,8641.0,True
+CUST-6868,Nour Berrada,nour.berrada34@gmail.com,0614209295,Tangier,2025-08-04,19,6961.0,True
+CUST-6296,Salma Berrada,salma.berrada40@gmail.com,0630502725,Marrakech,2025-08-05,22,2633.0,True
+CUST-6944,Fatima Benali,fatima.benali56@gmail.com,0640715933,Fes,2025-08-05,10,10819.0,True
+CUST-5685,Hamza Alaoui,hamza.alaoui12@gmail.com,0681547803,Casablanca,2025-08-05,15,13416.0,True
+CUST-6003,Fatima El Amrani,fatima.elamrani96@gmail.com,0660879668,Fes,2025-08-05,19,4225.0,True
+CUST-5515,Youssef Alaoui,youssef.alaoui50@gmail.com,0617440233,Rabat,2025-08-06,1,11039.0,True
+CUST-5102,Meryem Benali,meryem.benali79@gmail.com,0605911656,Casablanca,2025-08-06,17,2022.0,True
+CUST-6478,Sara Benali,sara.benali58@gmail.com,0621414700,Rabat,2025-08-06,4,12605.0,True
+CUST-5497,Mehdi Haddad,mehdi.haddad85@gmail.com,0650118577,Agadir,2025-08-06,21,11720.0,True
+CUST-5200,Mehdi Chraibi,mehdi.chraibi67@gmail.com,0658851161,Tangier,2025-08-07,16,2966.0,True
+CUST-6151,Hamza Idrissi,hamza.idrissi31@gmail.com,0653805597,Casablanca,2025-08-07,6,3602.0,True
+CUST-6371,Salma Benali,salma.benali39@gmail.com,0605936188,Marrakech,2025-08-08,17,12919.0,True
+CUST-5227,Adam Mansouri,adam.mansouri64@gmail.com,0620568799,Rabat,2025-08-08,9,4683.0,True
+CUST-5902,Sara Haddad,sara.haddad38@gmail.com,0639539363,Casablanca,2025-08-09,15,9892.0,True
+CUST-6164,Youssef Benali,youssef.benali31@gmail.com,0698156553,Oujda,2025-08-09,2,13704.0,True
+CUST-6713,Karim Tazi,karim.tazi22@gmail.com,0625251995,Marrakech,2025-08-09,12,2647.0,True
+CUST-5389,Yasmine Fassi,yasmine.fassi24@gmail.com,0662394379,Agadir,2025-08-09,8,486.0,True
+CUST-5476,Anas Haddad,anas.haddad6@gmail.com,0661871360,Meknes,2025-08-10,10,6182.0,True
+CUST-5589,Nour Chraibi,nour.chraibi9@gmail.com,0681123517,Kenitra,2025-08-11,10,418.0,True
+CUST-5328,Mehdi Mansouri,mehdi.mansouri36@gmail.com,0619654180,Tangier,2025-08-11,22,4661.0,True
+CUST-5697,Karim Chraibi,karim.chraibi22@gmail.com,0603501360,Casablanca,2025-08-11,14,1629.0,True
+CUST-6843,Youssef Tazi,youssef.tazi85@gmail.com,0616090877,Rabat,2025-08-11,4,5010.0,True
+CUST-6429,Meryem Tazi,meryem.tazi56@gmail.com,0611401110,Oujda,2025-08-11,7,8639.0,True
+CUST-6626,Salma Haddad,salma.haddad35@gmail.com,,Casablanca,2025-08-11,22,13471.0,True
+CUST-5141,Sara Chraibi,sara.chraibi65@gmail.com,0653108470,Oujda,2025-08-11,3,1690.0,True
+CUST-6844,Hamza Fassi,hamza.fassi7@gmail.com,0680513138,Fes,2025-08-12,11,12600.0,True
+CUST-5907,Lina Berrada,lina.berrada41@gmail.com,0610555744,Meknes,2025-08-12,24,4129.0,True
+CUST-6842,Mehdi Alaoui,mehdi.alaoui1@gmail.com,,Casablanca,2025-08-13,15,5830.0,True
+CUST-6824,Mehdi El Amrani,mehdi.elamrani57@gmail.com,0616289366,Kenitra,2025-08-13,22,11695.0,True
+CUST-5063,Youssef Chraibi,youssef.chraibi33@gmail.com,0629730464,Casablanca,2025-08-14,11,11269.0,True
+CUST-5694,Sara Tazi,sara.tazi83@gmail.com,0620471583,Marrakech,2025-08-14,5,13712.0,True
+CUST-5702,Youssef El Amrani,youssef.elamrani40@gmail.com,0614602927,Casablanca,2025-08-14,10,13461.0,True
+CUST-6763,Meryem Berrada,meryem.berrada88@gmail.com,0645746171,Casablanca,2025-08-14,6,6589.0,True
+CUST-6039,Lina Idrissi,lina.idrissi62@gmail.com,0689831464,Agadir,2025-08-14,21,367.0,True
+CUST-5294,Salma Berrada,salma.berrada67@gmail.com,0627785177,Casablanca,2025-08-15,5,171.0,True
+CUST-6704,Lina El Amrani,lina.elamrani78@gmail.com,0614540982,Rabat,2025-08-15,11,4990.0,True
+CUST-6292,Youssef Benali,youssef.benali29@gmail.com,0615175592,Casablanca,2025-08-15,18,10380.0,True
+CUST-5555,Salma Berrada,salma.berrada34@gmail.com,0688298208,Casablanca,2025-08-15,7,9544.0,True
+CUST-6365,Anas El Amrani,anas.elamrani16@gmail.com,0604332845,Tetouan,2025-08-15,5,12774.0,True
+CUST-6276,Salma Berrada,salma.berrada67@gmail.com,0666341950,Meknes,2025-08-16,22,14861.0,True
+CUST-5867,Anas Benali,anas.benali88@gmail.com,0684454879,Marrakech,2025-08-17,19,10620.0,True
+CUST-6991,Mehdi El Amrani,mehdi.elamrani49@gmail.com,0693763741,Rabat,2025-08-17,5,8762.0,True
+CUST-5945,Meryem Fassi,meryem.fassi78@gmail.com,0645178585,Casablanca,2025-08-17,20,2332.0,True
+CUST-6390,Adam Chraibi,adam.chraibi50@gmail.com,0655377045,Casablanca,2025-08-18,22,3167.0,True
+CUST-5821,Youssef Idrissi,youssef.idrissi93@gmail.com,0654818202,Fes,2025-08-18,18,1898.0,True
+CUST-6916,Yasmine El Amrani,yasmine.elamrani42@gmail.com,0611176520,Casablanca,2025-08-18,13,7146.0,True
+CUST-5267,Meryem El Amrani,meryem.elamrani75@gmail.com,0643466338,Casablanca,2025-08-19,21,14049.0,True
+CUST-6616,Sara Mansouri,sara.mansouri64@gmail.com,0621002505,Kenitra,2025-08-20,14,9336.0,True
+CUST-6413,Mehdi Mansouri,mehdi.mansouri50@gmail.com,0600783609,Casablanca,2025-08-20,0,7450.0,True
+CUST-6759,Karim Haddad,karim.haddad48@gmail.com,0604828277,Fes,2025-08-20,21,14199.0,True
+CUST-6771,Anas Benali,anas.benali99@gmail.com,0632106368,Tetouan,2025-08-21,17,5552.0,True
+CUST-5595,Adam Haddad,adam.haddad94@gmail.com,0631409486,Casablanca,2025-08-23,13,4994.0,True
+CUST-6090,Meryem Alaoui,meryem.alaoui42@gmail.com,0689974274,Rabat,2025-08-23,3,1308.0,True
+CUST-6250,Salma Berrada,salma.berrada52@gmail.com,0608779410,Casablanca,2025-08-23,21,4734.0,True
+CUST-6960,Mehdi Chraibi,,0629262222,Casablanca,2025-08-24,10,11932.0,False
+CUST-6970,Mehdi Berrada,,0634504982,Tangier,2025-08-24,18,218.0,False
+CUST-6339,Meryem Chraibi,,0696558698,Marrakech,2025-08-24,4,1390.0,False
+CUST-6511,Meryem Berrada,meryem.berrada3@gmail.com,0663196403,Fes,2025-08-24,15,12843.0,True
+CUST-5309,Khadija El Amrani,khadija.elamrani20@gmail.com,0609440276,Fes,2025-08-25,3,12402.0,True
+CUST-5977,Anas Berrada,anas.berrada8@gmail.com,0638603659,Meknes,2025-08-25,17,2843.0,True
+CUST-6827,Nour Benali,nour.benali40@gmail.com,0603277076,Rabat,2025-08-25,22,4158.0,True
+CUST-6649,Salma Fassi,salma.fassi24@gmail.com,0617437669,Marrakech,2025-08-25,17,7702.0,True
+CUST-5778,Youssef Berrada,,0625020849,Marrakech,2025-08-26,21,1511.0,False
+CUST-6435,Meryem El Amrani,meryem.elamrani83@gmail.com,0602761207,Marrakech,2025-08-26,0,12605.0,True
+CUST-6791,Karim Fassi,karim.fassi20@gmail.com,0627870957,Marrakech,2025-08-28,19,8783.0,True
+CUST-6211,Karim El Amrani,karim.elamrani9@gmail.com,0621396293,Casablanca,2025-08-28,6,8679.0,True
+CUST-5206,Lina Idrissi,lina.idrissi45@gmail.com,0636949534,Casablanca,2025-08-28,21,6499.0,True
+CUST-5320,Meryem Mansouri,meryem.mansouri33@gmail.com,0676977617,Marrakech,2025-08-29,7,9546.0,True
+CUST-5522,Sara Haddad,sara.haddad76@gmail.com,0631473558,Casablanca,2025-08-29,24,2947.0,True
+CUST-6978,Karim El Amrani,karim.elamrani16@gmail.com,0659074239,Tangier,2025-08-29,12,2664.0,True
+CUST-5672,Mehdi Berrada,mehdi.berrada22@gmail.com,0630453140,Agadir,2025-08-29,3,1687.0,True
+CUST-6427,Hamza Chraibi,hamza.chraibi83@gmail.com,,Casablanca,2025-08-30,20,3877.0,True
+CUST-6718,Anas El Amrani,anas.elamrani9@gmail.com,,Agadir,2025-08-31,15,1292.0,True
+CUST-6806,Sara Chraibi,sara.chraibi70@gmail.com,0666427453,Kenitra,2025-08-31,13,10711.0,True
+CUST-6921,Khadija Mansouri,khadija.mansouri36@gmail.com,0641224805,Tangier,2025-08-31,0,2918.0,True
+CUST-6447,Mehdi El Amrani,mehdi.elamrani62@gmail.com,0608823955,Tangier,2025-08-31,15,14924.0,True
+CUST-5352,Fatima Alaoui,fatima.alaoui87@gmail.com,0629204499,Casablanca,2025-08-31,7,12884.0,True
+CUST-6185,Yasmine Benali,yasmine.benali12@gmail.com,0667966223,Marrakech,2025-09-01,21,1294.0,True
+CUST-5563,Lina Idrissi,lina.idrissi93@gmail.com,0610889365,Tangier,2025-09-01,21,9143.0,True
+CUST-5841,Mehdi Haddad,mehdi.haddad75@gmail.com,0676475765,Casablanca,2025-09-01,21,1130.0,True
+CUST-6487,Nour Alaoui,nour.alaoui13@gmail.com,0673755011,Marrakech,2025-09-04,21,3716.0,True
+CUST-6183,Adam Mansouri,adam.mansouri8@gmail.com,,Casablanca,2025-09-04,10,13508.0,True
+CUST-5323,Hamza Fassi,hamza.fassi74@gmail.com,0670319815,Agadir,2025-09-04,8,6710.0,True
+CUST-6589,Mehdi Fassi,mehdi.fassi65@gmail.com,0649463142,Marrakech,2025-09-05,24,13488.0,True
+CUST-5908,Sara Idrissi,sara.idrissi95@gmail.com,0634747975,Agadir,2025-09-05,17,5082.0,True
+CUST-5901,Nour Chraibi,nour.chraibi28@gmail.com,0641443729,Casablanca,2025-09-06,0,1576.0,True
+CUST-6251,Omar Benali,omar.benali53@gmail.com,0663145812,Casablanca,2025-09-06,8,6152.0,True
+CUST-5507,Lina Haddad,lina.haddad62@gmail.com,0671738026,Rabat,2025-09-07,10,8802.0,True
+CUST-6202,Karim El Amrani,karim.elamrani22@gmail.com,0693145054,Rabat,2025-09-07,7,8387.0,True
+CUST-6492,Youssef Haddad,youssef.haddad25@gmail.com,0622732376,Tangier,2025-09-07,19,1757.0,True
+CUST-5444,Fatima Haddad,fatima.haddad49@gmail.com,0657499963,Casablanca,2025-09-07,18,13358.0,True
+CUST-6862,Mehdi Alaoui,mehdi.alaoui67@gmail.com,0636818991,Rabat,2025-09-09,20,1174.0,True
+CUST-6246,Youssef Benali,youssef.benali36@gmail.com,0613702709,Fes,2025-09-09,1,13966.0,True
+CUST-6363,Meryem Haddad,meryem.haddad56@gmail.com,0656050673,Casablanca,2025-09-10,6,3509.0,True
+CUST-6322,Adam Fassi,adam.fassi34@gmail.com,0656022920,Marrakech,2025-09-10,7,2121.0,True
+CUST-6207,Anas Chraibi,anas.chraibi6@gmail.com,0640223367,Casablanca,2025-09-10,12,10398.0,True
+CUST-6100,Anas Idrissi,anas.idrissi96@gmail.com,0650886942,Oujda,2025-09-11,18,5803.0,True
+CUST-5346,Youssef Tazi,youssef.tazi50@gmail.com,0620979947,Casablanca,2025-09-11,16,5735.0,True
+CUST-5905,Mehdi El Amrani,mehdi.elamrani54@gmail.com,0624935636,Rabat,2025-09-11,12,7419.0,True
+CUST-6031,Mehdi Alaoui,mehdi.alaoui3@gmail.com,0618218722,Casablanca,2025-09-11,15,12253.0,True
+CUST-6874,Adam Fassi,adam.fassi6@gmail.com,0605981434,Meknes,2025-09-12,6,5936.0,True
+CUST-5085,Salma Chraibi,salma.chraibi6@gmail.com,0610377838,Tetouan,2025-09-12,2,2691.0,True
+CUST-5881,Mehdi Mansouri,mehdi.mansouri20@gmail.com,0688590450,Casablanca,2025-09-12,6,1316.0,True
+CUST-6684,Karim Benali,karim.benali30@gmail.com,0665095526,Casablanca,2025-09-12,18,9323.0,True
+CUST-6088,Hamza Tazi,hamza.tazi68@gmail.com,0612995576,Agadir,2025-09-12,16,7453.0,True
+CUST-6890,Omar Fassi,omar.fassi93@gmail.com,0606046219,Casablanca,2025-09-13,6,10623.0,True
+CUST-6975,Fatima Haddad,fatima.haddad58@gmail.com,0645696285,Casablanca,2025-09-13,2,13430.0,True
+CUST-5930,Yasmine Alaoui,yasmine.alaoui60@gmail.com,0613257640,Casablanca,2025-09-13,4,3060.0,True
+CUST-6104,Meryem Alaoui,meryem.alaoui65@gmail.com,0612562252,Casablanca,2025-09-13,10,9867.0,True
+CUST-5914,Khadija Haddad,khadija.haddad3@gmail.com,0693124127,Agadir,2025-09-13,18,14724.0,True
+CUST-6968,Karim Tazi,karim.tazi97@gmail.com,0677345240,Oujda,2025-09-13,18,13001.0,True
+CUST-5886,Hamza Berrada,hamza.berrada35@gmail.com,0634383615,Tetouan,2025-09-14,6,8931.0,True
+CUST-5302,Hamza Chraibi,hamza.chraibi53@gmail.com,0647113005,Marrakech,2025-09-14,16,9799.0,True
+CUST-6032,Youssef Fassi,youssef.fassi32@gmail.com,0613195409,Casablanca,2025-09-14,0,2920.0,True
+CUST-6307,Mehdi Haddad,mehdi.haddad26@gmail.com,0635937455,Marrakech,2025-09-15,15,6678.0,True
+CUST-6608,Youssef Benali,youssef.benali23@gmail.com,0616849368,Casablanca,2025-09-15,21,13181.0,True
+CUST-6176,Youssef Idrissi,youssef.idrissi28@gmail.com,0679730759,Tetouan,2025-09-15,1,2927.0,True
+CUST-5455,Fatima Berrada,fatima.berrada18@gmail.com,,Oujda,2025-09-16,14,11400.0,True
+CUST-5912,Salma El Amrani,,0642372051,Marrakech,2025-09-16,10,4253.0,False
+CUST-5947,Karim Berrada,karim.berrada30@gmail.com,0664465934,Marrakech,2025-09-16,24,6322.0,True
+CUST-5065,Mehdi Haddad,mehdi.haddad24@gmail.com,0638227294,Oujda,2025-09-18,20,455.0,True
+CUST-6823,Mehdi Tazi,mehdi.tazi62@gmail.com,0680010347,Tangier,2025-09-18,21,7037.0,True
+CUST-5167,Salma Mansouri,salma.mansouri59@gmail.com,0642052821,Oujda,2025-09-18,16,8092.0,True
+CUST-5550,Lina Fassi,lina.fassi42@gmail.com,0696465790,Tangier,2025-09-19,20,7607.0,True
+CUST-6106,Meryem Idrissi,,0686574735,Tangier,2025-09-19,6,2877.0,False
+CUST-5541,Hamza Mansouri,hamza.mansouri80@gmail.com,0669744731,Casablanca,2025-09-19,10,14103.0,True
+CUST-6438,Lina Tazi,lina.tazi63@gmail.com,0694911943,Casablanca,2025-09-20,16,7834.0,True
+CUST-5216,Meryem Mansouri,meryem.mansouri45@gmail.com,0698569603,Tangier,2025-09-20,23,3846.0,True
+CUST-5183,Karim Mansouri,karim.mansouri15@gmail.com,0668011020,Rabat,2025-09-20,7,10663.0,True
+CUST-5543,Meryem Alaoui,,0661910404,Agadir,2025-09-20,5,11349.0,False
+CUST-6946,Salma Idrissi,salma.idrissi17@gmail.com,0648697932,Casablanca,2025-09-20,12,1975.0,True
+CUST-5392,Mehdi Fassi,mehdi.fassi87@gmail.com,0643537386,Tangier,2025-09-20,15,11447.0,True
+CUST-6452,Karim Tazi,karim.tazi37@gmail.com,0640734185,Rabat,2025-09-20,19,8974.0,True
+CUST-5096,Fatima Idrissi,fatima.idrissi79@gmail.com,0673331302,Tangier,2025-09-20,10,10715.0,True
+CUST-6832,Omar Chraibi,omar.chraibi3@gmail.com,0612533415,Marrakech,2025-09-21,1,2719.0,True
+CUST-6644,Adam Chraibi,adam.chraibi71@gmail.com,0623918746,Oujda,2025-09-21,17,11414.0,True
+CUST-5112,Adam Tazi,adam.tazi13@gmail.com,0676427705,Rabat,2025-09-21,7,1875.0,True
+CUST-5347,Khadija Idrissi,khadija.idrissi60@gmail.com,0610253087,Fes,2025-09-21,6,9557.0,True
+CUST-5327,Adam El Amrani,adam.elamrani41@gmail.com,0628469463,Rabat,2025-09-21,8,4003.0,True
+CUST-5866,Khadija Berrada,khadija.berrada16@gmail.com,0672199735,Agadir,2025-09-21,21,10227.0,True
+CUST-6075,Khadija Idrissi,khadija.idrissi7@gmail.com,0668628749,Fes,2025-09-21,3,9285.0,True
+CUST-5056,Mehdi Idrissi,mehdi.idrissi3@gmail.com,0611030225,Tangier,2025-09-22,22,14542.0,True
+CUST-5408,Yasmine Alaoui,yasmine.alaoui22@gmail.com,0627110158,Casablanca,2025-09-22,21,2790.0,True
+CUST-6893,Fatima Tazi,fatima.tazi87@gmail.com,0650740397,Rabat,2025-09-23,2,11527.0,True
+CUST-6358,Adam Alaoui,adam.alaoui71@gmail.com,0645140180,Marrakech,2025-09-23,5,14234.0,True
+CUST-6909,Youssef Mansouri,youssef.mansouri69@gmail.com,0600271174,Marrakech,2025-09-24,24,12030.0,True
+CUST-6615,Sara Benali,sara.benali16@gmail.com,0601229532,Tangier,2025-09-24,1,6718.0,True
+CUST-6758,Sara Haddad,sara.haddad81@gmail.com,0689177902,Agadir,2025-09-24,24,7081.0,True
+CUST-6311,Fatima Tazi,fatima.tazi18@gmail.com,0616077463,Casablanca,2025-09-24,18,959.0,True
+CUST-5438,Omar Benali,omar.benali94@gmail.com,0695909417,Rabat,2025-09-25,7,9013.0,True
+CUST-6080,Meryem Idrissi,meryem.idrissi13@gmail.com,0655297330,Rabat,2025-09-25,18,6629.0,True
+CUST-5815,Adam Alaoui,adam.alaoui30@gmail.com,0626084443,Agadir,2025-09-26,19,14936.0,True
+CUST-6051,Youssef Idrissi,youssef.idrissi62@gmail.com,0621299348,Oujda,2025-09-26,17,6949.0,True
+CUST-6203,Yasmine Tazi,,0672877520,Rabat,2025-09-26,1,3612.0,False
+CUST-5246,Hamza El Amrani,hamza.elamrani5@gmail.com,0622525599,Oujda,2025-09-26,4,3793.0,True
+CUST-5356,Youssef Alaoui,youssef.alaoui79@gmail.com,0615827769,Tetouan,2025-09-27,17,12099.0,True
+CUST-5767,Yasmine Idrissi,yasmine.idrissi48@gmail.com,0612334297,Agadir,2025-09-27,12,8736.0,True
+CUST-5586,Youssef Fassi,youssef.fassi63@gmail.com,0674933939,Casablanca,2025-09-28,24,9799.0,True
+CUST-5714,Omar Fassi,omar.fassi71@gmail.com,0693385644,Casablanca,2025-09-28,21,9739.0,True
+CUST-5394,Anas Mansouri,anas.mansouri77@gmail.com,0661046708,Agadir,2025-09-28,14,2986.0,True
+CUST-6125,Yasmine Idrissi,yasmine.idrissi93@gmail.com,0643409659,Marrakech,2025-09-28,17,6739.0,True
+CUST-5888,Salma Benali,salma.benali99@gmail.com,0686637539,Oujda,2025-09-29,8,5698.0,True
+CUST-5962,Hamza El Amrani,hamza.elamrani73@gmail.com,0675122454,Meknes,2025-09-29,8,5929.0,True
+CUST-6936,Adam Alaoui,adam.alaoui78@gmail.com,0662950262,Fes,2025-09-30,9,6085.0,True
+CUST-6595,Mehdi Fassi,mehdi.fassi94@gmail.com,0680470027,Tetouan,2025-09-30,7,6976.0,True
+CUST-5528,Fatima Berrada,fatima.berrada13@gmail.com,0625043565,Fes,2025-09-30,22,5257.0,True
+CUST-5768,Lina Tazi,lina.tazi77@gmail.com,,Rabat,2025-10-01,14,1612.0,True
+CUST-5953,Lina Chraibi,lina.chraibi86@gmail.com,,Marrakech,2025-10-02,0,14255.0,True
+CUST-5849,Lina Benali,lina.benali27@gmail.com,0688458320,Agadir,2025-10-02,16,10725.0,True
+CUST-5964,Hamza Mansouri,hamza.mansouri3@gmail.com,0632074304,Casablanca,2025-10-02,3,284.0,True
+CUST-5760,Khadija El Amrani,,0665027085,Tetouan,2025-10-02,12,13562.0,False
+CUST-5640,Yasmine El Amrani,yasmine.elamrani92@gmail.com,0678348216,Marrakech,2025-10-02,10,2590.0,True
+CUST-5838,Mehdi Fassi,mehdi.fassi69@gmail.com,0635999785,Tetouan,2025-10-02,13,10723.0,True
+CUST-6481,Lina Fassi,lina.fassi92@gmail.com,0680435559,Rabat,2025-10-02,9,950.0,True
+CUST-6802,Hamza Tazi,hamza.tazi82@gmail.com,0616392645,Casablanca,2025-10-03,13,2087.0,True
+CUST-5946,Nour Alaoui,,0646764364,Agadir,2025-10-03,12,11917.0,False
+CUST-5448,Hamza Mansouri,hamza.mansouri48@gmail.com,0604308202,Casablanca,2025-10-03,3,12827.0,True
+CUST-5233,Fatima Alaoui,fatima.alaoui47@gmail.com,0682761559,Agadir,2025-10-03,18,3407.0,True
+CUST-6482,Khadija Alaoui,khadija.alaoui49@gmail.com,0691329650,Casablanca,2025-10-03,22,13215.0,True
+CUST-6690,Adam El Amrani,adam.elamrani44@gmail.com,0608171723,Casablanca,2025-10-04,21,448.0,True
+CUST-5086,Mehdi Tazi,mehdi.tazi29@gmail.com,0609396817,Marrakech,2025-10-04,8,4652.0,True
+CUST-6888,Omar Tazi,omar.tazi76@gmail.com,0604580820,Oujda,2025-10-04,15,2487.0,True
+CUST-6853,Anas Haddad,anas.haddad74@gmail.com,0682198601,Marrakech,2025-10-04,13,12646.0,True
+CUST-6592,Youssef Berrada,youssef.berrada16@gmail.com,0665198118,Marrakech,2025-10-04,23,2345.0,True
+CUST-5398,Lina Berrada,lina.berrada3@gmail.com,0616987842,Casablanca,2025-10-04,18,3909.0,True
+CUST-6087,Salma Alaoui,salma.alaoui5@gmail.com,0635135943,Tetouan,2025-10-05,18,298.0,True
+CUST-5305,Yasmine Chraibi,yasmine.chraibi31@gmail.com,0629259975,Oujda,2025-10-05,4,11164.0,True
+CUST-5354,Lina El Amrani,lina.elamrani83@gmail.com,0663593800,Fes,2025-10-05,1,9615.0,True
+CUST-6873,Salma Fassi,salma.fassi88@gmail.com,0645054777,Casablanca,2025-10-05,15,6102.0,True
+CUST-5105,Nour Chraibi,nour.chraibi65@gmail.com,0666992980,Casablanca,2025-10-06,18,3043.0,True
+CUST-6941,Meryem El Amrani,meryem.elamrani48@gmail.com,0658354854,Meknes,2025-10-06,17,2147.0,True
+CUST-5808,Salma Alaoui,salma.alaoui9@gmail.com,0622194446,Rabat,2025-10-06,17,10587.0,True
+CUST-5624,Salma Berrada,salma.berrada20@gmail.com,0668690027,Rabat,2025-10-07,24,10606.0,True
+CUST-6356,Lina Haddad,lina.haddad1@gmail.com,0670995076,Agadir,2025-10-08,7,9435.0,True
+CUST-5038,Salma Mansouri,salma.mansouri46@gmail.com,0642995293,Casablanca,2025-10-08,9,8630.0,True
+CUST-6905,Mehdi El Amrani,mehdi.elamrani90@gmail.com,0693051589,Casablanca,2025-10-08,9,1052.0,True
+CUST-6359,Fatima Idrissi,fatima.idrissi63@gmail.com,0652161490,Casablanca,2025-10-09,16,11846.0,True
+CUST-6731,Yasmine Mansouri,yasmine.mansouri48@gmail.com,0658074069,Fes,2025-10-09,12,2880.0,True
+CUST-5409,Sara Idrissi,sara.idrissi93@gmail.com,0673845099,Oujda,2025-10-10,8,49.0,True
+CUST-6058,Meryem Chraibi,,0696689391,Casablanca,2025-10-10,6,3369.0,False
+CUST-5931,Khadija Alaoui,khadija.alaoui36@gmail.com,0606979399,Casablanca,2025-10-10,16,11175.0,True
+CUST-5561,Salma Idrissi,,0604214418,Rabat,2025-10-11,22,8669.0,False
+CUST-6493,Hamza El Amrani,hamza.elamrani47@gmail.com,0653020075,Marrakech,2025-10-11,5,8928.0,True
+CUST-6637,Fatima Benali,fatima.benali4@gmail.com,,Marrakech,2025-10-11,22,13794.0,True
+CUST-5513,Fatima El Amrani,fatima.elamrani32@gmail.com,0661571880,Casablanca,2025-10-12,5,13306.0,True
+CUST-6145,Fatima El Amrani,fatima.elamrani91@gmail.com,0626407758,Kenitra,2025-10-12,17,2413.0,True
+CUST-6400,Omar Idrissi,omar.idrissi87@gmail.com,0665125656,Rabat,2025-10-12,18,11041.0,True
+CUST-6756,Omar El Amrani,omar.elamrani95@gmail.com,0673355098,Fes,2025-10-12,16,9096.0,True
+CUST-5379,Fatima Tazi,fatima.tazi30@gmail.com,0618978391,Casablanca,2025-10-12,20,6263.0,True
+CUST-5631,Lina Idrissi,lina.idrissi61@gmail.com,0636552767,Agadir,2025-10-13,17,12510.0,True
+CUST-5719,Fatima Idrissi,fatima.idrissi30@gmail.com,0642436872,Fes,2025-10-14,15,14031.0,True
+CUST-6110,Khadija Benali,khadija.benali29@gmail.com,0674328414,Rabat,2025-10-14,11,4456.0,True
+CUST-6488,Youssef El Amrani,youssef.elamrani93@gmail.com,0634560901,Rabat,2025-10-14,7,2760.0,True
+CUST-6163,Lina Idrissi,,0616501361,Rabat,2025-10-14,21,8943.0,False
+CUST-6865,Lina Haddad,lina.haddad93@gmail.com,0607495347,Casablanca,2025-10-14,7,6624.0,True
+CUST-5285,Yasmine Benali,yasmine.benali63@gmail.com,0654484484,Casablanca,2025-10-14,1,10806.0,True
+CUST-6607,Yasmine Mansouri,yasmine.mansouri87@gmail.com,0678443524,Agadir,2025-10-15,15,3934.0,True
+CUST-5059,Hamza Berrada,,0694099544,Casablanca,2025-10-15,5,3592.0,False
+CUST-6825,Karim Tazi,karim.tazi57@gmail.com,0600551594,Oujda,2025-10-16,1,12515.0,True
+CUST-6910,Salma Benali,salma.benali77@gmail.com,0684303536,Marrakech,2025-10-16,13,13808.0,True
+CUST-5117,Sara Haddad,sara.haddad58@gmail.com,0691566055,Marrakech,2025-10-16,0,11460.0,True
+CUST-5851,Lina Mansouri,lina.mansouri16@gmail.com,0656261037,Tetouan,2025-10-17,18,5484.0,True
+CUST-5764,Meryem Mansouri,,0662428666,Rabat,2025-10-17,22,12381.0,False
+CUST-6551,Mehdi El Amrani,mehdi.elamrani79@gmail.com,0613893176,Agadir,2025-10-18,8,2046.0,True
+CUST-6530,Khadija Idrissi,khadija.idrissi22@gmail.com,0615027529,Casablanca,2025-10-18,8,2236.0,True
+CUST-6723,Youssef Alaoui,youssef.alaoui48@gmail.com,0695071099,Oujda,2025-10-18,1,12259.0,True
+CUST-6157,Adam Chraibi,adam.chraibi54@gmail.com,0614287065,Fes,2025-10-18,12,3584.0,True
+CUST-5722,Lina Mansouri,lina.mansouri22@gmail.com,0608082394,Meknes,2025-10-19,15,6250.0,True
+CUST-5926,Adam Tazi,adam.tazi88@gmail.com,0665648546,Meknes,2025-10-19,11,14060.0,True
+CUST-6131,Hamza Haddad,hamza.haddad44@gmail.com,0648240477,Meknes,2025-10-19,0,9742.0,True
+CUST-5520,Fatima Benali,fatima.benali39@gmail.com,0627358170,Casablanca,2025-10-20,17,12354.0,True
+CUST-5692,Omar Mansouri,omar.mansouri18@gmail.com,0611083823,Meknes,2025-10-20,23,8551.0,True
+CUST-5079,Anas El Amrani,anas.elamrani48@gmail.com,0642791562,Rabat,2025-10-21,21,12228.0,True
+CUST-5988,Fatima Haddad,fatima.haddad29@gmail.com,0661577074,Casablanca,2025-10-21,5,3110.0,True
+CUST-5205,Sara Berrada,sara.berrada47@gmail.com,0608013083,Casablanca,2025-10-21,11,500.0,True
+CUST-5319,Adam Chraibi,adam.chraibi32@gmail.com,0676893081,Agadir,2025-10-22,2,2752.0,True
+CUST-6378,Lina Tazi,lina.tazi2@gmail.com,0677868733,Kenitra,2025-10-22,18,293.0,True
+CUST-5660,Karim Fassi,,0675675709,Marrakech,2025-10-23,15,1011.0,False
+CUST-6261,Yasmine Berrada,yasmine.berrada39@gmail.com,0601204875,Rabat,2025-10-23,24,8355.0,True
+CUST-6108,Youssef Benali,youssef.benali81@gmail.com,0665664035,Casablanca,2025-10-23,19,10422.0,True
+CUST-6300,Nour Alaoui,nour.alaoui28@gmail.com,0674799424,Tetouan,2025-10-24,12,251.0,True
+CUST-5355,Lina Chraibi,lina.chraibi1@gmail.com,0665700523,Marrakech,2025-10-24,24,11577.0,True
+CUST-6268,Karim Alaoui,karim.alaoui39@gmail.com,0624463887,Tangier,2025-10-25,20,891.0,True
+CUST-5095,Nour Benali,nour.benali33@gmail.com,0670894568,Tetouan,2025-10-26,23,13172.0,True
+CUST-6070,Adam Tazi,adam.tazi1@gmail.com,0646945432,Rabat,2025-10-26,8,8945.0,True
+CUST-6346,Salma El Amrani,salma.elamrani74@gmail.com,0627617883,Casablanca,2025-10-26,13,1811.0,True
+CUST-6373,Lina Fassi,lina.fassi69@gmail.com,0625563487,Casablanca,2025-10-26,14,1725.0,True
+CUST-5967,Youssef Idrissi,youssef.idrissi50@gmail.com,0653322631,Tangier,2025-10-27,20,2958.0,True
+CUST-5512,Lina Idrissi,lina.idrissi62@gmail.com,0627372563,Fes,2025-10-27,18,12985.0,True
+CUST-6402,Yasmine Haddad,yasmine.haddad58@gmail.com,0656015150,Tangier,2025-10-28,13,4769.0,True
+CUST-6933,Yasmine Fassi,yasmine.fassi29@gmail.com,0655495662,Kenitra,2025-10-28,11,5629.0,True
+CUST-5679,Youssef Fassi,youssef.fassi31@gmail.com,0646220377,Agadir,2025-10-28,17,3084.0,True
+CUST-6588,Mehdi Idrissi,mehdi.idrissi47@gmail.com,0605147097,Fes,2025-10-28,4,12647.0,True
+CUST-5458,Adam Fassi,adam.fassi23@gmail.com,0679649196,Rabat,2025-10-28,11,14681.0,True
+CUST-6794,Omar Alaoui,omar.alaoui88@gmail.com,0698491179,Rabat,2025-10-29,2,11369.0,True
+CUST-5960,Hamza Idrissi,hamza.idrissi58@gmail.com,0674786890,Kenitra,2025-10-30,7,2321.0,True
+CUST-6829,Salma Alaoui,salma.alaoui12@gmail.com,0605443541,Fes,2025-10-30,3,2423.0,True
+CUST-5666,Sara Benali,sara.benali90@gmail.com,0645181617,Tangier,2025-10-30,5,9463.0,True
+CUST-5636,Fatima Tazi,fatima.tazi4@gmail.com,,Kenitra,2025-10-30,17,14856.0,True
+CUST-5532,Fatima Chraibi,fatima.chraibi95@gmail.com,0660193436,Tetouan,2025-10-30,18,12698.0,True
+CUST-5684,Sara El Amrani,sara.elamrani46@gmail.com,0628200039,Casablanca,2025-10-31,17,6158.0,True
+CUST-5583,Adam El Amrani,adam.elamrani17@gmail.com,0622622215,Agadir,2025-11-01,22,3073.0,True
+CUST-6336,Youssef Idrissi,youssef.idrissi51@gmail.com,0644471733,Tangier,2025-11-02,14,7462.0,True
+CUST-6504,Lina Fassi,lina.fassi16@gmail.com,0642435399,Marrakech,2025-11-02,2,891.0,True
+CUST-5840,Youssef Benali,youssef.benali36@gmail.com,0666268459,Rabat,2025-11-03,18,13005.0,True
+CUST-5365,Yasmine Mansouri,yasmine.mansouri51@gmail.com,,Casablanca,2025-11-03,1,7338.0,True
+CUST-5134,Hamza Fassi,hamza.fassi11@gmail.com,0690956242,Tangier,2025-11-03,16,3246.0,True
+CUST-6109,Fatima Haddad,,0663718446,Agadir,2025-11-03,14,579.0,False
+CUST-5846,Khadija Fassi,khadija.fassi70@gmail.com,0603162011,Rabat,2025-11-03,13,9195.0,True
+CUST-6796,Sara Haddad,sara.haddad30@gmail.com,0602428296,Marrakech,2025-11-03,7,5056.0,True
+CUST-6642,Omar Chraibi,omar.chraibi5@gmail.com,0687556149,Rabat,2025-11-04,22,11275.0,True
+CUST-5622,Anas Tazi,anas.tazi25@gmail.com,0675328830,Marrakech,2025-11-04,12,1765.0,True
+CUST-5470,Omar Chraibi,omar.chraibi60@gmail.com,0677516460,Casablanca,2025-11-04,4,6885.0,True
+CUST-6500,Lina Tazi,lina.tazi39@gmail.com,0659614996,Rabat,2025-11-04,6,4937.0,True
+CUST-6035,Khadija Chraibi,khadija.chraibi1@gmail.com,0694185407,Casablanca,2025-11-04,22,4009.0,True
+CUST-6270,Yasmine Berrada,yasmine.berrada74@gmail.com,0642235747,Rabat,2025-11-04,2,12548.0,True
+CUST-5040,Yasmine Mansouri,yasmine.mansouri50@gmail.com,0632557678,Fes,2025-11-04,15,6685.0,True
+CUST-5855,Anas Mansouri,anas.mansouri36@gmail.com,0619601639,Rabat,2025-11-05,14,4398.0,True
+CUST-6999,Meryem Tazi,meryem.tazi3@gmail.com,0692766340,Marrakech,2025-11-05,11,14388.0,True
+CUST-5496,Hamza Berrada,hamza.berrada6@gmail.com,0619803834,Agadir,2025-11-05,20,3920.0,True
+CUST-5995,Meryem Haddad,meryem.haddad56@gmail.com,0640742318,Tetouan,2025-11-05,2,4401.0,True
+CUST-5043,Salma Tazi,salma.tazi59@gmail.com,0693400522,Fes,2025-11-05,8,3593.0,True
+CUST-5367,Nour Benali,nour.benali89@gmail.com,0600031149,Meknes,2025-11-05,5,9597.0,True
+CUST-5252,Salma Mansouri,,0685762004,Rabat,2025-11-06,12,8182.0,False
+CUST-6591,Sara Fassi,sara.fassi6@gmail.com,0620948094,Rabat,2025-11-07,4,11639.0,True
+CUST-5844,Omar Fassi,omar.fassi65@gmail.com,0635548782,Casablanca,2025-11-07,19,1734.0,True
+CUST-5861,Sara Benali,sara.benali51@gmail.com,0615175376,Meknes,2025-11-07,17,9753.0,True
+CUST-5770,Khadija El Amrani,khadija.elamrani27@gmail.com,0664762302,Tangier,2025-11-07,10,4289.0,True
+CUST-5016,Meryem Haddad,meryem.haddad34@gmail.com,0687253002,Casablanca,2025-11-08,0,2123.0,True
+CUST-6317,Khadija Fassi,khadija.fassi79@gmail.com,0653160621,Casablanca,2025-11-08,10,11983.0,True
+CUST-6332,Khadija Tazi,,0695998441,Fes,2025-11-08,3,11261.0,False
+CUST-5968,Nour Idrissi,nour.idrissi61@gmail.com,0634974321,Casablanca,2025-11-08,2,11619.0,True
+CUST-5009,Youssef El Amrani,youssef.elamrani69@gmail.com,0601608121,Rabat,2025-11-08,11,7568.0,True
+CUST-6650,Youssef Benali,youssef.benali37@gmail.com,0681562706,Tangier,2025-11-08,4,5103.0,True
+CUST-6992,Karim Fassi,karim.fassi46@gmail.com,0642339735,Marrakech,2025-11-09,9,2033.0,True
+CUST-5221,Salma El Amrani,salma.elamrani60@gmail.com,0652614961,Meknes,2025-11-09,23,11255.0,True
+CUST-5982,Khadija Fassi,khadija.fassi30@gmail.com,,Fes,2025-11-09,19,10187.0,True
+CUST-5405,Mehdi Benali,mehdi.benali58@gmail.com,0626234773,Fes,2025-11-10,13,13919.0,True
+CUST-5228,Hamza El Amrani,hamza.elamrani6@gmail.com,0696612164,Meknes,2025-11-10,17,3716.0,True
+CUST-5545,Yasmine Fassi,yasmine.fassi63@gmail.com,0674290888,Tangier,2025-11-10,5,5791.0,True
+CUST-6038,Mehdi Tazi,mehdi.tazi39@gmail.com,0688449211,Rabat,2025-11-10,20,9709.0,True
+CUST-5452,Hamza Benali,hamza.benali65@gmail.com,0673911811,Casablanca,2025-11-10,21,14262.0,True
+CUST-6060,Khadija Idrissi,khadija.idrissi33@gmail.com,0694368697,Casablanca,2025-11-11,8,8861.0,True
+CUST-6577,Youssef Alaoui,,0656636662,Rabat,2025-11-11,14,2043.0,False
+CUST-5758,Adam Benali,adam.benali46@gmail.com,0619758157,Tangier,2025-11-11,9,13119.0,True
+CUST-5378,Lina Alaoui,lina.alaoui86@gmail.com,0668966067,Marrakech,2025-11-11,15,2207.0,True
+CUST-6394,Hamza El Amrani,,0689124932,Agadir,2025-11-11,7,11475.0,False
+CUST-6774,Salma Tazi,salma.tazi93@gmail.com,0629387389,Agadir,2025-11-12,2,12036.0,True
+CUST-6901,Khadija Berrada,khadija.berrada61@gmail.com,0660624935,Casablanca,2025-11-13,0,11723.0,True
+CUST-5810,Khadija Idrissi,khadija.idrissi73@gmail.com,0679735705,Casablanca,2025-11-13,17,9289.0,True
+CUST-5609,Youssef El Amrani,youssef.elamrani34@gmail.com,0613650740,Casablanca,2025-11-13,16,2655.0,True
+CUST-6171,Meryem Idrissi,meryem.idrissi58@gmail.com,0683706497,Tangier,2025-11-13,7,947.0,True
+CUST-5291,Salma Tazi,salma.tazi73@gmail.com,0693476700,Fes,2025-11-13,2,9466.0,True
+CUST-5539,Hamza Fassi,,0686581523,Casablanca,2025-11-14,7,14141.0,False
+CUST-5459,Karim Haddad,karim.haddad65@gmail.com,0639290052,Marrakech,2025-11-14,18,14528.0,True
+CUST-5184,Fatima El Amrani,fatima.elamrani16@gmail.com,0615952451,Agadir,2025-11-14,2,9938.0,True
+CUST-5229,Mehdi Haddad,mehdi.haddad8@gmail.com,,Agadir,2025-11-15,18,851.0,True
+CUST-5297,Anas Haddad,anas.haddad70@gmail.com,0617930362,Tangier,2025-11-15,20,11254.0,True
+CUST-6735,Mehdi Chraibi,mehdi.chraibi5@gmail.com,0687717131,Fes,2025-11-16,19,14027.0,True
+CUST-6929,Meryem Tazi,meryem.tazi86@gmail.com,0689851070,Kenitra,2025-11-16,18,7586.0,True
+CUST-5782,Anas Benali,anas.benali23@gmail.com,0685967558,Casablanca,2025-11-17,24,11853.0,True
+CUST-5337,Mehdi El Amrani,mehdi.elamrani62@gmail.com,0645955054,Casablanca,2025-11-17,20,5600.0,True
+CUST-5375,Yasmine Benali,yasmine.benali28@gmail.com,0612423054,Marrakech,2025-11-17,4,2443.0,True
+CUST-6079,Karim Fassi,karim.fassi39@gmail.com,0688383616,Kenitra,2025-11-17,5,10700.0,True
+CUST-5895,Yasmine El Amrani,yasmine.elamrani91@gmail.com,0647156530,Casablanca,2025-11-18,9,8441.0,True
+CUST-5531,Nour El Amrani,nour.elamrani24@gmail.com,0636931638,Agadir,2025-11-18,20,8459.0,True
+CUST-6783,Yasmine Chraibi,yasmine.chraibi42@gmail.com,0672868617,Agadir,2025-11-18,11,2020.0,True
+CUST-6354,Anas Benali,anas.benali52@gmail.com,0629888534,Marrakech,2025-11-19,3,6284.0,True
+CUST-5948,Nour Mansouri,nour.mansouri85@gmail.com,0614442451,Fes,2025-11-20,21,6760.0,True
+CUST-6229,Karim Benali,karim.benali9@gmail.com,0621544610,Meknes,2025-11-20,24,12519.0,True
+CUST-5686,Omar Tazi,,0602699817,Fes,2025-11-22,9,11428.0,False
+CUST-5257,Anas Benali,,0633368195,Tangier,2025-11-22,21,13212.0,False
+CUST-6741,Karim Alaoui,,0652138130,Marrakech,2025-11-22,18,14217.0,False
+CUST-5700,Youssef El Amrani,youssef.elamrani23@gmail.com,0670859407,Fes,2025-11-23,3,2634.0,True
+CUST-5443,Mehdi El Amrani,mehdi.elamrani47@gmail.com,0661659798,Rabat,2025-11-23,11,3215.0,True
+CUST-5307,Sara Idrissi,sara.idrissi66@gmail.com,0661516227,Tangier,2025-11-23,1,11331.0,True
+CUST-5138,Mehdi El Amrani,mehdi.elamrani99@gmail.com,0607638345,Oujda,2025-11-24,24,13508.0,True
+CUST-5715,Lina Berrada,lina.berrada91@gmail.com,0692504049,Casablanca,2025-11-25,4,6973.0,True
+CUST-5380,Mehdi Benali,,0648298331,Rabat,2025-11-26,20,10069.0,False
+CUST-5786,Adam Mansouri,adam.mansouri54@gmail.com,0676245350,Casablanca,2025-11-26,3,7353.0,True
+CUST-6540,Fatima Fassi,fatima.fassi44@gmail.com,0650223026,Marrakech,2025-11-26,5,1483.0,True
+CUST-5773,Lina Benali,,0628090106,Rabat,2025-11-26,17,12218.0,False
+CUST-6262,Anas Mansouri,anas.mansouri89@gmail.com,0675637765,Agadir,2025-11-26,22,14985.0,True
+CUST-6603,Fatima Benali,fatima.benali39@gmail.com,0667421544,Tetouan,2025-11-27,17,3012.0,True
+CUST-6344,Nour Haddad,nour.haddad84@gmail.com,0641913633,Marrakech,2025-11-27,9,420.0,True
+CUST-6631,Lina Benali,lina.benali68@gmail.com,0625385725,Casablanca,2025-11-27,9,10498.0,True
+CUST-6819,Anas Chraibi,,0666050926,Agadir,2025-11-28,24,9084.0,False
+CUST-5521,Hamza Tazi,hamza.tazi57@gmail.com,0676678144,Rabat,2025-11-29,21,1975.0,True
+CUST-5980,Fatima Berrada,fatima.berrada85@gmail.com,0636003610,Casablanca,2025-11-29,0,787.0,True
+CUST-6338,Khadija Idrissi,khadija.idrissi11@gmail.com,0657385728,Tangier,2025-11-29,15,10884.0,True
+CUST-6742,Sara Mansouri,sara.mansouri17@gmail.com,,Agadir,2025-11-30,4,1704.0,True
+CUST-6973,Sara Alaoui,,0679761133,Tangier,2025-11-30,19,3014.0,False
+CUST-5349,Adam Idrissi,adam.idrissi57@gmail.com,0680894596,Fes,2025-11-30,4,7870.0,True
+CUST-5492,Omar Benali,omar.benali92@gmail.com,0691044933,Casablanca,2025-12-01,10,10446.0,True
+CUST-5878,Karim Tazi,karim.tazi84@gmail.com,0633659136,Agadir,2025-12-02,5,12208.0,True
+CUST-6141,Yasmine Tazi,yasmine.tazi56@gmail.com,0664332165,Casablanca,2025-12-02,6,11720.0,True
+CUST-5999,Nour Benali,nour.benali45@gmail.com,0691219201,Tangier,2025-12-02,13,10143.0,True
+CUST-6755,Mehdi El Amrani,mehdi.elamrani13@gmail.com,0621616902,Rabat,2025-12-02,4,9206.0,True
+CUST-6397,Yasmine Chraibi,yasmine.chraibi37@gmail.com,0699611303,Rabat,2025-12-02,4,339.0,True
+CUST-5572,Adam Berrada,adam.berrada18@gmail.com,0692417997,Marrakech,2025-12-02,23,11858.0,True
+CUST-6047,Yasmine Tazi,yasmine.tazi89@gmail.com,0611231615,Tangier,2025-12-03,14,5030.0,True
+CUST-5850,Khadija El Amrani,khadija.elamrani19@gmail.com,0633964132,Rabat,2025-12-03,11,8963.0,True
+CUST-6479,Salma Berrada,salma.berrada40@gmail.com,0643906253,Marrakech,2025-12-03,0,13843.0,True
+CUST-6440,Nour El Amrani,nour.elamrani22@gmail.com,0632474048,Rabat,2025-12-03,18,7511.0,True
+CUST-5500,Omar Benali,omar.benali67@gmail.com,0660997281,Casablanca,2025-12-04,11,9061.0,True
+CUST-6859,Karim Mansouri,karim.mansouri96@gmail.com,0631560413,Tangier,2025-12-04,21,855.0,True
+CUST-6688,Youssef Idrissi,youssef.idrissi39@gmail.com,0619618447,Agadir,2025-12-05,22,7229.0,True
+CUST-6449,Anas El Amrani,anas.elamrani21@gmail.com,0604865903,Casablanca,2025-12-06,4,5440.0,True
+CUST-5180,Adam Idrissi,adam.idrissi7@gmail.com,0623498988,Rabat,2025-12-06,15,12826.0,True
+CUST-6248,Karim Berrada,karim.berrada13@gmail.com,,Agadir,2025-12-07,22,1626.0,True
+CUST-5538,Fatima Chraibi,fatima.chraibi76@gmail.com,0604205087,Casablanca,2025-12-08,6,3242.0,True
+CUST-5638,Omar El Amrani,omar.elamrani36@gmail.com,0697784217,Kenitra,2025-12-08,24,5984.0,True
+CUST-6612,Nour El Amrani,nour.elamrani18@gmail.com,0694882341,Casablanca,2025-12-08,21,4027.0,True
+CUST-6836,Youssef Berrada,youssef.berrada93@gmail.com,0633350787,Rabat,2025-12-08,4,7946.0,True
+CUST-5889,Omar Alaoui,omar.alaoui45@gmail.com,0639964508,Marrakech,2025-12-08,8,7957.0,True
+CUST-6285,Omar Haddad,omar.haddad96@gmail.com,0660583626,Marrakech,2025-12-08,21,12772.0,True
+CUST-6661,Yasmine Alaoui,yasmine.alaoui25@gmail.com,0696224672,Casablanca,2025-12-09,17,3336.0,True
+CUST-5430,Fatima Haddad,fatima.haddad76@gmail.com,0641512487,Agadir,2025-12-09,18,2518.0,True
+CUST-5454,Meryem Benali,meryem.benali96@gmail.com,0665840986,Rabat,2025-12-09,13,3507.0,True
+CUST-5848,Omar Chraibi,omar.chraibi19@gmail.com,0683090674,Marrakech,2025-12-09,17,9989.0,True
+CUST-5983,Anas Fassi,anas.fassi96@gmail.com,0694532590,Rabat,2025-12-09,21,8033.0,True
+CUST-6382,Anas Idrissi,anas.idrissi59@gmail.com,0668241497,Rabat,2025-12-10,11,10118.0,True
+CUST-5502,Adam Benali,adam.benali12@gmail.com,0690707637,Meknes,2025-12-10,4,7483.0,True
+CUST-6497,Adam Benali,adam.benali72@gmail.com,0622885323,Kenitra,2025-12-11,9,14556.0,True
+CUST-6727,Anas Idrissi,anas.idrissi32@gmail.com,0634850604,Casablanca,2025-12-11,22,1589.0,True
+CUST-6254,Salma Idrissi,salma.idrissi84@gmail.com,0606550191,Agadir,2025-12-11,8,5696.0,True
+CUST-5530,Karim Haddad,karim.haddad72@gmail.com,,Casablanca,2025-12-11,14,13862.0,True
+CUST-5329,Mehdi Chraibi,mehdi.chraibi16@gmail.com,0684037388,Casablanca,2025-12-12,23,10283.0,True
+CUST-5649,Adam Fassi,adam.fassi8@gmail.com,0619299978,Casablanca,2025-12-12,18,6980.0,True
+CUST-5316,Mehdi Fassi,mehdi.fassi46@gmail.com,0601846432,Rabat,2025-12-12,13,12479.0,True
+CUST-5516,Khadija Chraibi,khadija.chraibi97@gmail.com,0633095447,Agadir,2025-12-13,6,6700.0,True
+CUST-6915,Meryem Idrissi,meryem.idrissi20@gmail.com,0688923405,Agadir,2025-12-13,4,4036.0,True
+CUST-5048,Mehdi Mansouri,mehdi.mansouri78@gmail.com,0639900723,Fes,2025-12-14,21,1392.0,True
+CUST-6309,Meryem Idrissi,meryem.idrissi28@gmail.com,0654681521,Casablanca,2025-12-14,7,3463.0,True
+CUST-5368,Khadija Berrada,khadija.berrada59@gmail.com,0611346470,Rabat,2025-12-14,3,12331.0,True
+CUST-6143,Nour Fassi,nour.fassi38@gmail.com,0616898852,Tetouan,2025-12-14,9,7308.0,True
+CUST-5488,Omar Alaoui,omar.alaoui47@gmail.com,0655804249,Casablanca,2025-12-15,23,14134.0,True
+CUST-5540,Karim Tazi,karim.tazi43@gmail.com,0659853931,Casablanca,2025-12-15,23,10093.0,True
+CUST-6541,Omar Chraibi,omar.chraibi15@gmail.com,0686241499,Kenitra,2025-12-15,19,4927.0,True
+CUST-5787,Omar Idrissi,omar.idrissi30@gmail.com,0685230072,Casablanca,2025-12-15,19,3702.0,True
+CUST-5897,Hamza Benali,hamza.benali43@gmail.com,0664944718,Tangier,2025-12-16,21,3299.0,True
+CUST-5952,Anas Idrissi,anas.idrissi92@gmail.com,0683013126,Fes,2025-12-17,2,174.0,True
+CUST-6377,Hamza Berrada,hamza.berrada24@gmail.com,0638450555,Kenitra,2025-12-17,19,9928.0,True
+CUST-6786,Meryem Fassi,meryem.fassi6@gmail.com,0620114103,Marrakech,2025-12-18,6,11418.0,True
+CUST-5552,Karim Tazi,karim.tazi20@gmail.com,0661881489,Fes,2025-12-18,6,6499.0,True
+CUST-6153,Karim Benali,,0697526822,Agadir,2025-12-18,19,10115.0,False
+CUST-5645,Mehdi Idrissi,mehdi.idrissi72@gmail.com,0666414589,Casablanca,2025-12-19,24,4437.0,True
+CUST-5627,Fatima Alaoui,fatima.alaoui51@gmail.com,0679755048,Rabat,2025-12-19,16,6530.0,True
+CUST-6434,Adam Tazi,adam.tazi46@gmail.com,0607838635,Marrakech,2025-12-19,18,5520.0,True
+CUST-5615,Anas Benali,anas.benali22@gmail.com,0650351945,Casablanca,2025-12-20,9,122.0,True
+CUST-5687,Youssef Fassi,,0642601769,Tetouan,2025-12-20,7,13158.0,False
+CUST-5447,Nour Fassi,,0657051386,Agadir,2025-12-21,13,1126.0,False
+CUST-6461,Adam Chraibi,adam.chraibi34@gmail.com,0652652073,Tangier,2025-12-21,23,5505.0,True
+CUST-5959,Mehdi Fassi,mehdi.fassi29@gmail.com,0685465219,Casablanca,2025-12-21,18,2921.0,True
+CUST-5828,Hamza El Amrani,hamza.elamrani64@gmail.com,0620676351,Marrakech,2025-12-21,12,5684.0,True
+CUST-6321,Khadija El Amrani,khadija.elamrani45@gmail.com,0638049014,Agadir,2025-12-21,10,11809.0,True
+CUST-6664,Lina Tazi,lina.tazi39@gmail.com,0693071306,Marrakech,2025-12-22,9,1034.0,True
+CUST-6663,Meryem Haddad,meryem.haddad17@gmail.com,0629528207,Rabat,2025-12-22,0,468.0,True
+CUST-6745,Fatima Alaoui,,0621465950,Agadir,2025-12-22,9,14044.0,False
+CUST-6423,Sara Fassi,sara.fassi77@gmail.com,0697971599,Tetouan,2025-12-23,6,9477.0,True
+CUST-6554,Yasmine Tazi,yasmine.tazi48@gmail.com,0679796799,Agadir,2025-12-23,24,11936.0,True
+CUST-5869,Hamza Tazi,hamza.tazi22@gmail.com,0623291148,Casablanca,2025-12-23,6,10222.0,True
+CUST-6357,Yasmine Mansouri,yasmine.mansouri35@gmail.com,0606731225,Tangier,2025-12-23,18,3150.0,True
+CUST-6022,Karim Mansouri,karim.mansouri60@gmail.com,,Casablanca,2025-12-24,11,1499.0,True
+CUST-6030,Meryem El Amrani,meryem.elamrani81@gmail.com,0677615875,Tetouan,2025-12-25,8,5068.0,True
+CUST-5397,Nour Tazi,nour.tazi94@gmail.com,0600106627,Rabat,2025-12-26,6,279.0,True
+CUST-5296,Salma Alaoui,salma.alaoui34@gmail.com,0614787773,Rabat,2025-12-26,4,11145.0,True
+CUST-6904,Omar Tazi,omar.tazi20@gmail.com,0631638801,Casablanca,2025-12-26,5,7452.0,True
+CUST-5741,Omar Chraibi,omar.chraibi80@gmail.com,0642485772,Fes,2025-12-26,0,4454.0,True
+CUST-5256,Yasmine Tazi,,,Agadir,2025-12-26,5,13706.0,False
+CUST-6456,Mehdi Tazi,,0669788583,Agadir,2025-12-26,22,4736.0,False
+CUST-5017,Karim Tazi,karim.tazi27@gmail.com,0649993221,Agadir,2025-12-27,24,6993.0,True
+CUST-5234,Karim Berrada,karim.berrada13@gmail.com,0631185182,Casablanca,2025-12-27,3,6373.0,True
+CUST-5269,Mehdi El Amrani,mehdi.elamrani64@gmail.com,0650256595,Kenitra,2025-12-27,6,1373.0,True
+CUST-5419,Fatima Fassi,fatima.fassi67@gmail.com,0648738515,Casablanca,2025-12-28,8,528.0,True
+CUST-5418,Yasmine Haddad,yasmine.haddad49@gmail.com,0636408634,Rabat,2025-12-28,2,13715.0,True
+CUST-5340,Sara Haddad,sara.haddad74@gmail.com,0668035626,Casablanca,2025-12-28,17,12033.0,True
+CUST-6658,Lina Mansouri,lina.mansouri17@gmail.com,0607008168,Agadir,2025-12-29,17,3494.0,True
+CUST-6436,Khadija Fassi,khadija.fassi86@gmail.com,0645919581,Marrakech,2025-12-29,9,8064.0,True
+CUST-6105,Karim Berrada,karim.berrada25@gmail.com,0673719284,Agadir,2025-12-29,6,7766.0,True
+CUST-6130,Yasmine Berrada,yasmine.berrada69@gmail.com,0618191906,Fes,2025-12-29,1,4004.0,True
+CUST-5942,Lina Berrada,lina.berrada50@gmail.com,0620936871,Rabat,2025-12-30,7,9930.0,True
+CUST-5189,Fatima El Amrani,fatima.elamrani96@gmail.com,0646126280,Kenitra,2025-12-30,23,11361.0,True
+CUST-6793,Mehdi Fassi,mehdi.fassi73@gmail.com,0681368220,Casablanca,2025-12-30,23,1061.0,True
+CUST-5099,Omar Chraibi,omar.chraibi32@gmail.com,,Tangier,2025-12-30,13,14264.0,True
+CUST-5073,Mehdi El Amrani,,0609361284,Casablanca,2025-12-30,13,11478.0,False
+CUST-6568,Omar El Amrani,omar.elamrani84@gmail.com,0660945154,Tangier,2025-12-30,1,7745.0,True
+CUST-6963,Meryem Alaoui,,0650772977,Rabat,2025-12-31,15,4456.0,False
+CUST-6337,Hamza Mansouri,hamza.mansouri71@gmail.com,0674358174,Tangier,2025-12-31,10,10401.0,True
+CUST-5669,Adam Tazi,adam.tazi92@gmail.com,0693458975,Fes,2025-12-31,15,3006.0,True
+CUST-6662,Yasmine Alaoui,yasmine.alaoui40@gmail.com,0618837185,Casablanca,2026-01-01,10,12876.0,True
+CUST-5817,Youssef Idrissi,youssef.idrissi40@gmail.com,0614268001,Agadir,2026-01-01,21,14218.0,True
+CUST-5069,Youssef Idrissi,youssef.idrissi25@gmail.com,0638840439,Rabat,2026-01-02,10,13092.0,True
+CUST-5491,Sara El Amrani,sara.elamrani28@gmail.com,0671274904,Tangier,2026-01-02,14,11182.0,True
+CUST-5166,Mehdi Tazi,mehdi.tazi19@gmail.com,0632133714,Agadir,2026-01-03,9,4589.0,True
+CUST-5870,Yasmine Alaoui,yasmine.alaoui3@gmail.com,0688466684,Fes,2026-01-03,5,10538.0,True
+CUST-6319,Salma Chraibi,salma.chraibi23@gmail.com,0636492066,Casablanca,2026-01-04,9,14698.0,True
+CUST-5241,Hamza Berrada,hamza.berrada38@gmail.com,0609474021,Meknes,2026-01-04,19,4244.0,True
+CUST-6271,Hamza Idrissi,hamza.idrissi20@gmail.com,0670318193,Meknes,2026-01-05,1,11143.0,True
+CUST-5402,Fatima Mansouri,fatima.mansouri51@gmail.com,0610437678,Rabat,2026-01-05,1,6273.0,True
+CUST-6505,Meryem Alaoui,meryem.alaoui15@gmail.com,0613677174,Casablanca,2026-01-07,11,1657.0,True
+CUST-5726,Fatima El Amrani,fatima.elamrani72@gmail.com,0600741493,Casablanca,2026-01-07,9,9801.0,True
+CUST-6408,Meryem Chraibi,meryem.chraibi27@gmail.com,0649615130,Marrakech,2026-01-07,21,7018.0,True
+CUST-6557,Mehdi Berrada,mehdi.berrada23@gmail.com,0693151264,Marrakech,2026-01-08,11,4506.0,True
+CUST-6000,Omar Benali,omar.benali7@gmail.com,0671414673,Casablanca,2026-01-08,16,4649.0,True
+CUST-6969,Yasmine El Amrani,yasmine.elamrani95@gmail.com,0667861644,Casablanca,2026-01-09,7,10304.0,True
+CUST-5835,Youssef Mansouri,youssef.mansouri9@gmail.com,0611733864,Rabat,2026-01-09,15,750.0,True
+CUST-5486,Nour Alaoui,nour.alaoui92@gmail.com,0631771310,Casablanca,2026-01-09,8,10487.0,True
+CUST-5186,Youssef Chraibi,youssef.chraibi66@gmail.com,0674564322,Marrakech,2026-01-09,20,12750.0,True
+CUST-6553,Mehdi Berrada,mehdi.berrada50@gmail.com,0635344648,Oujda,2026-01-09,15,2614.0,True
+CUST-5642,Sara Mansouri,sara.mansouri57@gmail.com,0625920612,Marrakech,2026-01-10,6,10914.0,True
+CUST-5220,Nour El Amrani,nour.elamrani45@gmail.com,0617622549,Tangier,2026-01-10,14,14259.0,True
+CUST-6958,Karim Alaoui,karim.alaoui69@gmail.com,0602016788,Casablanca,2026-01-11,23,6733.0,True
+CUST-6965,Karim Mansouri,karim.mansouri80@gmail.com,0689853389,Casablanca,2026-01-11,11,656.0,True
+CUST-5514,Nour Mansouri,nour.mansouri53@gmail.com,0682109228,Casablanca,2026-01-11,22,5847.0,True
+CUST-6748,Karim Chraibi,karim.chraibi89@gmail.com,0689108838,Casablanca,2026-01-12,6,14073.0,True
+CUST-6692,Fatima Tazi,fatima.tazi44@gmail.com,0694306660,Casablanca,2026-01-12,17,10909.0,True
+CUST-5133,Nour Fassi,nour.fassi22@gmail.com,0611273197,Marrakech,2026-01-12,16,12173.0,True
+CUST-5286,Meryem Alaoui,meryem.alaoui16@gmail.com,0667406577,Casablanca,2026-01-12,13,13986.0,True
+CUST-6695,Hamza Idrissi,hamza.idrissi10@gmail.com,0671641890,Casablanca,2026-01-13,4,3901.0,True
+CUST-5639,Adam Berrada,adam.berrada69@gmail.com,0668458180,Meknes,2026-01-13,6,854.0,True
+CUST-5938,Meryem Benali,meryem.benali54@gmail.com,0672925319,Rabat,2026-01-14,4,13734.0,True
+CUST-5332,Meryem Tazi,,0634387174,Casablanca,2026-01-14,12,1131.0,False
+CUST-6784,Meryem Haddad,meryem.haddad51@gmail.com,0630503987,Kenitra,2026-01-14,22,13159.0,True
+CUST-5207,Yasmine Mansouri,yasmine.mansouri57@gmail.com,0663170281,Agadir,2026-01-15,2,5812.0,True
+CUST-6050,Omar Idrissi,omar.idrissi18@gmail.com,0689720095,Kenitra,2026-01-15,4,9417.0,True
+CUST-5701,Anas Chraibi,anas.chraibi40@gmail.com,0671522259,Tangier,2026-01-15,1,9442.0,True
+CUST-5657,Karim Haddad,karim.haddad94@gmail.com,0645003107,Tangier,2026-01-15,12,5686.0,True
+CUST-5248,Nour Tazi,nour.tazi42@gmail.com,0675635403,Oujda,2026-01-16,24,14462.0,True
+CUST-6485,Adam Mansouri,adam.mansouri57@gmail.com,0600736140,Tangier,2026-01-16,11,10444.0,True
+CUST-5475,Nour Tazi,nour.tazi70@gmail.com,0618481411,Tangier,2026-01-17,21,11005.0,True
+CUST-6244,Khadija Haddad,khadija.haddad87@gmail.com,0611033296,Fes,2026-01-18,17,133.0,True
+CUST-6765,Yasmine Mansouri,yasmine.mansouri79@gmail.com,0605361004,Casablanca,2026-01-19,18,7112.0,True
+CUST-5725,Meryem Tazi,meryem.tazi7@gmail.com,0601976351,Casablanca,2026-01-20,19,2781.0,True
+CUST-6629,Karim El Amrani,karim.elamrani42@gmail.com,0634034670,Casablanca,2026-01-20,16,10172.0,True
+CUST-6720,Omar Haddad,omar.haddad50@gmail.com,0684307570,Tangier,2026-01-21,11,12224.0,True
+CUST-6446,Fatima Berrada,fatima.berrada3@gmail.com,0687783213,Casablanca,2026-01-21,24,4950.0,True
+CUST-6094,Fatima Fassi,fatima.fassi37@gmail.com,0632590151,Rabat,2026-01-21,11,5279.0,True
+CUST-5055,Nour Berrada,nour.berrada43@gmail.com,0653112942,Tetouan,2026-01-22,1,2708.0,True
+CUST-5696,Youssef Benali,youssef.benali77@gmail.com,0665497007,Casablanca,2026-01-22,14,1538.0,True
+CUST-6024,Adam Benali,adam.benali29@gmail.com,0675311790,Marrakech,2026-01-22,11,2693.0,True
+CUST-5790,Karim Tazi,karim.tazi16@gmail.com,0692896444,Casablanca,2026-01-22,20,3593.0,True
+CUST-5299,Lina Benali,lina.benali77@gmail.com,0623749048,Marrakech,2026-01-23,10,12105.0,True
+CUST-6877,Fatima Idrissi,fatima.idrissi91@gmail.com,0679800633,Casablanca,2026-01-23,1,6689.0,True
+CUST-6289,Adam El Amrani,,0664286580,Agadir,2026-01-23,3,9808.0,False
+CUST-6788,Khadija Berrada,khadija.berrada60@gmail.com,0650866301,Tangier,2026-01-24,14,1426.0,True
+CUST-6201,Nour Benali,nour.benali4@gmail.com,0688966375,Agadir,2026-01-24,5,10405.0,True
+CUST-5797,Anas Alaoui,anas.alaoui46@gmail.com,0661657506,Agadir,2026-01-25,12,4801.0,True
+CUST-6636,Fatima El Amrani,fatima.elamrani82@gmail.com,0661889736,Casablanca,2026-01-26,21,8942.0,True
+CUST-5289,Salma Chraibi,salma.chraibi7@gmail.com,0622328554,Rabat,2026-01-26,0,13981.0,True
+CUST-6166,Khadija Haddad,khadija.haddad25@gmail.com,0670268903,Tangier,2026-01-26,9,10241.0,True
+CUST-6294,Lina Haddad,lina.haddad56@gmail.com,0639766533,Fes,2026-01-27,19,3799.0,True
+CUST-6544,Youssef Haddad,youssef.haddad45@gmail.com,0652320873,Agadir,2026-01-27,16,8526.0,True
+CUST-6126,Youssef Haddad,youssef.haddad52@gmail.com,0644130795,Tetouan,2026-01-27,21,851.0,True
+CUST-6717,Mehdi Mansouri,mehdi.mansouri44@gmail.com,0646725892,Meknes,2026-01-27,23,2678.0,True
+CUST-6065,Salma Berrada,salma.berrada70@gmail.com,0601614104,Rabat,2026-01-27,13,3339.0,True
+CUST-6866,Adam El Amrani,adam.elamrani23@gmail.com,0634891663,Fes,2026-01-28,20,2261.0,True
+CUST-6895,Lina Mansouri,lina.mansouri21@gmail.com,0676003332,Marrakech,2026-01-29,10,9321.0,True
+CUST-6872,Youssef Chraibi,youssef.chraibi26@gmail.com,0625073758,Casablanca,2026-01-29,12,1721.0,True
+CUST-5654,Adam Fassi,adam.fassi82@gmail.com,0609478597,Tetouan,2026-01-29,15,3206.0,True
+CUST-6310,Hamza Alaoui,hamza.alaoui81@gmail.com,0641133854,Tangier,2026-01-29,4,11726.0,True
+CUST-6052,Adam Haddad,adam.haddad46@gmail.com,0675147722,Fes,2026-01-29,23,9424.0,True
+CUST-5159,Khadija Mansouri,khadija.mansouri24@gmail.com,0649789202,Rabat,2026-01-30,15,14172.0,True
+CUST-6721,Meryem Alaoui,meryem.alaoui28@gmail.com,0666805214,Casablanca,2026-01-30,18,13820.0,True
+CUST-6625,Khadija Alaoui,khadija.alaoui24@gmail.com,0611377505,Kenitra,2026-01-30,21,8254.0,True
+CUST-5549,Karim Fassi,karim.fassi56@gmail.com,0603283876,Agadir,2026-01-31,11,10078.0,True
+CUST-6635,Youssef Haddad,youssef.haddad49@gmail.com,0675006737,Tangier,2026-02-02,23,10030.0,True
+CUST-6722,Sara Chraibi,sara.chraibi23@gmail.com,0664271882,Marrakech,2026-02-02,20,6985.0,True
+CUST-6257,Nour Idrissi,nour.idrissi64@gmail.com,0626984250,Rabat,2026-02-02,15,4269.0,True
+CUST-5322,Fatima Berrada,fatima.berrada66@gmail.com,0646088133,Oujda,2026-02-02,24,7652.0,True
+CUST-6558,Khadija Berrada,khadija.berrada85@gmail.com,0686549996,Meknes,2026-02-03,16,12504.0,True
+CUST-5467,Anas Alaoui,anas.alaoui12@gmail.com,0645961003,Rabat,2026-02-04,17,11283.0,True
+CUST-5132,Yasmine Benali,yasmine.benali10@gmail.com,0689718600,Marrakech,2026-02-04,23,12863.0,True
+CUST-6474,Anas El Amrani,anas.elamrani14@gmail.com,0606346116,Marrakech,2026-02-04,22,173.0,True
+CUST-6499,Anas El Amrani,anas.elamrani30@gmail.com,0694893776,Marrakech,2026-02-05,17,10235.0,True
+CUST-5420,Mehdi Idrissi,mehdi.idrissi84@gmail.com,,Oujda,2026-02-05,13,2266.0,True
+CUST-6275,Khadija Chraibi,khadija.chraibi42@gmail.com,0621575076,Rabat,2026-02-05,5,8321.0,True
+CUST-6136,Hamza Tazi,hamza.tazi5@gmail.com,0650586869,Marrakech,2026-02-06,5,9.0,True
+CUST-5958,Salma Haddad,salma.haddad9@gmail.com,0645015281,Casablanca,2026-02-06,8,6071.0,True
+CUST-6467,Fatima Berrada,fatima.berrada82@gmail.com,0649512009,Rabat,2026-02-06,16,4196.0,True
+CUST-5271,Yasmine Idrissi,yasmine.idrissi53@gmail.com,0679230423,Tetouan,2026-02-07,10,12054.0,True
+CUST-6103,Meryem Idrissi,meryem.idrissi62@gmail.com,0663455959,Oujda,2026-02-08,19,4084.0,True
+CUST-5094,Nour Fassi,nour.fassi22@gmail.com,0653011968,Fes,2026-02-08,14,12470.0,True
+CUST-6411,Karim Chraibi,karim.chraibi69@gmail.com,0680719381,Casablanca,2026-02-08,6,7958.0,True
+CUST-6855,Mehdi Alaoui,mehdi.alaoui42@gmail.com,0604240438,Tetouan,2026-02-09,17,1527.0,True
+CUST-5140,Youssef Berrada,youssef.berrada93@gmail.com,0673325670,Marrakech,2026-02-10,8,12628.0,True
+CUST-5474,Hamza El Amrani,hamza.elamrani75@gmail.com,,Kenitra,2026-02-10,3,12386.0,True
+CUST-5465,Meryem Benali,meryem.benali55@gmail.com,0615554500,Casablanca,2026-02-10,13,9706.0,True
+CUST-5625,Khadija El Amrani,khadija.elamrani30@gmail.com,0615973429,Tangier,2026-02-10,18,817.0,True
+CUST-6640,Salma Benali,salma.benali80@gmail.com,0671704996,Marrakech,2026-02-10,13,13224.0,True
+CUST-6092,Nour Mansouri,nour.mansouri70@gmail.com,0657366976,Kenitra,2026-02-10,0,11872.0,True
+CUST-6368,Sara Benali,sara.benali42@gmail.com,0623404163,Rabat,2026-02-11,0,1913.0,True
+CUST-5325,Fatima Idrissi,fatima.idrissi69@gmail.com,0649393840,Rabat,2026-02-11,19,14218.0,True
+CUST-5749,Yasmine Benali,yasmine.benali64@gmail.com,,Oujda,2026-02-12,13,13323.0,True
+CUST-5010,Karim Tazi,karim.tazi88@gmail.com,,Fes,2026-02-12,13,7641.0,True
+CUST-5471,Youssef Idrissi,youssef.idrissi5@gmail.com,0614523263,Rabat,2026-02-12,19,7364.0,True
+CUST-5652,Nour Tazi,nour.tazi93@gmail.com,0680704758,Agadir,2026-02-12,7,11277.0,True
+CUST-5601,Youssef Haddad,youssef.haddad47@gmail.com,0648894118,Casablanca,2026-02-13,18,14283.0,True
+CUST-6272,Anas El Amrani,anas.elamrani56@gmail.com,0647865890,Rabat,2026-02-13,22,10536.0,True
+CUST-5148,Hamza Benali,hamza.benali8@gmail.com,0625468900,Casablanca,2026-02-14,14,5790.0,True
+CUST-6701,Mehdi Tazi,mehdi.tazi66@gmail.com,0636139290,Tetouan,2026-02-15,22,13157.0,True
+CUST-5584,Anas Berrada,anas.berrada92@gmail.com,0634616491,Rabat,2026-02-15,17,13353.0,True
+CUST-5966,Omar Fassi,,0601418969,Agadir,2026-02-15,16,11513.0,False
+CUST-6486,Meryem Chraibi,meryem.chraibi67@gmail.com,0637404040,Fes,2026-02-16,12,13503.0,True
+CUST-5494,Meryem Benali,meryem.benali15@gmail.com,0667839616,Rabat,2026-02-16,24,11436.0,True
+CUST-6086,Salma Fassi,salma.fassi94@gmail.com,0681542710,Rabat,2026-02-16,3,5929.0,True
+CUST-6772,Meryem Chraibi,meryem.chraibi16@gmail.com,0632465979,Tangier,2026-02-16,12,9744.0,True
+CUST-5576,Lina Idrissi,lina.idrissi61@gmail.com,0666446529,Fes,2026-02-17,8,14018.0,True
+CUST-6161,Khadija Berrada,khadija.berrada68@gmail.com,0644933198,Rabat,2026-02-17,3,4179.0,True
+CUST-6210,Karim Mansouri,karim.mansouri24@gmail.com,0647585733,Oujda,2026-02-17,24,2215.0,True
+CUST-5755,Meryem Tazi,meryem.tazi42@gmail.com,0689700282,Fes,2026-02-18,10,9417.0,True
+CUST-5129,Khadija Benali,khadija.benali53@gmail.com,0686452936,Agadir,2026-02-18,2,2490.0,True
+CUST-5202,Salma Haddad,salma.haddad50@gmail.com,0631209534,Casablanca,2026-02-18,18,4836.0,True
+CUST-5071,Omar Fassi,omar.fassi1@gmail.com,0632962732,Tangier,2026-02-18,6,10255.0,True
+CUST-5745,Lina El Amrani,lina.elamrani47@gmail.com,0613216375,Casablanca,2026-02-19,5,14754.0,True
+CUST-5268,Meryem Alaoui,meryem.alaoui15@gmail.com,,Casablanca,2026-02-19,3,4409.0,True
+CUST-6206,Fatima El Amrani,fatima.elamrani18@gmail.com,0667381539,Rabat,2026-02-20,22,12467.0,True
+CUST-6290,Youssef Tazi,youssef.tazi83@gmail.com,0631226119,Rabat,2026-02-21,22,4666.0,True
+CUST-6366,Hamza Haddad,hamza.haddad5@gmail.com,0613250939,Casablanca,2026-02-21,0,3775.0,True
+CUST-5111,Mehdi Benali,mehdi.benali7@gmail.com,0617623239,Tangier,2026-02-21,11,9889.0,True
+CUST-6870,Sara El Amrani,sara.elamrani67@gmail.com,0653678451,Marrakech,2026-02-21,14,2469.0,True
+CUST-6009,Hamza Alaoui,hamza.alaoui39@gmail.com,0686515990,Casablanca,2026-02-21,10,5232.0,True
+CUST-5950,Lina Fassi,lina.fassi11@gmail.com,0697421673,Rabat,2026-02-22,24,5978.0,True
+CUST-6812,Youssef Idrissi,youssef.idrissi12@gmail.com,0646494115,Agadir,2026-02-23,10,2515.0,True
+CUST-5036,Youssef Haddad,youssef.haddad10@gmail.com,0638764301,Marrakech,2026-02-23,8,3384.0,True
+CUST-5744,Omar Chraibi,omar.chraibi31@gmail.com,0643749819,Marrakech,2026-02-23,1,14348.0,True
+CUST-6340,Fatima Fassi,fatima.fassi65@gmail.com,,Casablanca,2026-02-23,5,5370.0,True
+CUST-5765,Karim Chraibi,karim.chraibi51@gmail.com,0625752284,Agadir,2026-02-23,13,799.0,True
+CUST-5825,Sara Idrissi,,0606719885,Marrakech,2026-02-23,9,10077.0,False
+CUST-5570,Meryem Mansouri,meryem.mansouri68@gmail.com,0645500663,Fes,2026-02-24,7,6763.0,True
+CUST-6779,Hamza El Amrani,hamza.elamrani3@gmail.com,0651312167,Oujda,2026-02-24,18,2275.0,True
+CUST-5255,Adam El Amrani,adam.elamrani60@gmail.com,0604063452,Meknes,2026-02-24,24,995.0,True
+CUST-6766,Yasmine Berrada,yasmine.berrada39@gmail.com,0684858106,Casablanca,2026-02-24,0,2607.0,True
+CUST-5385,Omar Fassi,omar.fassi92@gmail.com,0687252179,Rabat,2026-02-25,8,11583.0,True
+CUST-6951,Adam Idrissi,adam.idrissi70@gmail.com,0691885306,Tetouan,2026-02-25,18,6974.0,True
+CUST-5534,Youssef Benali,,0679882743,Tetouan,2026-02-26,3,13790.0,False
+CUST-5484,Anas Berrada,anas.berrada32@gmail.com,0621167306,Rabat,2026-02-27,21,2748.0,True
+CUST-5571,Nour Tazi,nour.tazi81@gmail.com,0605620407,Tangier,2026-02-28,1,14859.0,True
+CUST-6150,Hamza Alaoui,hamza.alaoui15@gmail.com,0611924695,Fes,2026-02-28,13,10708.0,True
+CUST-5482,Hamza Alaoui,hamza.alaoui30@gmail.com,0620309569,Rabat,2026-03-01,2,5760.0,True
+CUST-6237,Yasmine Tazi,yasmine.tazi90@gmail.com,0626585080,Kenitra,2026-03-01,15,8052.0,True
+CUST-6903,Fatima Berrada,fatima.berrada27@gmail.com,0640876205,Casablanca,2026-03-01,21,828.0,True
+CUST-6659,Yasmine Fassi,yasmine.fassi11@gmail.com,0643039716,Kenitra,2026-03-01,21,6285.0,True
+CUST-6651,Khadija Haddad,khadija.haddad36@gmail.com,0683032738,Fes,2026-03-01,15,5958.0,True
+CUST-6379,Sara Alaoui,,0676322642,Tangier,2026-03-01,8,2966.0,False
+CUST-5238,Hamza Fassi,hamza.fassi15@gmail.com,0694119092,Oujda,2026-03-02,12,14130.0,True
+CUST-5986,Adam Fassi,adam.fassi35@gmail.com,0661450715,Rabat,2026-03-02,19,6905.0,True
+CUST-5688,Nour Fassi,nour.fassi78@gmail.com,0628178560,Casablanca,2026-03-03,16,12198.0,True
+CUST-6632,Fatima Idrissi,fatima.idrissi30@gmail.com,0698128192,Kenitra,2026-03-03,19,3168.0,True
+CUST-6256,Youssef Haddad,youssef.haddad45@gmail.com,0628436218,Marrakech,2026-03-03,10,12692.0,True
+CUST-6460,Salma Berrada,salma.berrada69@gmail.com,0668205260,Rabat,2026-03-03,13,1962.0,True
+CUST-5779,Fatima Benali,fatima.benali97@gmail.com,,Marrakech,2026-03-03,14,7634.0,True
+CUST-5506,Meryem Tazi,meryem.tazi24@gmail.com,0641499174,Agadir,2026-03-04,11,3390.0,True
+CUST-5135,Mehdi Benali,,0652214041,Casablanca,2026-03-04,5,2868.0,False
+CUST-6782,Mehdi Haddad,mehdi.haddad60@gmail.com,0624769360,Rabat,2026-03-04,24,7155.0,True
+CUST-6560,Yasmine Chraibi,yasmine.chraibi69@gmail.com,,Marrakech,2026-03-05,1,11028.0,True
+CUST-5015,Lina Tazi,lina.tazi98@gmail.com,0693255667,Meknes,2026-03-05,2,659.0,True
+CUST-6780,Meryem Chraibi,meryem.chraibi91@gmail.com,0654394176,Fes,2026-03-05,10,5493.0,True
+CUST-6528,Nour Mansouri,nour.mansouri53@gmail.com,0674316859,Rabat,2026-03-05,5,9837.0,True
+CUST-5529,Mehdi Tazi,mehdi.tazi36@gmail.com,,Marrakech,2026-03-05,21,1005.0,True
+CUST-5771,Khadija Mansouri,khadija.mansouri55@gmail.com,0682408020,Marrakech,2026-03-06,22,13295.0,True
+CUST-5847,Adam Berrada,,0658738089,Fes,2026-03-07,10,14843.0,False
+CUST-6667,Sara Fassi,sara.fassi90@gmail.com,0675384910,Casablanca,2026-03-07,17,9959.0,True
+CUST-5894,Karim Chraibi,karim.chraibi60@gmail.com,0648534416,Marrakech,2026-03-08,15,392.0,True
+CUST-6565,Fatima Mansouri,fatima.mansouri52@gmail.com,0614552232,Casablanca,2026-03-08,0,12701.0,True
+CUST-5599,Lina Tazi,lina.tazi64@gmail.com,0651226431,Agadir,2026-03-09,0,1505.0,True
+CUST-5877,Youssef Benali,youssef.benali10@gmail.com,0689182783,Meknes,2026-03-09,5,6704.0,True
+CUST-5473,Fatima Berrada,fatima.berrada85@gmail.com,0654058104,Tangier,2026-03-10,22,12254.0,True
+CUST-6360,Yasmine Berrada,yasmine.berrada36@gmail.com,0682336346,Kenitra,2026-03-10,0,14823.0,True
+CUST-5814,Nour Fassi,nour.fassi40@gmail.com,0633126475,Kenitra,2026-03-10,3,10207.0,True
+CUST-6678,Mehdi Fassi,mehdi.fassi59@gmail.com,0682976560,Agadir,2026-03-11,16,14956.0,True
+CUST-5301,Adam Haddad,adam.haddad39@gmail.com,0696034271,Fes,2026-03-11,0,12283.0,True
+CUST-5883,Youssef Alaoui,youssef.alaoui46@gmail.com,0623491562,Casablanca,2026-03-12,5,13826.0,True
+CUST-6707,Sara Fassi,sara.fassi32@gmail.com,0658288104,Casablanca,2026-03-12,3,3967.0,True
+CUST-6395,Lina Benali,lina.benali78@gmail.com,0690003645,Casablanca,2026-03-13,21,13153.0,True
+CUST-6036,Youssef Berrada,youssef.berrada68@gmail.com,0633648184,Rabat,2026-03-13,13,13131.0,True
+CUST-5990,Youssef Haddad,youssef.haddad48@gmail.com,0664187246,Casablanca,2026-03-15,6,6527.0,True
+CUST-5081,Youssef Alaoui,youssef.alaoui21@gmail.com,0675013560,Rabat,2026-03-16,12,11895.0,True
+CUST-5243,Mehdi Alaoui,mehdi.alaoui58@gmail.com,0680186341,Rabat,2026-03-16,12,8043.0,True
+CUST-5896,Khadija Fassi,khadija.fassi70@gmail.com,0602650398,Rabat,2026-03-16,0,925.0,True
+CUST-5103,Nour Benali,nour.benali60@gmail.com,0630877087,Casablanca,2026-03-17,23,14573.0,True
+CUST-6691,Salma Fassi,,0633859121,Rabat,2026-03-17,3,6442.0,False
+CUST-5425,Hamza Haddad,hamza.haddad34@gmail.com,0659516846,Marrakech,2026-03-17,9,6820.0,True
+CUST-5019,Khadija El Amrani,khadija.elamrani21@gmail.com,0646097470,Casablanca,2026-03-17,11,7711.0,True
+CUST-5290,Youssef Idrissi,youssef.idrissi63@gmail.com,0688220534,Tangier,2026-03-17,0,13704.0,True
+CUST-6614,Mehdi Berrada,mehdi.berrada40@gmail.com,0673907886,Casablanca,2026-03-18,21,4896.0,True
+CUST-6578,Hamza Idrissi,hamza.idrissi27@gmail.com,0615175094,Oujda,2026-03-18,6,14912.0,True
+CUST-6269,Omar Alaoui,omar.alaoui48@gmail.com,0690263524,Agadir,2026-03-18,8,13742.0,True
+CUST-6885,Karim Idrissi,karim.idrissi55@gmail.com,0661258485,Kenitra,2026-03-18,9,1661.0,True
+CUST-5972,Mehdi Berrada,mehdi.berrada52@gmail.com,0664920563,Agadir,2026-03-20,24,386.0,True
+CUST-6917,Lina Mansouri,lina.mansouri72@gmail.com,0649039840,Kenitra,2026-03-20,19,590.0,True
+CUST-6011,Fatima Mansouri,fatima.mansouri85@gmail.com,0699572528,Casablanca,2026-03-20,8,12962.0,True
+CUST-6996,Hamza Tazi,hamza.tazi49@gmail.com,,Casablanca,2026-03-21,7,2892.0,True
+CUST-5115,Nour Haddad,nour.haddad14@gmail.com,0692197495,Marrakech,2026-03-21,2,2758.0,True
+CUST-6498,Youssef Mansouri,youssef.mansouri11@gmail.com,0629859785,Casablanca,2026-03-21,21,3788.0,True
+CUST-6158,Yasmine Mansouri,yasmine.mansouri53@gmail.com,0616646450,Rabat,2026-03-21,23,5310.0,True
+CUST-6942,Khadija Berrada,,0643612231,Rabat,2026-03-21,10,6295.0,False
+CUST-6293,Meryem Haddad,meryem.haddad74@gmail.com,0683749533,Marrakech,2026-03-21,10,5792.0,True
+CUST-6524,Nour Tazi,nour.tazi39@gmail.com,0665768540,Casablanca,2026-03-22,20,12280.0,True
+CUST-6537,Salma Haddad,salma.haddad89@gmail.com,0667020512,Casablanca,2026-03-22,8,687.0,True
+CUST-6021,Omar Benali,omar.benali15@gmail.com,0667855120,Marrakech,2026-03-23,7,10316.0,True
+CUST-5041,Hamza Berrada,hamza.berrada65@gmail.com,0617608867,Casablanca,2026-03-23,13,10146.0,True
+CUST-6048,Fatima Fassi,fatima.fassi24@gmail.com,0674206320,Marrakech,2026-03-23,19,11072.0,True
+CUST-5891,Salma Alaoui,salma.alaoui63@gmail.com,0644629747,Rabat,2026-03-23,7,10173.0,True
+CUST-5149,Fatima Fassi,fatima.fassi74@gmail.com,0603718403,Tangier,2026-03-24,6,9140.0,True
+CUST-6879,Nour Fassi,nour.fassi55@gmail.com,0676013733,Meknes,2026-03-24,13,14291.0,True
+CUST-6235,Youssef Idrissi,youssef.idrissi54@gmail.com,0689580498,Casablanca,2026-03-24,18,4968.0,True
+CUST-5789,Mehdi Alaoui,mehdi.alaoui88@gmail.com,0607671056,Rabat,2026-03-25,15,13730.0,True
+CUST-5603,Omar Fassi,omar.fassi42@gmail.com,0604579542,Casablanca,2026-03-25,15,7782.0,True
+CUST-6847,Salma Idrissi,salma.idrissi64@gmail.com,0607618123,Marrakech,2026-03-25,22,8431.0,True
+CUST-6016,Hamza Chraibi,hamza.chraibi25@gmail.com,0618560270,Marrakech,2026-03-25,24,14232.0,True
+CUST-6091,Karim Fassi,karim.fassi7@gmail.com,0613315384,Marrakech,2026-03-25,3,12574.0,True
+CUST-6623,Hamza Alaoui,,0679620098,Rabat,2026-03-26,17,2070.0,False
+CUST-5303,Salma Idrissi,salma.idrissi83@gmail.com,0653361193,Meknes,2026-03-26,10,6091.0,True
+CUST-5057,Sara Idrissi,sara.idrissi65@gmail.com,0645330291,Agadir,2026-03-26,14,8545.0,True
+CUST-6273,Mehdi Chraibi,mehdi.chraibi90@gmail.com,0638568684,Rabat,2026-03-26,5,9034.0,True
+CUST-6352,Salma Benali,salma.benali5@gmail.com,0690667086,Casablanca,2026-03-27,11,9477.0,True
+CUST-6754,Nour Chraibi,nour.chraibi9@gmail.com,0693739817,Casablanca,2026-03-27,19,3689.0,True
+CUST-6657,Youssef Tazi,youssef.tazi74@gmail.com,0688809416,Fes,2026-03-27,1,13826.0,True
+CUST-5034,Nour Mansouri,,0652462890,Tangier,2026-03-27,14,1623.0,False
+CUST-5078,Mehdi Haddad,mehdi.haddad10@gmail.com,0689021195,Rabat,2026-03-27,3,12706.0,True
+CUST-5664,Meryem Idrissi,,0656158281,Rabat,2026-03-28,20,12120.0,False
+CUST-5890,Mehdi Idrissi,mehdi.idrissi53@gmail.com,0680426368,Casablanca,2026-03-30,17,137.0,True
+CUST-5630,Adam El Amrani,adam.elamrani37@gmail.com,0659622234,Casablanca,2026-03-31,3,4797.0,True
+CUST-6222,Adam Idrissi,adam.idrissi56@gmail.com,0643720049,Marrakech,2026-03-31,17,2025.0,True
+CUST-6810,Mehdi Tazi,,0682914087,Rabat,2026-04-01,6,1155.0,False
+CUST-5884,Sara Benali,sara.benali83@gmail.com,0640384360,Casablanca,2026-04-01,22,70.0,True
+CUST-5979,Youssef Alaoui,youssef.alaoui58@gmail.com,0627503922,Marrakech,2026-04-02,7,6917.0,True
+CUST-6959,Lina El Amrani,lina.elamrani75@gmail.com,0660676022,Casablanca,2026-04-02,9,8341.0,True
+CUST-6472,Fatima Tazi,fatima.tazi94@gmail.com,0606136620,Casablanca,2026-04-02,15,11928.0,True
+CUST-6987,Nour El Amrani,nour.elamrani1@gmail.com,0660206601,Agadir,2026-04-03,14,4812.0,True
+CUST-6284,Mehdi Benali,mehdi.benali28@gmail.com,0699660201,Casablanca,2026-04-04,7,3899.0,True
+CUST-6097,Mehdi El Amrani,mehdi.elamrani3@gmail.com,0664924173,Casablanca,2026-04-04,24,7969.0,True
+CUST-5626,Nour Chraibi,nour.chraibi85@gmail.com,0674738645,Agadir,2026-04-05,12,1715.0,True
+CUST-5361,Omar El Amrani,omar.elamrani36@gmail.com,0649697897,Fes,2026-04-05,14,9313.0,True
+CUST-6799,Mehdi Alaoui,mehdi.alaoui36@gmail.com,0621815836,Casablanca,2026-04-05,23,10091.0,True
+CUST-6084,Yasmine Berrada,,0655476228,Marrakech,2026-04-05,17,5360.0,False
+CUST-5542,Omar Haddad,omar.haddad94@gmail.com,0676722613,Agadir,2026-04-06,10,11226.0,True
+CUST-6729,Sara Alaoui,sara.alaoui59@gmail.com,0601315978,Tangier,2026-04-06,4,5686.0,True
+CUST-6750,Adam Chraibi,adam.chraibi5@gmail.com,0659054398,Kenitra,2026-04-06,11,10344.0,True
+CUST-5831,Lina Mansouri,,0691897715,Agadir,2026-04-06,20,9249.0,False
+CUST-5650,Nour Alaoui,nour.alaoui3@gmail.com,0668173544,Oujda,2026-04-06,21,11111.0,True
+CUST-6138,Fatima Haddad,,0691325769,Marrakech,2026-04-06,6,3180.0,False
+CUST-5338,Fatima Tazi,,0695258295,Casablanca,2026-04-07,13,4523.0,False
+CUST-5560,Anas Idrissi,anas.idrissi47@gmail.com,0661325434,Tangier,2026-04-07,0,11118.0,True
+CUST-6674,Nour Tazi,nour.tazi48@gmail.com,0607378581,Marrakech,2026-04-07,15,13224.0,True
+CUST-5151,Karim Tazi,karim.tazi20@gmail.com,0620978369,Marrakech,2026-04-08,1,9479.0,True
+CUST-6809,Omar Fassi,omar.fassi82@gmail.com,0695037575,Kenitra,2026-04-08,7,6677.0,True
+CUST-5232,Meryem Alaoui,meryem.alaoui44@gmail.com,0673654361,Agadir,2026-04-08,6,929.0,True
+CUST-5641,Salma Mansouri,salma.mansouri41@gmail.com,0645677908,Casablanca,2026-04-08,8,850.0,True
+CUST-6019,Khadija Haddad,khadija.haddad73@gmail.com,0655580977,Marrakech,2026-04-08,12,1000.0,True
+CUST-6878,Sara Tazi,sara.tazi50@gmail.com,0696528493,Casablanca,2026-04-08,17,7053.0,True
+CUST-5049,Lina Mansouri,lina.mansouri58@gmail.com,0687284004,Rabat,2026-04-09,13,1974.0,True
+CUST-5501,Karim Haddad,karim.haddad4@gmail.com,0648658283,Casablanca,2026-04-09,6,7618.0,True
+CUST-5158,Salma Tazi,salma.tazi73@gmail.com,0653500984,Casablanca,2026-04-09,5,2463.0,True
+CUST-5144,Nour El Amrani,nour.elamrani16@gmail.com,0643469050,Fes,2026-04-09,21,6533.0,True
+CUST-6415,Fatima Tazi,,0611242697,Fes,2026-04-09,13,3243.0,False
+CUST-5165,Salma Haddad,,0606377993,Marrakech,2026-04-09,17,12458.0,False
+CUST-5026,Lina Chraibi,lina.chraibi26@gmail.com,0685258998,Meknes,2026-04-10,3,8007.0,True
+CUST-6374,Karim Berrada,karim.berrada26@gmail.com,0631007125,Rabat,2026-04-10,16,2366.0,True
+CUST-5873,Karim Idrissi,karim.idrissi19@gmail.com,0694085933,Fes,2026-04-11,5,4821.0,True
+CUST-6815,Khadija Idrissi,,0685661081,Casablanca,2026-04-11,24,13498.0,False
+CUST-5536,Lina Haddad,lina.haddad29@gmail.com,0698920299,Rabat,2026-04-11,19,10551.0,True
+CUST-5317,Mehdi Fassi,mehdi.fassi28@gmail.com,0603918452,Tangier,2026-04-11,18,10165.0,True
+CUST-6515,Khadija Chraibi,khadija.chraibi95@gmail.com,0664393773,Agadir,2026-04-11,9,11174.0,True
+CUST-6187,Salma Tazi,,0685576901,Agadir,2026-04-11,22,3479.0,False
+CUST-5944,Youssef Berrada,youssef.berrada35@gmail.com,0630202680,Rabat,2026-04-11,8,2557.0,True
+CUST-6857,Khadija Berrada,khadija.berrada3@gmail.com,0644275481,Tangier,2026-04-12,16,4361.0,True
+CUST-5393,Salma Idrissi,salma.idrissi26@gmail.com,0639786679,Rabat,2026-04-12,19,10176.0,True
+CUST-6653,Fatima Chraibi,fatima.chraibi45@gmail.com,0695921283,Rabat,2026-04-12,17,10825.0,True
+CUST-5383,Karim Tazi,karim.tazi50@gmail.com,0672818645,Casablanca,2026-04-13,8,741.0,True
+CUST-6495,Hamza Berrada,hamza.berrada67@gmail.com,0657625448,Casablanca,2026-04-13,10,10617.0,True
+CUST-6508,Youssef Haddad,youssef.haddad14@gmail.com,0666364334,Casablanca,2026-04-14,9,11013.0,True
+CUST-6114,Lina El Amrani,lina.elamrani27@gmail.com,0636408261,Marrakech,2026-04-14,8,6605.0,True
+CUST-5279,Salma Mansouri,salma.mansouri58@gmail.com,0633653622,Tangier,2026-04-14,10,3135.0,True
+CUST-6939,Khadija Alaoui,khadija.alaoui85@gmail.com,0693599221,Agadir,2026-04-15,1,6529.0,True
+CUST-5047,Mehdi Berrada,mehdi.berrada65@gmail.com,0641819904,Tetouan,2026-04-16,0,4506.0,True
+CUST-5943,Youssef Tazi,youssef.tazi88@gmail.com,0609129044,Tangier,2026-04-16,7,7759.0,True
+CUST-5187,Karim Idrissi,karim.idrissi38@gmail.com,0603825429,Casablanca,2026-04-17,8,5560.0,True
+CUST-5929,Nour Berrada,,0623176315,Tangier,2026-04-17,5,6964.0,False
+CUST-6949,Khadija Fassi,khadija.fassi20@gmail.com,0643614511,Casablanca,2026-04-18,7,8836.0,True
+CUST-6464,Khadija Benali,khadija.benali97@gmail.com,0684538220,Casablanca,2026-04-19,19,14618.0,True
+CUST-5985,Sara Alaoui,sara.alaoui65@gmail.com,0609294560,Tetouan,2026-04-19,2,14850.0,True
+CUST-6897,Fatima Berrada,fatima.berrada61@gmail.com,0656271977,Casablanca,2026-04-19,11,13917.0,True
+CUST-6055,Karim Mansouri,karim.mansouri30@gmail.com,0673056423,Tangier,2026-04-20,22,4055.0,True
+CUST-6967,Youssef Berrada,youssef.berrada2@gmail.com,0617569351,Tangier,2026-04-20,19,1483.0,True
+CUST-6984,Nour Tazi,nour.tazi38@gmail.com,0677878261,Kenitra,2026-04-20,2,8645.0,True
+CUST-6706,Hamza Tazi,hamza.tazi44@gmail.com,0672136234,Rabat,2026-04-20,5,5041.0,True
+CUST-5592,Nour El Amrani,nour.elamrani75@gmail.com,0643846594,Meknes,2026-04-20,15,3076.0,True
+CUST-5250,Karim Mansouri,karim.mansouri10@gmail.com,0695172569,Kenitra,2026-04-20,24,12390.0,True
+CUST-5893,Anas Alaoui,anas.alaoui60@gmail.com,0662941760,Marrakech,2026-04-20,8,5180.0,True
+CUST-5533,Nour Idrissi,nour.idrissi5@gmail.com,0663331535,Meknes,2026-04-21,15,14958.0,True
+CUST-5218,Hamza Berrada,hamza.berrada90@gmail.com,0656268741,Fes,2026-04-21,24,1608.0,True
+CUST-5742,Nour Berrada,,0607148077,Rabat,2026-04-21,13,10935.0,False
+CUST-6849,Yasmine Berrada,yasmine.berrada54@gmail.com,0634922003,Marrakech,2026-04-22,15,7372.0,True
+CUST-6835,Omar El Amrani,omar.elamrani6@gmail.com,0674001066,Casablanca,2026-04-22,18,4557.0,True
+CUST-6935,Karim Tazi,karim.tazi31@gmail.com,0656879545,Casablanca,2026-04-22,18,6075.0,True
+CUST-6652,Meryem Chraibi,meryem.chraibi74@gmail.com,0602529174,Casablanca,2026-04-22,20,1395.0,True
+CUST-5070,Hamza Berrada,hamza.berrada33@gmail.com,0604870009,Casablanca,2026-04-23,8,870.0,True
+CUST-5992,Youssef Fassi,,0614993860,Casablanca,2026-04-23,21,838.0,False
+CUST-6764,Mehdi El Amrani,mehdi.elamrani11@gmail.com,0656738723,Oujda,2026-04-23,11,10519.0,True
+CUST-5949,Meryem Haddad,meryem.haddad18@gmail.com,,Casablanca,2026-04-23,8,10203.0,True
+CUST-6587,Omar Tazi,omar.tazi48@gmail.com,0684852852,Rabat,2026-04-24,5,11218.0,True
+CUST-5345,Khadija Berrada,khadija.berrada33@gmail.com,0640338985,Agadir,2026-04-24,14,3692.0,True
+CUST-6028,Lina El Amrani,lina.elamrani55@gmail.com,0628447894,Marrakech,2026-04-24,4,10489.0,True
+CUST-6258,Meryem Mansouri,meryem.mansouri4@gmail.com,0602469114,Casablanca,2026-04-25,9,2923.0,True
+CUST-5610,Omar Mansouri,omar.mansouri90@gmail.com,0653222377,Tangier,2026-04-26,0,3373.0,True
+CUST-5479,Sara Idrissi,sara.idrissi32@gmail.com,0661527775,Tangier,2026-04-26,4,8387.0,True
+CUST-5413,Adam Haddad,adam.haddad30@gmail.com,0688233331,Casablanca,2026-04-26,19,3186.0,True
+CUST-5554,Lina Benali,lina.benali59@gmail.com,0630395088,Agadir,2026-04-27,9,7485.0,True
+CUST-6502,Sara Berrada,sara.berrada97@gmail.com,0672704082,Oujda,2026-04-27,22,6163.0,True
+CUST-6710,Lina Alaoui,lina.alaoui89@gmail.com,0601227625,Rabat,2026-04-28,5,3020.0,True
+CUST-6403,Karim El Amrani,karim.elamrani33@gmail.com,0653578876,Agadir,2026-04-28,5,5032.0,True
+CUST-6800,Youssef Benali,youssef.benali7@gmail.com,0671281679,Agadir,2026-04-29,17,13292.0,True
+CUST-6154,Youssef Fassi,youssef.fassi60@gmail.com,0652711055,Tetouan,2026-04-30,24,6795.0,True
+CUST-5023,Lina Idrissi,lina.idrissi20@gmail.com,0688115876,Casablanca,2026-04-30,22,3009.0,True
+CUST-5832,Fatima El Amrani,fatima.elamrani47@gmail.com,0697720076,Kenitra,2026-04-30,1,8181.0,True
+CUST-6401,Mehdi Tazi,mehdi.tazi51@gmail.com,0663920787,Tangier,2026-04-30,3,1893.0,True
+CUST-6118,Anas Alaoui,,0610508821,Fes,2026-04-30,9,10987.0,False
+CUST-5730,Omar Idrissi,omar.idrissi55@gmail.com,0675404340,Kenitra,2026-04-30,14,6512.0,True
+CUST-5277,Mehdi Fassi,mehdi.fassi23@gmail.com,0621955582,Casablanca,2026-04-30,5,12525.0,True
+CUST-5399,Meryem Benali,meryem.benali12@gmail.com,0680517872,Fes,2026-05-01,14,6315.0,True
+CUST-5607,Salma Idrissi,salma.idrissi83@gmail.com,0683891308,Casablanca,2026-05-01,20,12182.0,True
+CUST-6552,Sara El Amrani,sara.elamrani80@gmail.com,0612925387,Marrakech,2026-05-02,19,877.0,True
+CUST-6160,Hamza Tazi,hamza.tazi60@gmail.com,0689533712,Meknes,2026-05-03,16,14232.0,True
+CUST-6156,Yasmine Haddad,yasmine.haddad48@gmail.com,0611319330,Marrakech,2026-05-03,11,9997.0,True
+CUST-5478,Nour Chraibi,nour.chraibi17@gmail.com,0627135966,Agadir,2026-05-03,13,6130.0,True
+CUST-6925,Nour Tazi,nour.tazi65@gmail.com,0629940720,Casablanca,2026-05-03,24,3254.0,True
+CUST-6599,Meryem Berrada,meryem.berrada27@gmail.com,0635795889,Casablanca,2026-05-03,24,12608.0,True
+CUST-6313,Omar Berrada,omar.berrada93@gmail.com,0605956741,Casablanca,2026-05-03,20,9771.0,True
+CUST-5523,Mehdi Mansouri,mehdi.mansouri35@gmail.com,0682472154,Oujda,2026-05-03,5,1932.0,True
+CUST-5618,Salma Chraibi,salma.chraibi13@gmail.com,0632375647,Fes,2026-05-04,12,9028.0,True
+CUST-5887,Meryem Tazi,meryem.tazi51@gmail.com,0651320822,Marrakech,2026-05-04,11,5692.0,True
+CUST-5941,Lina Chraibi,lina.chraibi15@gmail.com,0660610050,Casablanca,2026-05-04,14,12450.0,True
+CUST-6432,Meryem Haddad,meryem.haddad72@gmail.com,0677749234,Casablanca,2026-05-04,11,13287.0,True
+CUST-6563,Salma Chraibi,salma.chraibi69@gmail.com,0699086307,Meknes,2026-05-04,5,11699.0,True
+CUST-6188,Anas Chraibi,anas.chraibi25@gmail.com,0673530028,Agadir,2026-05-04,14,10525.0,True
+CUST-5431,Nour Berrada,nour.berrada13@gmail.com,0654552330,Rabat,2026-05-04,3,5812.0,True
+CUST-5118,Hamza Tazi,hamza.tazi25@gmail.com,0614751482,Casablanca,2026-05-05,20,13432.0,True
+CUST-5934,Khadija Berrada,khadija.berrada91@gmail.com,0656272731,Casablanca,2026-05-05,5,2556.0,True
+CUST-5993,Khadija El Amrani,khadija.elamrani63@gmail.com,0699692598,Agadir,2026-05-05,5,4734.0,True
+CUST-5012,Karim El Amrani,karim.elamrani78@gmail.com,0659602369,Rabat,2026-05-06,15,5115.0,True
+CUST-5826,Khadija Chraibi,khadija.chraibi16@gmail.com,,Casablanca,2026-05-06,18,688.0,True
+CUST-5575,Fatima Tazi,fatima.tazi97@gmail.com,0654369085,Casablanca,2026-05-07,7,5038.0,True
+CUST-6459,Anas Chraibi,anas.chraibi85@gmail.com,,Rabat,2026-05-07,21,12606.0,True
+CUST-6744,Mehdi Berrada,mehdi.berrada62@gmail.com,0603345752,Marrakech,2026-05-08,10,14411.0,True
+CUST-6329,Omar Idrissi,omar.idrissi94@gmail.com,0619949291,Marrakech,2026-05-08,7,11606.0,True
+CUST-6513,Fatima Benali,fatima.benali56@gmail.com,0669660195,Tetouan,2026-05-08,23,14867.0,True
+CUST-6545,Sara Mansouri,sara.mansouri22@gmail.com,0657185238,Tangier,2026-05-09,5,12317.0,True
+CUST-5426,Youssef Idrissi,youssef.idrissi69@gmail.com,0626078917,Casablanca,2026-05-09,21,13827.0,True
+CUST-6797,Sara Fassi,sara.fassi5@gmail.com,0635296522,Marrakech,2026-05-09,9,1140.0,True
+CUST-5314,Anas Haddad,anas.haddad85@gmail.com,0625585980,Fes,2026-05-09,9,12888.0,True
+CUST-6995,Fatima Chraibi,fatima.chraibi11@gmail.com,0698333937,Casablanca,2026-05-09,16,7343.0,True
+CUST-6581,Karim Tazi,karim.tazi89@gmail.com,0630342876,Casablanca,2026-05-10,4,5640.0,True
+CUST-5126,Youssef Berrada,youssef.berrada51@gmail.com,0656854926,Agadir,2026-05-10,6,14247.0,True
+CUST-5956,Meryem Mansouri,meryem.mansouri66@gmail.com,0659927062,Fes,2026-05-10,12,10878.0,True
+CUST-5442,Khadija Fassi,khadija.fassi72@gmail.com,0604066510,Agadir,2026-05-10,1,11947.0,True
+CUST-6817,Fatima Alaoui,fatima.alaoui77@gmail.com,0668746221,Casablanca,2026-05-13,3,12636.0,True
+CUST-6681,Fatima Haddad,fatima.haddad17@gmail.com,0620697951,Casablanca,2026-05-13,5,12063.0,True
+CUST-5801,Yasmine El Amrani,yasmine.elamrani68@gmail.com,0692216557,Casablanca,2026-05-14,0,4397.0,True
+CUST-5215,Fatima El Amrani,fatima.elamrani15@gmail.com,0652459659,Meknes,2026-05-14,22,12379.0,True
+CUST-5313,Sara Idrissi,sara.idrissi33@gmail.com,0687829591,Tangier,2026-05-15,22,515.0,True
+CUST-5060,Salma Chraibi,salma.chraibi1@gmail.com,0691878807,Fes,2026-05-15,0,14541.0,True
+CUST-6517,Khadija Idrissi,khadija.idrissi58@gmail.com,0625653744,Casablanca,2026-05-15,17,1083.0,True
+CUST-6260,Karim Alaoui,karim.alaoui8@gmail.com,0607452933,Tangier,2026-05-15,14,11390.0,True
+CUST-5981,Yasmine El Amrani,yasmine.elamrani75@gmail.com,0600256253,Rabat,2026-05-16,17,3850.0,True
+CUST-6860,Khadija Benali,khadija.benali72@gmail.com,0649265418,Casablanca,2026-05-16,1,1750.0,True
+CUST-6419,Khadija Alaoui,khadija.alaoui84@gmail.com,0694131873,Marrakech,2026-05-17,13,11249.0,True
+CUST-5594,Omar Haddad,,0619308515,Casablanca,2026-05-17,22,6425.0,False
+CUST-5416,Salma Tazi,salma.tazi71@gmail.com,0681976608,Tetouan,2026-05-17,17,6346.0,True
+CUST-6025,Adam Mansouri,adam.mansouri69@gmail.com,0603466195,Fes,2026-05-18,16,8022.0,True
+CUST-6738,Meryem Berrada,meryem.berrada30@gmail.com,0641540422,Tetouan,2026-05-18,23,5480.0,True
+CUST-6142,Fatima Chraibi,fatima.chraibi49@gmail.com,0639169434,Marrakech,2026-05-18,11,2706.0,True
+CUST-5616,Anas Benali,anas.benali89@gmail.com,,Tetouan,2026-05-18,11,12261.0,True
+CUST-5578,Nour Chraibi,nour.chraibi25@gmail.com,0641993029,Marrakech,2026-05-19,13,2229.0,True
+CUST-5008,Mehdi Benali,mehdi.benali88@gmail.com,0614214579,Oujda,2026-05-19,6,14856.0,True
+CUST-5709,Omar Berrada,omar.berrada89@gmail.com,0673290880,Marrakech,2026-05-19,19,6356.0,True
+CUST-5653,Anas Benali,anas.benali29@gmail.com,0671008852,Casablanca,2026-05-19,15,5010.0,True
+CUST-6548,Adam Alaoui,adam.alaoui88@gmail.com,0618979304,Marrakech,2026-05-19,4,14891.0,True
+CUST-5839,Adam Tazi,adam.tazi75@gmail.com,0644237142,Marrakech,2026-05-19,6,14061.0,True
+CUST-5278,Fatima Berrada,fatima.berrada55@gmail.com,0619869338,Casablanca,2026-05-19,8,6808.0,True
+CUST-5713,Lina El Amrani,lina.elamrani60@gmail.com,0680471450,Rabat,2026-05-19,24,7745.0,True
+CUST-5203,Youssef Idrissi,youssef.idrissi41@gmail.com,0659462098,Casablanca,2026-05-20,5,6671.0,True
+CUST-6762,Sara Berrada,sara.berrada59@gmail.com,0675397924,Casablanca,2026-05-20,5,7660.0,True
+CUST-5973,Youssef Haddad,youssef.haddad37@gmail.com,0603034056,Tetouan,2026-05-20,11,2194.0,True
+CUST-6801,Adam Haddad,adam.haddad1@gmail.com,0625742681,Meknes,2026-05-20,11,9943.0,True
+CUST-5024,Mehdi Fassi,mehdi.fassi32@gmail.com,0675355715,Casablanca,2026-05-20,9,7335.0,True
+CUST-6083,Sara Idrissi,sara.idrissi41@gmail.com,0672372099,Oujda,2026-05-20,21,2356.0,True
+CUST-6924,Nour Tazi,nour.tazi27@gmail.com,,Fes,2026-05-21,21,9610.0,True
+CUST-6101,Lina Fassi,lina.fassi10@gmail.com,0643021007,Tangier,2026-05-21,11,1026.0,True
+CUST-5209,Fatima El Amrani,fatima.elamrani17@gmail.com,0699549545,Meknes,2026-05-21,19,5721.0,True
+CUST-6746,Hamza Tazi,hamza.tazi25@gmail.com,0661675441,Casablanca,2026-05-22,5,10467.0,True
+CUST-6230,Khadija El Amrani,khadija.elamrani29@gmail.com,0613394700,Agadir,2026-05-22,8,3154.0,True
+CUST-5188,Yasmine El Amrani,yasmine.elamrani67@gmail.com,0656365837,Casablanca,2026-05-22,1,3465.0,True
+CUST-6061,Omar Haddad,omar.haddad78@gmail.com,0695230710,Rabat,2026-05-22,0,85.0,True
+CUST-6001,Khadija Mansouri,khadija.mansouri19@gmail.com,0656769978,Casablanca,2026-05-23,21,1578.0,True
+CUST-5568,Mehdi Idrissi,mehdi.idrissi50@gmail.com,0665626593,Rabat,2026-05-23,6,11632.0,True
+CUST-5400,Mehdi Fassi,mehdi.fassi67@gmail.com,,Agadir,2026-05-23,21,14273.0,True
+CUST-5879,Meryem Berrada,meryem.berrada92@gmail.com,0616362127,Agadir,2026-05-24,2,6961.0,True
+CUST-5083,Adam Haddad,adam.haddad47@gmail.com,0634941105,Agadir,2026-05-24,5,3396.0,True
+CUST-5032,Hamza El Amrani,hamza.elamrani16@gmail.com,0640968080,Agadir,2026-05-24,12,9194.0,True
+CUST-5185,Khadija Mansouri,khadija.mansouri29@gmail.com,0695277246,Marrakech,2026-05-25,1,11647.0,True
+CUST-5068,Nour Idrissi,,0689410048,Tetouan,2026-05-25,10,1185.0,False
+CUST-6468,Khadija Tazi,khadija.tazi64@gmail.com,0650524620,Tangier,2026-05-25,6,2608.0,True
+CUST-5674,Adam Idrissi,adam.idrissi73@gmail.com,0647012333,Agadir,2026-05-26,3,13883.0,True
+CUST-5633,Youssef Mansouri,youssef.mansouri44@gmail.com,0636635937,Rabat,2026-05-26,21,8640.0,True
+CUST-5119,Meryem Fassi,meryem.fassi94@gmail.com,0611235131,Tetouan,2026-05-26,21,1698.0,True
+CUST-5644,Fatima Benali,fatima.benali98@gmail.com,0649176316,Rabat,2026-05-27,9,13231.0,True
+CUST-6328,Khadija Haddad,khadija.haddad24@gmail.com,0691932632,Tangier,2026-05-27,14,13126.0,True
+CUST-6137,Lina Haddad,lina.haddad56@gmail.com,0648423925,Marrakech,2026-05-27,1,12580.0,True
+CUST-5707,Fatima Mansouri,,0645803654,Meknes,2026-05-27,20,3854.0,False
+CUST-5287,Anas Benali,anas.benali43@gmail.com,0650482481,Agadir,2026-05-27,23,1271.0,True
+CUST-5435,Meryem Berrada,meryem.berrada15@gmail.com,0642505739,Rabat,2026-05-27,12,4180.0,True
+CUST-6286,Adam Fassi,adam.fassi24@gmail.com,0638980453,Casablanca,2026-05-27,6,14173.0,True
+CUST-5178,Omar Berrada,,0645214158,Marrakech,2026-05-28,6,12628.0,False
+CUST-6714,Fatima Haddad,fatima.haddad24@gmail.com,0688576064,Casablanca,2026-05-28,21,6402.0,True
+CUST-6215,Nour Idrissi,nour.idrissi26@gmail.com,0655720867,Casablanca,2026-05-29,21,12100.0,True
+CUST-5508,Karim Fassi,karim.fassi73@gmail.com,0683883715,Marrakech,2026-05-29,7,5724.0,True
+CUST-6184,Adam Chraibi,adam.chraibi89@gmail.com,0673178045,Casablanca,2026-05-29,23,12523.0,True
+CUST-6752,Khadija El Amrani,khadija.elamrani80@gmail.com,0654840204,Agadir,2026-05-29,1,8405.0,True
+CUST-6769,Meryem Chraibi,meryem.chraibi23@gmail.com,0681205226,Casablanca,2026-05-29,22,7145.0,True
+CUST-5800,Sara Haddad,sara.haddad97@gmail.com,,Fes,2026-05-30,2,2222.0,True
+CUST-5116,Adam Benali,adam.benali70@gmail.com,0643808022,Agadir,2026-05-30,1,10164.0,True
+CUST-6570,Adam Chraibi,adam.chraibi69@gmail.com,0625516816,Meknes,2026-05-30,6,12653.0,True
+CUST-6572,Sara Berrada,sara.berrada65@gmail.com,0646913881,Tangier,2026-05-30,0,6717.0,True
+CUST-6535,Adam Idrissi,,0643522242,Marrakech,2026-05-30,10,4371.0,False
+CUST-5282,Mehdi Benali,mehdi.benali92@gmail.com,0654019279,Agadir,2026-05-31,18,11980.0,True
+CUST-6926,Yasmine Benali,yasmine.benali22@gmail.com,0682749483,Fes,2026-06-01,22,13608.0,True
+CUST-6076,Youssef Tazi,youssef.tazi58@gmail.com,0668580605,Rabat,2026-06-02,12,10866.0,True
+CUST-5429,Salma Haddad,salma.haddad39@gmail.com,0693721146,Rabat,2026-06-03,4,5673.0,True
+CUST-6803,Meryem Fassi,meryem.fassi38@gmail.com,0604741984,Marrakech,2026-06-03,0,1222.0,True
+CUST-6306,Anas Berrada,anas.berrada88@gmail.com,0660761871,Rabat,2026-06-03,12,6379.0,True
+CUST-6805,Yasmine Chraibi,yasmine.chraibi36@gmail.com,0666702687,Tangier,2026-06-04,5,2888.0,True
+CUST-6409,Mehdi Mansouri,mehdi.mansouri96@gmail.com,0607811176,Agadir,2026-06-04,7,12526.0,True
+CUST-6385,Youssef El Amrani,youssef.elamrani29@gmail.com,0670710975,Kenitra,2026-06-04,17,5560.0,True
+CUST-6606,Khadija Alaoui,khadija.alaoui79@gmail.com,0667779134,Tetouan,2026-06-04,22,2098.0,True
+CUST-5743,Lina Alaoui,lina.alaoui28@gmail.com,0681060126,Rabat,2026-06-05,2,12852.0,True
+CUST-5676,Khadija Mansouri,khadija.mansouri35@gmail.com,0636293282,Casablanca,2026-06-05,3,14521.0,True
+CUST-6466,Adam Idrissi,adam.idrissi43@gmail.com,0658491732,Marrakech,2026-06-05,4,13522.0,True
+CUST-5602,Karim Berrada,karim.berrada98@gmail.com,0699427457,Marrakech,2026-06-05,20,13757.0,True
+CUST-5750,Nour Mansouri,nour.mansouri60@gmail.com,0678808286,Rabat,2026-06-06,19,1346.0,True
+CUST-5100,Mehdi Benali,mehdi.benali45@gmail.com,0601628908,Marrakech,2026-06-07,6,11797.0,True
+CUST-6586,Fatima Mansouri,fatima.mansouri73@gmail.com,,Tangier,2026-06-07,22,10313.0,True
+CUST-6523,Adam El Amrani,adam.elamrani37@gmail.com,0611749273,Tetouan,2026-06-08,3,5110.0,True
+CUST-6089,Adam Chraibi,adam.chraibi33@gmail.com,0645164454,Casablanca,2026-06-08,21,11633.0,True
+CUST-5734,Fatima Idrissi,,0670371411,Casablanca,2026-06-09,16,4459.0,False
+CUST-6152,Karim Fassi,karim.fassi8@gmail.com,0641644976,Casablanca,2026-06-09,9,12784.0,True
+CUST-5495,Sara Alaoui,sara.alaoui30@gmail.com,0693416644,Casablanca,2026-06-10,20,1745.0,True
+CUST-5363,Lina El Amrani,lina.elamrani68@gmail.com,0618363591,Casablanca,2026-06-10,1,5157.0,True
+CUST-5054,Mehdi Alaoui,mehdi.alaoui52@gmail.com,0695142276,Marrakech,2026-06-10,23,3681.0,True
+CUST-5739,Lina Tazi,lina.tazi83@gmail.com,0613942515,Marrakech,2026-06-10,14,6737.0,True
+CUST-5564,Khadija Idrissi,khadija.idrissi76@gmail.com,0663524499,Agadir,2026-06-11,14,11454.0,True
+CUST-6281,Meryem El Amrani,meryem.elamrani22@gmail.com,0669247278,Casablanca,2026-06-11,18,4442.0,True
+CUST-6259,Anas El Amrani,,0641075567,Casablanca,2026-06-12,14,7047.0,False
+CUST-6431,Meryem Chraibi,meryem.chraibi7@gmail.com,0612654424,Agadir,2026-06-12,15,5624.0,True
+CUST-5077,Khadija Fassi,khadija.fassi5@gmail.com,0610225614,Casablanca,2026-06-12,18,12157.0,True
+CUST-5401,Hamza Alaoui,hamza.alaoui27@gmail.com,0607226669,Tetouan,2026-06-13,2,5050.0,True
+CUST-6566,Youssef Mansouri,youssef.mansouri2@gmail.com,0691035689,Casablanca,2026-06-14,16,13532.0,True
+CUST-5456,Mehdi Berrada,mehdi.berrada49@gmail.com,0695049330,Kenitra,2026-06-14,1,5745.0,True
+CUST-5922,Yasmine Berrada,yasmine.berrada35@gmail.com,0684152175,Agadir,2026-06-15,15,576.0,True
+CUST-6194,Sara Alaoui,sara.alaoui24@gmail.com,0645212950,Casablanca,2026-06-15,11,7467.0,True
+CUST-6920,Mehdi Tazi,mehdi.tazi75@gmail.com,,Fes,2026-06-15,1,1538.0,True
+CUST-5955,Sara Tazi,sara.tazi16@gmail.com,0694855557,Oujda,2026-06-15,18,12981.0,True
+CUST-6420,Salma Alaoui,salma.alaoui51@gmail.com,0614645445,Marrakech,2026-06-15,11,12647.0,True
+CUST-6896,Fatima Mansouri,fatima.mansouri49@gmail.com,0636436559,Fes,2026-06-16,14,8040.0,True
+CUST-6121,Adam Haddad,adam.haddad15@gmail.com,0676057354,Rabat,2026-06-16,17,10128.0,True
+CUST-5213,Adam Tazi,,0680749490,Casablanca,2026-06-17,23,14894.0,False
+CUST-6224,Mehdi Tazi,mehdi.tazi2@gmail.com,0604395913,Casablanca,2026-06-17,23,5888.0,True
+CUST-6067,Meryem Tazi,meryem.tazi26@gmail.com,0690832681,Casablanca,2026-06-17,15,7693.0,True
+CUST-5824,Karim Berrada,karim.berrada75@gmail.com,0671435684,Fes,2026-06-17,22,252.0,True
+CUST-5761,Nour Berrada,nour.berrada16@gmail.com,0602502461,Agadir,2026-06-17,1,9825.0,True
+CUST-5136,Salma Chraibi,salma.chraibi55@gmail.com,0657136424,Rabat,2026-06-18,14,5651.0,True
+CUST-5062,Karim Haddad,karim.haddad32@gmail.com,0632603496,Agadir,2026-06-18,13,7157.0,True
+CUST-6445,Omar Fassi,omar.fassi87@gmail.com,0680595037,Meknes,2026-06-18,23,2232.0,True
+CUST-5254,Nour Chraibi,nour.chraibi79@gmail.com,0660303804,Tangier,2026-06-18,7,5066.0,True
+CUST-5284,Anas Fassi,anas.fassi83@gmail.com,,Tangier,2026-06-19,11,7128.0,True
+CUST-5807,Nour Idrissi,nour.idrissi58@gmail.com,0661517590,Casablanca,2026-06-19,13,894.0,True
+CUST-5856,Karim Chraibi,,0640784922,Marrakech,2026-06-19,20,6538.0,False
+CUST-6477,Omar Fassi,omar.fassi26@gmail.com,0699844459,Fes,2026-06-19,10,6762.0,True
+CUST-5468,Omar Idrissi,omar.idrissi14@gmail.com,0670746149,Tangier,2026-06-19,14,1069.0,True
+CUST-6507,Lina Chraibi,lina.chraibi32@gmail.com,0602046771,Casablanca,2026-06-19,10,991.0,True
+CUST-6716,Salma Mansouri,salma.mansouri56@gmail.com,0609761879,Fes,2026-06-19,24,3485.0,True
+CUST-5423,Adam Chraibi,adam.chraibi72@gmail.com,0671556199,Oujda,2026-06-20,20,9121.0,True
+CUST-6715,Anas El Amrani,anas.elamrani8@gmail.com,0671344196,Marrakech,2026-06-20,19,11016.0,True
+CUST-6628,Mehdi El Amrani,mehdi.elamrani62@gmail.com,0658067542,Rabat,2026-06-20,20,9726.0,True
+CUST-6200,Yasmine Alaoui,yasmine.alaoui91@gmail.com,0634017374,Casablanca,2026-06-20,14,6552.0,True
+CUST-6726,Salma Haddad,salma.haddad39@gmail.com,0689858943,Casablanca,2026-06-21,22,12614.0,True
+CUST-5360,Anas Idrissi,anas.idrissi4@gmail.com,0680622178,Rabat,2026-06-22,23,4222.0,True
+CUST-5359,Sara Fassi,sara.fassi86@gmail.com,0652770007,Tangier,2026-06-22,9,7321.0,True
+CUST-5396,Youssef Alaoui,youssef.alaoui96@gmail.com,0600014032,Agadir,2026-06-22,8,5723.0,True
+CUST-6937,Karim Chraibi,karim.chraibi70@gmail.com,0600283489,Oujda,2026-06-22,22,1436.0,True
+CUST-5747,Anas Alaoui,anas.alaoui66@gmail.com,0618200557,Casablanca,2026-06-23,19,1458.0,True
+CUST-6574,Salma Alaoui,salma.alaoui13@gmail.com,0672676468,Rabat,2026-06-23,5,10844.0,True
+CUST-6976,Adam Berrada,adam.berrada3@gmail.com,0690199642,Marrakech,2026-06-23,13,14986.0,True
+CUST-6955,Fatima Haddad,fatima.haddad13@gmail.com,0605069579,Rabat,2026-06-23,14,8290.0,True
+CUST-5281,Sara Mansouri,,0602501723,Casablanca,2026-06-23,3,979.0,False
+CUST-6696,Salma Benali,salma.benali78@gmail.com,0673752521,Tangier,2026-06-24,0,2524.0,True
+CUST-5762,Khadija Benali,khadija.benali79@gmail.com,0616885542,Rabat,2026-06-24,7,11103.0,True
+CUST-5997,Anas Haddad,anas.haddad65@gmail.com,,Casablanca,2026-06-24,13,1135.0,True
+CUST-5341,Mehdi Fassi,mehdi.fassi57@gmail.com,0643142175,Fes,2026-06-24,12,850.0,True
+CUST-5172,Youssef El Amrani,,0667852074,Oujda,2026-06-25,14,13144.0,False
+CUST-5910,Youssef Mansouri,youssef.mansouri40@gmail.com,0668257025,Rabat,2026-06-25,19,9928.0,True
+CUST-6948,Karim Chraibi,karim.chraibi38@gmail.com,0668640643,Casablanca,2026-06-25,22,13529.0,True
+CUST-6519,Adam Haddad,adam.haddad84@gmail.com,0623629027,Fes,2026-06-25,20,9176.0,True
+CUST-6725,Khadija Chraibi,khadija.chraibi33@gmail.com,0669249809,Rabat,2026-06-26,24,8270.0,True
+CUST-5932,Karim Haddad,karim.haddad76@gmail.com,0694739323,Meknes,2026-06-26,4,8678.0,True
+CUST-6908,Salma Benali,salma.benali4@gmail.com,,Casablanca,2026-06-27,7,10084.0,True
+CUST-6952,Sara Chraibi,sara.chraibi99@gmail.com,0686693952,Fes,2026-06-27,9,7969.0,True
+CUST-6770,Lina Benali,lina.benali3@gmail.com,,Rabat,2026-06-27,17,423.0,True
+CUST-6522,Omar Benali,omar.benali82@gmail.com,0665301525,Fes,2026-06-27,2,12491.0,True
+CUST-6134,Salma Chraibi,salma.chraibi12@gmail.com,0673535518,Fes,2026-06-28,17,12198.0,True
+CUST-5199,Yasmine Idrissi,yasmine.idrissi4@gmail.com,0600759300,Casablanca,2026-06-28,15,5925.0,True
+CUST-6208,Nour Haddad,nour.haddad93@gmail.com,,Casablanca,2026-06-28,12,561.0,True
+CUST-6399,Hamza Fassi,hamza.fassi44@gmail.com,0665644468,Tangier,2026-06-29,22,690.0,True
+CUST-6223,Nour El Amrani,,0648087559,Tetouan,2026-06-29,20,254.0,False
+CUST-5711,Omar Berrada,,0608349160,Agadir,2026-06-30,13,2635.0,False
+CUST-6527,Sara Mansouri,sara.mansouri57@gmail.com,0618539379,Casablanca,2026-07-01,13,8399.0,True
+CUST-6621,Lina Idrissi,lina.idrissi73@gmail.com,0678176017,Agadir,2026-07-01,7,2621.0,True
+CUST-5466,Khadija Alaoui,khadija.alaoui29@gmail.com,0628204337,Tetouan,2026-07-02,8,9204.0,True
+CUST-6542,Meryem Tazi,,0608230127,Agadir,2026-07-02,5,4467.0,False
+CUST-6341,Meryem Berrada,meryem.berrada75@gmail.com,0643054536,Agadir,2026-07-02,11,9516.0,True
+CUST-5556,Meryem El Amrani,meryem.elamrani88@gmail.com,0676893893,Rabat,2026-07-03,4,3833.0,True
+CUST-6670,Karim Alaoui,karim.alaoui61@gmail.com,0639877416,Casablanca,2026-07-04,21,3739.0,True
+CUST-5862,Karim Haddad,karim.haddad80@gmail.com,0683855999,Meknes,2026-07-04,23,11291.0,True
+CUST-6627,Sara Haddad,sara.haddad76@gmail.com,0687443334,Tetouan,2026-07-04,16,1813.0,True
+CUST-6228,Karim Haddad,karim.haddad19@gmail.com,,Agadir,2026-07-05,8,1958.0,True
+CUST-6367,Meryem Berrada,meryem.berrada59@gmail.com,0643632964,Rabat,2026-07-05,6,10011.0,True
+CUST-5781,Nour Idrissi,nour.idrissi86@gmail.com,0690706504,Casablanca,2026-07-05,7,988.0,True
+CUST-6609,Karim Mansouri,karim.mansouri76@gmail.com,0653269782,Casablanca,2026-07-06,5,12770.0,True
+CUST-6312,Yasmine Tazi,yasmine.tazi36@gmail.com,0697937860,Tangier,2026-07-06,11,12769.0,True
+CUST-5074,Youssef Idrissi,youssef.idrissi10@gmail.com,0672005398,Casablanca,2026-07-07,22,14987.0,True
+CUST-6821,Fatima Haddad,fatima.haddad98@gmail.com,0640771017,Marrakech,2026-07-07,1,10733.0,True
+CUST-6078,Hamza Alaoui,,0662409357,Marrakech,2026-07-07,12,7282.0,False
+CUST-5954,Nour Berrada,nour.berrada65@gmail.com,0669017713,Casablanca,2026-07-08,2,11678.0,True
+CUST-5245,Karim Berrada,karim.berrada6@gmail.com,0633053049,Marrakech,2026-07-08,4,13101.0,True
+CUST-6282,Nour Mansouri,nour.mansouri44@gmail.com,0604023254,Meknes,2026-07-08,11,8756.0,True
+CUST-5818,Salma Idrissi,salma.idrissi20@gmail.com,0624760694,Oujda,2026-07-09,7,5632.0,True
+CUST-5198,Lina Mansouri,lina.mansouri81@gmail.com,0682840515,Marrakech,2026-07-09,21,1319.0,True
+CUST-5377,Mehdi El Amrani,mehdi.elamrani62@gmail.com,0604326319,Casablanca,2026-07-09,12,2761.0,True
+CUST-6660,Karim Berrada,karim.berrada75@gmail.com,0605904885,Rabat,2026-07-09,8,3390.0,True
+CUST-5792,Yasmine Fassi,yasmine.fassi68@gmail.com,0682849271,Rabat,2026-07-09,12,11942.0,True
+CUST-6734,Hamza Berrada,hamza.berrada19@gmail.com,0677267473,Casablanca,2026-07-10,8,7369.0,True
+CUST-5900,Karim Alaoui,karim.alaoui98@gmail.com,0647761390,Tangier,2026-07-10,22,9515.0,True
+CUST-5212,Nour El Amrani,nour.elamrani36@gmail.com,0683384668,Casablanca,2026-07-10,3,443.0,True
+CUST-5150,Mehdi El Amrani,mehdi.elamrani35@gmail.com,0617366437,Fes,2026-07-10,2,6804.0,True
+CUST-5718,Youssef Tazi,youssef.tazi46@gmail.com,0651846325,Tangier,2026-07-11,17,13466.0,True
+CUST-6576,Adam Tazi,adam.tazi43@gmail.com,0604877957,Tetouan,2026-07-11,19,2335.0,True
+CUST-6700,Salma Alaoui,salma.alaoui57@gmail.com,0678819034,Casablanca,2026-07-11,12,2262.0,True
+CUST-5597,Khadija Benali,khadija.benali19@gmail.com,0674173595,Kenitra,2026-07-12,12,10145.0,True
+CUST-5865,Yasmine Mansouri,yasmine.mansouri89@gmail.com,0645513377,Casablanca,2026-07-12,2,9526.0,True
+CUST-5145,Sara Fassi,sara.fassi99@gmail.com,0664065961,Rabat,2026-07-12,7,1937.0,True
+CUST-5876,Yasmine El Amrani,yasmine.elamrani9@gmail.com,0635235318,Casablanca,2026-07-13,14,2465.0,True
+CUST-6043,Lina Alaoui,lina.alaoui21@gmail.com,0696301762,Rabat,2026-07-13,15,12937.0,True
+CUST-5927,Karim Tazi,karim.tazi87@gmail.com,0615729015,Rabat,2026-07-13,2,3504.0,True
+CUST-5957,Lina El Amrani,lina.elamrani85@gmail.com,0676451233,Rabat,2026-07-13,14,6615.0,True
+CUST-5143,Fatima El Amrani,fatima.elamrani91@gmail.com,0684190813,Casablanca,2026-07-13,7,4705.0,True
+CUST-5195,Adam Alaoui,adam.alaoui72@gmail.com,0653965034,Kenitra,2026-07-14,11,9667.0,True
+CUST-5935,Karim Idrissi,karim.idrissi72@gmail.com,0632830050,Rabat,2026-07-15,14,12258.0,True
+CUST-5673,Adam Berrada,adam.berrada46@gmail.com,0655310592,Fes,2026-07-15,22,13836.0,True
+CUST-5310,Meryem El Amrani,meryem.elamrani68@gmail.com,0629670080,Fes,2026-07-15,9,5646.0,True
+CUST-5274,Yasmine Idrissi,yasmine.idrissi61@gmail.com,0663653907,Agadir,2026-07-15,16,12291.0,True
+CUST-5469,Sara El Amrani,sara.elamrani6@gmail.com,0654977872,Rabat,2026-07-16,24,8257.0,True
+CUST-5273,Karim Chraibi,karim.chraibi5@gmail.com,,Oujda,2026-07-16,11,10542.0,True
+CUST-5121,Sara Berrada,sara.berrada78@gmail.com,0603765641,Tangier,2026-07-16,18,13165.0,True
+CUST-5362,Yasmine Idrissi,yasmine.idrissi44@gmail.com,0653538072,Fes,2026-07-16,19,5933.0,True
+CUST-5450,Omar Alaoui,omar.alaoui82@gmail.com,0671609571,Meknes,2026-07-16,20,5224.0,True
+CUST-6982,Nour Idrissi,nour.idrissi93@gmail.com,0677540541,Casablanca,2026-07-16,11,1668.0,True
+CUST-5153,Nour Idrissi,nour.idrissi19@gmail.com,0619772189,Casablanca,2026-07-17,9,4907.0,True
+CUST-6424,Hamza Tazi,hamza.tazi28@gmail.com,0666568507,Casablanca,2026-07-17,9,2261.0,True
+CUST-6384,Anas Haddad,,0685731317,Marrakech,2026-07-17,16,13214.0,False
+CUST-6956,Adam El Amrani,adam.elamrani49@gmail.com,0607817778,Casablanca,2026-07-17,4,1388.0,True
+CUST-5736,Hamza Berrada,hamza.berrada39@gmail.com,0684813574,Fes,2026-07-18,7,4517.0,True
+CUST-6811,Sara Haddad,,0687371124,Casablanca,2026-07-18,2,9855.0,False
+CUST-5699,Meryem Fassi,meryem.fassi85@gmail.com,,Meknes,2026-07-18,10,8431.0,True
+CUST-6778,Youssef Haddad,youssef.haddad55@gmail.com,0649272496,Tangier,2026-07-18,21,6547.0,True
+CUST-6231,Hamza Berrada,hamza.berrada54@gmail.com,0676181620,Casablanca,2026-07-18,10,11730.0,True
+CUST-6484,Hamza Haddad,hamza.haddad11@gmail.com,0663942204,Tangier,2026-07-18,5,13500.0,True
+CUST-6883,Omar Tazi,omar.tazi21@gmail.com,0656607324,Tangier,2026-07-18,15,5951.0,True
+CUST-5710,Sara Idrissi,sara.idrissi94@gmail.com,0633735275,Marrakech,2026-07-18,10,13275.0,True
+CUST-5510,Salma Idrissi,salma.idrissi25@gmail.com,0618364207,Casablanca,2026-07-19,18,11583.0,True
+CUST-5101,Karim Berrada,karim.berrada21@gmail.com,0665410001,Casablanca,2026-07-19,16,10147.0,True
+CUST-6633,Salma Berrada,salma.berrada15@gmail.com,0615488544,Tangier,2026-07-19,5,3256.0,True
+CUST-6044,Adam Haddad,adam.haddad70@gmail.com,0628296599,Casablanca,2026-07-19,12,11375.0,True
+CUST-5864,Lina Chraibi,lina.chraibi97@gmail.com,0658950161,Casablanca,2026-07-19,16,3794.0,True
+CUST-6639,Meryem El Amrani,meryem.elamrani80@gmail.com,0623683899,Casablanca,2026-07-20,8,5699.0,True
+CUST-5018,Khadija Fassi,khadija.fassi97@gmail.com,0684670697,Casablanca,2026-07-20,22,12351.0,True
+CUST-6923,Sara Chraibi,sara.chraibi3@gmail.com,0646094686,Marrakech,2026-07-22,0,861.0,True
+CUST-5698,Anas Benali,anas.benali72@gmail.com,0629461531,Meknes,2026-07-22,20,7925.0,True
+CUST-5336,Youssef Mansouri,youssef.mansouri42@gmail.com,0606983608,Casablanca,2026-07-22,19,10152.0,True
+CUST-5708,Meryem Alaoui,meryem.alaoui10@gmail.com,,Marrakech,2026-07-22,24,7756.0,True
+CUST-6737,Lina Benali,lina.benali32@gmail.com,0699167988,Rabat,2026-07-22,21,11434.0,True
+CUST-6350,Fatima Mansouri,fatima.mansouri47@gmail.com,0682384694,Meknes,2026-07-23,8,11444.0,True
+CUST-5535,Khadija El Amrani,khadija.elamrani20@gmail.com,0686115231,Casablanca,2026-07-23,9,6166.0,True
+CUST-6957,Fatima Mansouri,fatima.mansouri96@gmail.com,0674461155,Meknes,2026-07-24,21,621.0,True
+CUST-5704,Hamza Berrada,hamza.berrada71@gmail.com,0613855743,Marrakech,2026-07-24,12,11053.0,True
+CUST-6212,Hamza Berrada,hamza.berrada61@gmail.com,0692473892,Agadir,2026-07-25,23,7612.0,True
+CUST-5108,Karim Benali,karim.benali4@gmail.com,,Casablanca,2026-07-25,21,8898.0,True
+CUST-6979,Adam Benali,adam.benali29@gmail.com,0628423348,Casablanca,2026-07-25,6,696.0,True
+CUST-6252,Youssef Tazi,youssef.tazi19@gmail.com,0600154940,Kenitra,2026-07-25,8,7317.0,True
+CUST-5190,Mehdi Mansouri,mehdi.mansouri64@gmail.com,0677918075,Rabat,2026-07-25,4,4205.0,True
+CUST-6675,Nour Fassi,nour.fassi84@gmail.com,0639424159,Agadir,2026-07-26,12,8913.0,True
+CUST-5635,Khadija Chraibi,khadija.chraibi34@gmail.com,0613959209,Tangier,2026-07-27,10,210.0,True
+CUST-6347,Khadija Berrada,khadija.berrada76@gmail.com,0613387552,Agadir,2026-07-27,4,9381.0,True
+CUST-5343,Omar Tazi,omar.tazi81@gmail.com,0620876231,Rabat,2026-07-27,12,6677.0,True
+CUST-5481,Adam Mansouri,adam.mansouri33@gmail.com,0640368947,Marrakech,2026-07-27,16,13857.0,True
+CUST-5759,Omar Benali,omar.benali37@gmail.com,0642634558,Rabat,2026-07-27,7,8248.0,True
+CUST-5526,Omar Benali,omar.benali7@gmail.com,0656029453,Marrakech,2026-07-28,8,705.0,True
+CUST-6243,Lina Idrissi,lina.idrissi9@gmail.com,0609942276,Rabat,2026-07-29,1,6494.0,True
+CUST-6590,Youssef Chraibi,youssef.chraibi59@gmail.com,0662074916,Rabat,2026-07-29,24,4286.0,True
+CUST-6197,Mehdi El Amrani,mehdi.elamrani71@gmail.com,0649996315,Casablanca,2026-07-29,15,1435.0,True
+CUST-5005,Salma Berrada,salma.berrada64@gmail.com,0649057833,Marrakech,2026-07-29,3,11956.0,True
+CUST-6247,Yasmine Mansouri,yasmine.mansouri2@gmail.com,0627858028,Casablanca,2026-07-30,20,10410.0,True
+CUST-6128,Anas Idrissi,anas.idrissi22@gmail.com,0615798174,Rabat,2026-07-30,7,12706.0,True
+CUST-5242,Fatima Idrissi,fatima.idrissi20@gmail.com,0685297240,Agadir,2026-07-31,12,10575.0,True
+CUST-5939,Fatima Tazi,fatima.tazi71@gmail.com,0676637320,Casablanca,2026-07-31,20,10921.0,True
+CUST-6287,Sara Benali,sara.benali19@gmail.com,0621200887,Marrakech,2026-07-31,0,3668.0,True
+CUST-6945,Lina Fassi,,0651776637,Marrakech,2026-08-01,2,3055.0,False
+CUST-6961,Anas Mansouri,anas.mansouri81@gmail.com,0616184268,Agadir,2026-08-01,5,101.0,True
+CUST-6393,Karim El Amrani,karim.elamrani88@gmail.com,0640718052,Casablanca,2026-08-01,3,9766.0,True
+CUST-6283,Lina Tazi,lina.tazi58@gmail.com,,Casablanca,2026-08-01,7,527.0,True
+CUST-5834,Karim Fassi,karim.fassi17@gmail.com,0649850645,Agadir,2026-08-02,3,14797.0,True
+CUST-6277,Yasmine Haddad,yasmine.haddad3@gmail.com,0681155779,Fes,2026-08-02,5,11057.0,True
+CUST-6646,Fatima El Amrani,fatima.elamrani98@gmail.com,0638922874,Tetouan,2026-08-02,11,7134.0,True
+CUST-6169,Salma Alaoui,salma.alaoui94@gmail.com,0670308398,Casablanca,2026-08-03,23,3499.0,True
+CUST-5712,Lina El Amrani,lina.elamrani81@gmail.com,0618391314,Fes,2026-08-03,15,8569.0,True
+CUST-6245,Karim Idrissi,karim.idrissi28@gmail.com,0612982363,Tangier,2026-08-03,13,8070.0,True
+CUST-6918,Khadija Idrissi,khadija.idrissi2@gmail.com,0672861948,Rabat,2026-08-03,6,1711.0,True
+CUST-5335,Nour El Amrani,nour.elamrani78@gmail.com,0668387765,Casablanca,2026-08-03,3,7105.0,True
+CUST-5146,Omar Benali,,0662100619,Casablanca,2026-08-03,19,11260.0,False
+CUST-5802,Khadija Alaoui,khadija.alaoui75@gmail.com,0604174869,Kenitra,2026-08-03,22,7435.0,True
+CUST-5259,Yasmine Chraibi,yasmine.chraibi4@gmail.com,0646739270,Marrakech,2026-08-04,24,11416.0,True
+CUST-5777,Sara Chraibi,sara.chraibi40@gmail.com,0649914280,Fes,2026-08-05,24,4459.0,True
+CUST-6323,Meryem Idrissi,meryem.idrissi67@gmail.com,0643561844,Agadir,2026-08-05,19,278.0,True
+CUST-6049,Nour Berrada,nour.berrada60@gmail.com,0620411707,Casablanca,2026-08-06,6,2117.0,True
+CUST-5548,Karim Idrissi,karim.idrissi38@gmail.com,0662988253,Marrakech,2026-08-06,18,655.0,True
+CUST-6439,Mehdi El Amrani,mehdi.elamrani90@gmail.com,0602937646,Rabat,2026-08-06,18,8160.0,True
+CUST-5796,Lina Berrada,lina.berrada16@gmail.com,0639388744,Rabat,2026-08-07,6,14025.0,True
+CUST-6892,Nour Tazi,nour.tazi83@gmail.com,0653065790,Agadir,2026-08-07,11,3506.0,True
+CUST-5002,Anas El Amrani,anas.elamrani48@gmail.com,0621138156,Casablanca,2026-08-07,5,832.0,True
+CUST-5440,Omar El Amrani,omar.elamrani58@gmail.com,0613911834,Casablanca,2026-08-07,5,9077.0,True
+CUST-5260,Omar Alaoui,omar.alaoui21@gmail.com,0652726798,Agadir,2026-08-07,17,4431.0,True
+CUST-6656,Omar Berrada,omar.berrada8@gmail.com,0659024465,Casablanca,2026-08-08,23,417.0,True
+CUST-6736,Anas Chraibi,,0680087262,Oujda,2026-08-08,15,11244.0,False
+CUST-5780,Meryem El Amrani,meryem.elamrani63@gmail.com,0655107762,Tetouan,2026-08-08,2,4270.0,True
+CUST-6199,Salma Berrada,salma.berrada47@gmail.com,0681993897,Marrakech,2026-08-08,4,2145.0,True
+CUST-6931,Mehdi Haddad,mehdi.haddad77@gmail.com,0622182331,Tetouan,2026-08-09,15,8195.0,True
+CUST-5266,Anas El Amrani,anas.elamrani95@gmail.com,0692019091,Rabat,2026-08-10,14,14568.0,True
+CUST-5590,Omar Chraibi,omar.chraibi36@gmail.com,0677609458,Oujda,2026-08-10,5,14871.0,True
+CUST-6361,Adam Idrissi,adam.idrissi51@gmail.com,0660485692,Tetouan,2026-08-10,7,14854.0,True
+CUST-5937,Lina Haddad,lina.haddad1@gmail.com,0647124593,Tetouan,2026-08-11,2,9711.0,True
+CUST-6133,Adam Haddad,adam.haddad34@gmail.com,0637332941,Marrakech,2026-08-11,24,2946.0,True
+CUST-5612,Meryem Tazi,meryem.tazi71@gmail.com,0648397377,Rabat,2026-08-11,6,13810.0,True
+CUST-5978,Adam Tazi,adam.tazi57@gmail.com,0635811969,Fes,2026-08-12,2,11022.0,True
+CUST-5580,Nour Chraibi,nour.chraibi34@gmail.com,0636972277,Oujda,2026-08-13,8,8235.0,True
+CUST-6045,Youssef Haddad,youssef.haddad7@gmail.com,0624262241,Rabat,2026-08-13,0,6917.0,True
+CUST-5236,Meryem Berrada,,0615589695,Meknes,2026-08-13,3,2519.0,False
+CUST-6179,Khadija Benali,khadija.benali7@gmail.com,0684021113,Fes,2026-08-13,9,11952.0,True
+CUST-6822,Mehdi Fassi,mehdi.fassi96@gmail.com,0606124632,Casablanca,2026-08-13,23,8153.0,True
+CUST-5164,Adam Mansouri,adam.mansouri25@gmail.com,0633348984,Fes,2026-08-14,3,2879.0,True
+CUST-6814,Sara Idrissi,sara.idrissi14@gmail.com,0651710590,Casablanca,2026-08-14,24,11915.0,True
+CUST-6386,Karim El Amrani,karim.elamrani3@gmail.com,0654173167,Kenitra,2026-08-14,9,3669.0,True
+CUST-6324,Salma El Amrani,salma.elamrani34@gmail.com,0618128533,Marrakech,2026-08-14,5,13317.0,True
+CUST-6584,Lina Fassi,lina.fassi49@gmail.com,0665502087,Tangier,2026-08-15,0,1957.0,True
+CUST-5176,Lina El Amrani,lina.elamrani13@gmail.com,0609211280,Kenitra,2026-08-15,3,9608.0,True
+CUST-5050,Hamza El Amrani,hamza.elamrani26@gmail.com,0643133339,Tangier,2026-08-15,21,7240.0,True
+CUST-5014,Yasmine Haddad,yasmine.haddad90@gmail.com,0695150598,Meknes,2026-08-15,4,12861.0,True
+CUST-5311,Khadija Benali,khadija.benali45@gmail.com,0676168707,Marrakech,2026-08-15,2,11778.0,True
+CUST-5421,Yasmine Berrada,yasmine.berrada46@gmail.com,0654740587,Casablanca,2026-08-16,12,1265.0,True
+CUST-5224,Hamza Fassi,hamza.fassi37@gmail.com,0626947330,Marrakech,2026-08-16,19,2196.0,True
+CUST-6238,Yasmine Alaoui,yasmine.alaoui88@gmail.com,0629005487,Rabat,2026-08-16,2,6091.0,True
+CUST-5374,Yasmine Berrada,yasmine.berrada30@gmail.com,0641470141,Rabat,2026-08-17,0,1987.0,True
+CUST-6181,Fatima Fassi,fatima.fassi92@gmail.com,0648239674,Rabat,2026-08-17,23,13940.0,True
+CUST-5029,Sara Chraibi,sara.chraibi50@gmail.com,0644303347,Rabat,2026-08-17,17,9595.0,True
+CUST-5857,Yasmine Haddad,yasmine.haddad10@gmail.com,0604191038,Agadir,2026-08-17,3,5158.0,True
+CUST-6081,Salma Chraibi,salma.chraibi12@gmail.com,0687240543,Casablanca,2026-08-18,21,12168.0,True
+CUST-6934,Hamza Fassi,hamza.fassi53@gmail.com,0634043380,Marrakech,2026-08-18,24,1350.0,True
+CUST-6880,Anas Idrissi,anas.idrissi77@gmail.com,0639955709,Casablanca,2026-08-18,8,783.0,True
+CUST-5261,Adam Haddad,adam.haddad4@gmail.com,0648299327,Casablanca,2026-08-18,17,10222.0,True
+CUST-6068,Anas Haddad,anas.haddad61@gmail.com,0630652318,Rabat,2026-08-19,4,9099.0,True
+CUST-5611,Karim Benali,karim.benali63@gmail.com,0650580681,Tetouan,2026-08-19,7,14665.0,True
+CUST-6015,Hamza Tazi,hamza.tazi5@gmail.com,0630887296,Casablanca,2026-08-19,21,9368.0,True
+CUST-6155,Khadija Haddad,khadija.haddad28@gmail.com,0680785538,Agadir,2026-08-20,20,6449.0,True
+CUST-5170,Meryem Chraibi,meryem.chraibi28@gmail.com,0631085149,Casablanca,2026-08-21,11,8920.0,True
+CUST-5390,Adam Haddad,adam.haddad91@gmail.com,0690954173,Rabat,2026-08-21,20,10203.0,True
+CUST-5139,Nour Idrissi,nour.idrissi65@gmail.com,0632023439,Rabat,2026-08-21,0,760.0,True
+CUST-5222,Sara Haddad,sara.haddad58@gmail.com,0612320217,Tetouan,2026-08-22,4,6815.0,True
+CUST-5240,Adam Berrada,adam.berrada33@gmail.com,0606058196,Rabat,2026-08-22,6,3912.0,True
+CUST-6531,Yasmine Berrada,yasmine.berrada67@gmail.com,0669328557,Marrakech,2026-08-22,10,5699.0,True
+CUST-5646,Adam Haddad,adam.haddad69@gmail.com,0658248854,Marrakech,2026-08-23,16,13882.0,True
+CUST-6396,Lina Berrada,lina.berrada26@gmail.com,0624116992,Casablanca,2026-08-23,2,9290.0,True
+CUST-6308,Anas El Amrani,anas.elamrani50@gmail.com,0623061411,Rabat,2026-08-24,4,5481.0,True
+CUST-5437,Nour Berrada,nour.berrada8@gmail.com,0616010812,Agadir,2026-08-25,10,6721.0,True
+CUST-5315,Meryem Tazi,meryem.tazi40@gmail.com,0684068358,Casablanca,2026-08-26,7,8693.0,True
+CUST-6711,Mehdi Idrissi,mehdi.idrissi38@gmail.com,0658739605,Marrakech,2026-08-26,0,9291.0,True
+CUST-5436,Sara Fassi,sara.fassi36@gmail.com,,Oujda,2026-08-27,11,791.0,True
+CUST-5703,Omar Berrada,omar.berrada75@gmail.com,0619399482,Casablanca,2026-08-28,11,5850.0,True
+CUST-5072,Karim Benali,karim.benali64@gmail.com,0602499324,Casablanca,2026-08-28,8,13550.0,True
+CUST-5788,Youssef El Amrani,youssef.elamrani9@gmail.com,0639189039,Kenitra,2026-08-28,10,888.0,True
+CUST-5811,Anas Tazi,anas.tazi49@gmail.com,0657336016,Meknes,2026-08-28,23,12625.0,True
+CUST-6839,Karim Alaoui,,0633543872,Rabat,2026-08-29,9,8517.0,False
+CUST-6010,Hamza El Amrani,,0643673782,Casablanca,2026-08-29,8,14674.0,False
+CUST-6516,Sara Haddad,sara.haddad82@gmail.com,0646246914,Casablanca,2026-08-29,18,6057.0,True
+CUST-6020,Nour Tazi,nour.tazi84@gmail.com,0624626401,Casablanca,2026-08-30,10,3293.0,True
+CUST-6006,Sara Benali,sara.benali67@gmail.com,0630298489,Tangier,2026-08-30,0,2468.0,True
+CUST-5453,Salma El Amrani,salma.elamrani39@gmail.com,0692822019,Tetouan,2026-08-30,0,85.0,True
+CUST-5613,Omar Haddad,omar.haddad6@gmail.com,0698673262,Casablanca,2026-08-30,24,6037.0,True
+CUST-5331,Karim Idrissi,karim.idrissi52@gmail.com,0687911771,Rabat,2026-08-30,5,4694.0,True
+CUST-5155,Yasmine Idrissi,yasmine.idrissi99@gmail.com,0642277408,Casablanca,2026-08-31,11,13394.0,True
+CUST-6813,Sara Mansouri,sara.mansouri46@gmail.com,0688423539,Agadir,2026-09-01,9,10386.0,True
+CUST-5751,Meryem Tazi,meryem.tazi21@gmail.com,0657644522,Meknes,2026-09-01,11,859.0,True
+CUST-5667,Youssef Berrada,youssef.berrada12@gmail.com,0651210386,Tetouan,2026-09-01,6,13168.0,True
+CUST-5619,Lina Chraibi,lina.chraibi69@gmail.com,,Casablanca,2026-09-01,21,13449.0,True
+CUST-5499,Karim Haddad,karim.haddad8@gmail.com,0667318451,Marrakech,2026-09-02,13,2434.0,True
+CUST-6416,Karim Chraibi,karim.chraibi60@gmail.com,0663795827,Tetouan,2026-09-02,0,2907.0,True
+CUST-5033,Adam Chraibi,adam.chraibi24@gmail.com,0649607992,Casablanca,2026-09-02,17,5418.0,True
+CUST-6550,Hamza Chraibi,hamza.chraibi31@gmail.com,0690910047,Casablanca,2026-09-03,15,14682.0,True
+CUST-6682,Salma Alaoui,,0650255442,Rabat,2026-09-04,10,4939.0,False
+CUST-5061,Youssef Fassi,youssef.fassi10@gmail.com,0696312661,Rabat,2026-09-06,14,7015.0,True
+CUST-5783,Sara El Amrani,sara.elamrani3@gmail.com,0679594604,Casablanca,2026-09-06,7,4544.0,True
+CUST-6789,Fatima Berrada,fatima.berrada1@gmail.com,0650236492,Kenitra,2026-09-07,4,14508.0,True
+CUST-6291,Karim Fassi,karim.fassi71@gmail.com,0676951004,Casablanca,2026-09-08,16,3752.0,True
+CUST-5308,Yasmine Haddad,,0603027130,Agadir,2026-09-09,12,927.0,False
+CUST-6196,Fatima Mansouri,fatima.mansouri98@gmail.com,0683759368,Fes,2026-09-09,7,4803.0,True
+CUST-6881,Youssef Haddad,youssef.haddad70@gmail.com,0658531233,Kenitra,2026-09-10,0,5771.0,True
+CUST-5147,Omar El Amrani,omar.elamrani89@gmail.com,0642547937,Meknes,2026-09-10,12,2959.0,True
+CUST-6914,Hamza Mansouri,hamza.mansouri75@gmail.com,0691093252,Agadir,2026-09-10,15,7102.0,True
+CUST-5574,Anas Tazi,anas.tazi39@gmail.com,0604877327,Casablanca,2026-09-10,15,4185.0,True
+CUST-5836,Fatima Tazi,fatima.tazi86@gmail.com,0636105710,Rabat,2026-09-11,23,11511.0,True
+CUST-6167,Sara Haddad,,0663040289,Kenitra,2026-09-12,13,14174.0,False
+CUST-6506,Anas Idrissi,anas.idrissi48@gmail.com,0696133814,Meknes,2026-09-12,4,5667.0,True
+CUST-5785,Hamza Tazi,,0677605503,Agadir,2026-09-12,16,7197.0,False
+CUST-5350,Karim Alaoui,karim.alaoui78@gmail.com,0681689748,Casablanca,2026-09-12,15,2466.0,True
+CUST-5858,Lina Benali,lina.benali26@gmail.com,0699609016,Tangier,2026-09-12,15,2567.0,True
+CUST-5449,Lina Chraibi,lina.chraibi90@gmail.com,,Agadir,2026-09-12,20,7112.0,True
+CUST-6985,Sara Fassi,sara.fassi92@gmail.com,0644180674,Agadir,2026-09-13,22,2754.0,True
+CUST-6751,Salma El Amrani,salma.elamrani41@gmail.com,0626747523,Tangier,2026-09-13,13,762.0,True
+CUST-6315,Yasmine Idrissi,yasmine.idrissi8@gmail.com,,Tangier,2026-09-13,12,9506.0,True
+CUST-5194,Nour Fassi,nour.fassi56@gmail.com,0682536487,Rabat,2026-09-14,4,824.0,True
+CUST-6004,Omar Alaoui,omar.alaoui34@gmail.com,0690590923,Casablanca,2026-09-14,18,14099.0,True
+CUST-6598,Sara Berrada,sara.berrada67@gmail.com,,Casablanca,2026-09-14,19,14796.0,True
+CUST-5806,Salma Mansouri,salma.mansouri17@gmail.com,0673973781,Agadir,2026-09-15,24,5129.0,True
+CUST-5122,Yasmine Haddad,yasmine.haddad83@gmail.com,,Tangier,2026-09-15,13,12245.0,True
+CUST-5231,Youssef Berrada,,0603499899,Casablanca,2026-09-15,6,13744.0,False
+CUST-5605,Lina Tazi,lina.tazi35@gmail.com,0684328519,Casablanca,2026-09-16,7,1002.0,True
+CUST-5348,Youssef Fassi,youssef.fassi32@gmail.com,0650368462,Casablanca,2026-09-16,6,4368.0,True
+CUST-6165,Anas Alaoui,anas.alaoui66@gmail.com,0666925860,Agadir,2026-09-16,18,1545.0,True
+CUST-6362,Adam Fassi,adam.fassi51@gmail.com,0651866106,Casablanca,2026-09-16,13,6495.0,True
+CUST-5754,Lina Tazi,,0661021829,Fes,2026-09-16,8,9755.0,False
+CUST-6582,Youssef El Amrani,youssef.elamrani77@gmail.com,0671536425,Meknes,2026-09-16,17,6782.0,True
+CUST-6902,Mehdi Fassi,mehdi.fassi64@gmail.com,0661588884,Agadir,2026-09-17,7,4143.0,True
+CUST-5537,Yasmine Berrada,,,Rabat,2026-09-17,1,14879.0,False
+CUST-6198,Anas Haddad,anas.haddad58@gmail.com,0630155439,Casablanca,2026-09-18,23,128.0,True
+CUST-6981,Adam Tazi,adam.tazi9@gmail.com,0627314951,Casablanca,2026-09-18,12,123.0,True
+CUST-5803,Mehdi Tazi,mehdi.tazi31@gmail.com,0632357075,Tangier,2026-09-18,22,14045.0,True
+CUST-5632,Anas Mansouri,anas.mansouri63@gmail.com,0640936507,Meknes,2026-09-18,15,14455.0,True
+CUST-6227,Yasmine Chraibi,yasmine.chraibi2@gmail.com,0611202248,Oujda,2026-09-18,17,11046.0,True
+CUST-6320,Salma Idrissi,salma.idrissi13@gmail.com,0642110410,Oujda,2026-09-18,14,11479.0,True
+CUST-5737,Mehdi Idrissi,mehdi.idrissi28@gmail.com,0603844877,Tetouan,2026-09-19,24,1241.0,True
+CUST-5193,Sara Fassi,sara.fassi2@gmail.com,0628396239,Casablanca,2026-09-20,13,1886.0,True
+CUST-6906,Nour Idrissi,nour.idrissi35@gmail.com,0647794402,Rabat,2026-09-20,10,13536.0,True
+CUST-5093,Omar Tazi,omar.tazi62@gmail.com,0662369429,Casablanca,2026-09-20,19,11141.0,True
+CUST-6063,Adam Mansouri,adam.mansouri20@gmail.com,0604999048,Casablanca,2026-09-20,2,12823.0,True
+CUST-5160,Yasmine Alaoui,yasmine.alaoui16@gmail.com,0603748886,Tangier,2026-09-20,9,2425.0,True
+CUST-6233,Sara Chraibi,sara.chraibi66@gmail.com,0618021560,Oujda,2026-09-20,1,5767.0,True
+CUST-5587,Lina Chraibi,,0691877609,Casablanca,2026-09-21,4,9538.0,False
+CUST-6295,Yasmine Alaoui,yasmine.alaoui1@gmail.com,0601353806,Rabat,2026-09-21,4,7187.0,True
+CUST-5001,Omar Chraibi,omar.chraibi29@gmail.com,0648126953,Casablanca,2026-09-21,14,11635.0,True
+CUST-5407,Fatima Fassi,fatima.fassi92@gmail.com,,Tetouan,2026-09-22,18,10206.0,True
+CUST-6177,Karim El Amrani,karim.elamrani51@gmail.com,0692232125,Fes,2026-09-22,8,10314.0,True
+CUST-6463,Sara Chraibi,sara.chraibi85@gmail.com,0682513581,Fes,2026-09-23,1,2408.0,True
+CUST-5859,Mehdi Benali,,0619969848,Tangier,2026-09-24,21,5387.0,False
+CUST-6334,Adam Chraibi,adam.chraibi71@gmail.com,0699839018,Marrakech,2026-09-26,12,6203.0,True
+CUST-5683,Adam Berrada,adam.berrada9@gmail.com,0633119474,Tangier,2026-09-26,23,3695.0,True
+CUST-5994,Khadija Berrada,khadija.berrada48@gmail.com,0617583482,Marrakech,2026-09-27,9,7731.0,True
+CUST-5974,Khadija Idrissi,khadija.idrissi7@gmail.com,,Agadir,2026-09-27,13,13709.0,True
+CUST-6453,Hamza Benali,hamza.benali69@gmail.com,0610083318,Casablanca,2026-09-28,8,5474.0,True
+CUST-5066,Mehdi Idrissi,mehdi.idrissi91@gmail.com,0690590054,Casablanca,2026-09-28,3,6237.0,True
+CUST-5614,Sara Tazi,sara.tazi38@gmail.com,0656326895,Casablanca,2026-09-28,7,5338.0,True
+CUST-6773,Nour Tazi,nour.tazi81@gmail.com,0641230853,Casablanca,2026-09-29,21,4925.0,True
+CUST-5110,Meryem Idrissi,meryem.idrissi81@gmail.com,0612108868,Marrakech,2026-09-29,11,2597.0,True
+CUST-6848,Hamza Benali,hamza.benali99@gmail.com,0659756436,Marrakech,2026-09-29,12,14183.0,True
+CUST-5424,Salma El Amrani,salma.elamrani65@gmail.com,0606815005,Meknes,2026-09-29,7,8744.0,True
+CUST-6845,Lina Mansouri,lina.mansouri3@gmail.com,0698565129,Tangier,2026-09-30,5,8074.0,True
+CUST-5485,Anas El Amrani,anas.elamrani51@gmail.com,0684173194,Tetouan,2026-09-30,17,664.0,True
+CUST-5152,Nour Fassi,nour.fassi1@gmail.com,0648366882,Rabat,2026-10-01,20,10281.0,True
+CUST-6305,Meryem Haddad,meryem.haddad1@gmail.com,0665966941,Casablanca,2026-10-01,21,13051.0,True
+CUST-5004,Hamza Haddad,hamza.haddad22@gmail.com,,Tangier,2026-10-01,0,7496.0,True
+CUST-5720,Anas El Amrani,anas.elamrani98@gmail.com,0647770048,Marrakech,2026-10-02,23,1523.0,True
+CUST-5795,Karim Haddad,karim.haddad90@gmail.com,,Rabat,2026-10-03,4,5982.0,True
+CUST-5123,Anas Haddad,anas.haddad92@gmail.com,0666436047,Tangier,2026-10-03,7,699.0,True
+CUST-5223,Salma Tazi,salma.tazi96@gmail.com,0645250494,Tangier,2026-10-03,18,3257.0,True
+CUST-6634,Adam Idrissi,adam.idrissi3@gmail.com,0660897181,Rabat,2026-10-03,20,1569.0,True
+CUST-5253,Lina Benali,lina.benali18@gmail.com,0617960883,Casablanca,2026-10-03,19,607.0,True
+CUST-6989,Meryem Chraibi,meryem.chraibi78@gmail.com,0629694370,Rabat,2026-10-03,16,596.0,True
+CUST-5391,Fatima Berrada,fatima.berrada54@gmail.com,0671222014,Marrakech,2026-10-03,23,14847.0,True
+CUST-5809,Lina Chraibi,lina.chraibi16@gmail.com,0632771741,Rabat,2026-10-04,15,14515.0,True
+CUST-5120,Salma Benali,salma.benali36@gmail.com,0611132219,Casablanca,2026-10-05,22,10411.0,True
+CUST-6604,Salma Haddad,,0641177191,Rabat,2026-10-06,14,9203.0,False
+CUST-6867,Sara Chraibi,sara.chraibi5@gmail.com,0688499572,Marrakech,2026-10-06,9,14508.0,True
+CUST-6613,Sara Idrissi,sara.idrissi35@gmail.com,0629917869,Casablanca,2026-10-06,14,5507.0,True
+CUST-5717,Lina Haddad,,0677913381,Oujda,2026-10-06,21,4744.0,False
+CUST-5211,Salma Haddad,salma.haddad40@gmail.com,0636153520,Casablanca,2026-10-06,9,5811.0,True
+CUST-5445,Khadija Haddad,,0677896372,Rabat,2026-10-08,15,4094.0,False
+CUST-6180,Anas Idrissi,anas.idrissi15@gmail.com,0625807508,Casablanca,2026-10-08,8,3164.0,True
+CUST-5097,Yasmine Mansouri,yasmine.mansouri5@gmail.com,0682695630,Casablanca,2026-10-08,2,1030.0,True
+CUST-5628,Yasmine Berrada,yasmine.berrada69@gmail.com,0601053240,Meknes,2026-10-08,23,5420.0,True
+CUST-5306,Yasmine Benali,yasmine.benali34@gmail.com,0694756271,Tetouan,2026-10-09,9,6356.0,True
+CUST-5971,Hamza Berrada,hamza.berrada90@gmail.com,0644514215,Agadir,2026-10-09,13,8043.0,True
+CUST-6512,Omar Chraibi,omar.chraibi9@gmail.com,0634456745,Casablanca,2026-10-10,17,14005.0,True
+CUST-6638,Lina Alaoui,lina.alaoui7@gmail.com,0610416296,Casablanca,2026-10-10,22,3906.0,True
+CUST-6988,Yasmine Idrissi,yasmine.idrissi71@gmail.com,0617429871,Agadir,2026-10-11,5,9777.0,True
+CUST-5324,Sara El Amrani,,0676272549,Casablanca,2026-10-11,9,3697.0,False
+CUST-6448,Omar Benali,,0686184792,Kenitra,2026-10-11,18,4245.0,False
+CUST-5655,Omar El Amrani,omar.elamrani64@gmail.com,0672339041,Casablanca,2026-10-11,14,814.0,True
+CUST-6345,Lina Berrada,lina.berrada93@gmail.com,0689538628,Casablanca,2026-10-11,5,8917.0,True
+CUST-5588,Lina Tazi,lina.tazi35@gmail.com,0630152684,Fes,2026-10-11,2,13098.0,True
+CUST-5923,Fatima Idrissi,fatima.idrissi70@gmail.com,0693524536,Tangier,2026-10-11,24,4527.0,True
+CUST-6567,Omar Haddad,,0644474580,Rabat,2026-10-12,11,13452.0,False
+CUST-6702,Khadija Haddad,khadija.haddad99@gmail.com,,Agadir,2026-10-12,21,12957.0,True
+CUST-6433,Khadija Alaoui,khadija.alaoui41@gmail.com,0651123692,Casablanca,2026-10-12,7,10775.0,True
+CUST-6776,Adam Berrada,adam.berrada73@gmail.com,0637902533,Agadir,2026-10-12,7,14360.0,True
+CUST-6966,Meryem Berrada,,0697187522,Agadir,2026-10-12,24,789.0,False
+CUST-5854,Sara Fassi,sara.fassi20@gmail.com,0653609206,Marrakech,2026-10-13,3,6642.0,True
+CUST-6326,Anas Idrissi,anas.idrissi4@gmail.com,0676295144,Fes,2026-10-16,23,9910.0,True
+CUST-6974,Karim Chraibi,karim.chraibi44@gmail.com,0657336176,Marrakech,2026-10-16,9,8912.0,True
+CUST-5298,Youssef Berrada,youssef.berrada84@gmail.com,,Kenitra,2026-10-16,17,1629.0,True
+CUST-6389,Lina Chraibi,lina.chraibi50@gmail.com,0694891850,Fes,2026-10-16,0,608.0,True
+CUST-6124,Youssef Chraibi,youssef.chraibi91@gmail.com,0630190982,Agadir,2026-10-17,17,4509.0,True
+CUST-5519,Fatima Haddad,fatima.haddad9@gmail.com,0613023752,Casablanca,2026-10-17,17,2188.0,True
+CUST-6543,Youssef Alaoui,youssef.alaoui46@gmail.com,0665596888,Casablanca,2026-10-17,14,7612.0,True
+CUST-6954,Khadija Chraibi,khadija.chraibi22@gmail.com,0647171563,Tetouan,2026-10-18,9,10167.0,True
+CUST-5716,Fatima Chraibi,fatima.chraibi36@gmail.com,0612474445,Casablanca,2026-10-18,7,14388.0,True
+CUST-6046,Mehdi Alaoui,mehdi.alaoui76@gmail.com,0622317775,Rabat,2026-10-18,6,9218.0,True
+CUST-5562,Karim Benali,karim.benali99@gmail.com,0694582215,Marrakech,2026-10-18,6,9952.0,True
+CUST-5729,Karim Benali,karim.benali61@gmail.com,0696509480,Casablanca,2026-10-18,23,4932.0,True
+CUST-5527,Omar Chraibi,omar.chraibi93@gmail.com,0694581065,Meknes,2026-10-19,23,495.0,True
+CUST-5428,Anas Idrissi,anas.idrissi19@gmail.com,0690940076,Rabat,2026-10-19,15,3018.0,True
+CUST-5415,Anas Mansouri,anas.mansouri45@gmail.com,0626381538,Oujda,2026-10-20,18,4028.0,True
+CUST-5230,Sara Tazi,sara.tazi87@gmail.com,0600917308,Rabat,2026-10-20,24,4352.0,True
+CUST-5682,Sara Mansouri,sara.mansouri58@gmail.com,0642791598,Casablanca,2026-10-22,11,10505.0,True
+CUST-6053,Meryem Mansouri,meryem.mansouri48@gmail.com,0646645889,Tangier,2026-10-22,6,14505.0,True
+CUST-6335,Mehdi Tazi,mehdi.tazi40@gmail.com,0658469392,Rabat,2026-10-22,11,10932.0,True
+CUST-5658,Yasmine Haddad,yasmine.haddad83@gmail.com,0601856423,Meknes,2026-10-22,8,12467.0,True
+CUST-5249,Meryem Berrada,meryem.berrada52@gmail.com,0658891286,Agadir,2026-10-22,6,3460.0,True
+CUST-5370,Omar El Amrani,omar.elamrani33@gmail.com,0676320480,Marrakech,2026-10-23,7,13006.0,True
+CUST-6241,Khadija Mansouri,khadija.mansouri53@gmail.com,0681660319,Agadir,2026-10-23,16,7972.0,True
+CUST-6501,Khadija Berrada,khadija.berrada79@gmail.com,0669389772,Casablanca,2026-10-23,6,9677.0,True
+CUST-5920,Hamza Chraibi,hamza.chraibi82@gmail.com,0684402829,Kenitra,2026-10-23,16,3183.0,True
+CUST-6687,Youssef Benali,youssef.benali89@gmail.com,0670918679,Agadir,2026-10-23,7,9423.0,True
+CUST-5051,Khadija Mansouri,khadija.mansouri36@gmail.com,0620380978,Casablanca,2026-10-24,15,13558.0,True
+CUST-5000,Adam El Amrani,adam.elamrani54@gmail.com,0630805920,Casablanca,2026-10-24,15,10262.0,True
+CUST-5386,Yasmine Idrissi,yasmine.idrissi68@gmail.com,0691022984,Rabat,2026-10-24,5,1557.0,True
+CUST-6671,Meryem Fassi,meryem.fassi44@gmail.com,0652670821,Rabat,2026-10-25,11,2718.0,True
+CUST-5087,Karim Haddad,,0681235312,Fes,2026-10-26,21,8599.0,False
+CUST-5629,Lina Berrada,lina.berrada53@gmail.com,0655548924,Casablanca,2026-10-27,6,1874.0,True
+CUST-6520,Lina Mansouri,lina.mansouri99@gmail.com,0681792616,Marrakech,2026-10-27,6,3631.0,True
+CUST-6820,Omar Haddad,omar.haddad66@gmail.com,0641417146,Casablanca,2026-10-27,1,9071.0,True
+CUST-5275,Karim Chraibi,karim.chraibi79@gmail.com,0692673735,Marrakech,2026-10-28,5,6502.0,True
+CUST-6555,Lina Idrissi,lina.idrissi82@gmail.com,0632624912,Tangier,2026-10-28,13,13907.0,True
+CUST-5092,Omar Fassi,omar.fassi93@gmail.com,0678194991,Kenitra,2026-10-28,13,13484.0,True
+CUST-5769,Adam Tazi,adam.tazi26@gmail.com,0647897130,Rabat,2026-10-28,12,5071.0,True
+CUST-5082,Nour Idrissi,,0696407840,Tetouan,2026-10-29,12,1312.0,False
+CUST-5046,Fatima Mansouri,fatima.mansouri91@gmail.com,0661449024,Agadir,2026-10-29,5,113.0,True
+CUST-5288,Yasmine Chraibi,yasmine.chraibi67@gmail.com,0664598813,Tetouan,2026-10-29,14,6034.0,True
+CUST-5395,Hamza Chraibi,hamza.chraibi92@gmail.com,,Fes,2026-10-29,22,9117.0,True
+CUST-5387,Nour Chraibi,nour.chraibi56@gmail.com,0654456355,Casablanca,2026-10-30,1,13292.0,True
+CUST-6476,Anas Berrada,anas.berrada20@gmail.com,0640531959,Rabat,2026-10-30,4,3427.0,True
+CUST-6871,Karim Haddad,karim.haddad23@gmail.com,0632908354,Meknes,2026-10-31,8,1221.0,True
+CUST-5812,Nour Mansouri,nour.mansouri35@gmail.com,0636432019,Rabat,2026-10-31,8,14895.0,True
+CUST-6962,Mehdi Tazi,,0681924319,Casablanca,2026-11-01,0,7857.0,False
+CUST-6580,Mehdi Tazi,mehdi.tazi77@gmail.com,0648949784,Casablanca,2026-11-01,1,2920.0,True
+CUST-5042,Lina Chraibi,lina.chraibi11@gmail.com,0658067796,Casablanca,2026-11-01,3,8424.0,True
+CUST-5608,Khadija Chraibi,khadija.chraibi66@gmail.com,0632981998,Agadir,2026-11-02,19,3961.0,True
+CUST-6450,Mehdi Fassi,mehdi.fassi36@gmail.com,0673997795,Casablanca,2026-11-02,2,1912.0,True
+CUST-6605,Fatima Mansouri,fatima.mansouri93@gmail.com,,Casablanca,2026-11-02,11,13021.0,True
+CUST-6790,Adam Alaoui,adam.alaoui73@gmail.com,0619289725,Fes,2026-11-03,22,4454.0,True
+CUST-5991,Lina Chraibi,lina.chraibi6@gmail.com,0672521771,Casablanca,2026-11-03,13,11172.0,True
+CUST-6594,Sara Fassi,sara.fassi46@gmail.com,0605679998,Casablanca,2026-11-03,16,7041.0,True
+CUST-5892,Mehdi Alaoui,mehdi.alaoui38@gmail.com,0652669021,Casablanca,2026-11-04,9,1680.0,True
+CUST-5113,Hamza Alaoui,,0652808102,Tangier,2026-11-04,18,6987.0,False
+CUST-5052,Anas Mansouri,anas.mansouri4@gmail.com,0661943774,Fes,2026-11-04,14,4212.0,True
+CUST-6673,Nour Alaoui,nour.alaoui91@gmail.com,0678048310,Fes,2026-11-05,3,12894.0,True
+CUST-6529,Yasmine El Amrani,yasmine.elamrani27@gmail.com,0656610050,Casablanca,2026-11-05,2,10229.0,True
+CUST-5312,Meryem Berrada,,0667189978,Marrakech,2026-11-05,11,11314.0,False
+CUST-5680,Karim Mansouri,karim.mansouri66@gmail.com,0689508121,Oujda,2026-11-05,16,5515.0,True
+CUST-6428,Omar Alaoui,omar.alaoui26@gmail.com,0698709805,Marrakech,2026-11-05,17,844.0,True
+CUST-5371,Karim Fassi,karim.fassi18@gmail.com,0620081937,Rabat,2026-11-05,5,386.0,True
+CUST-6556,Nour Alaoui,nour.alaoui74@gmail.com,0689304061,Marrakech,2026-11-06,20,6598.0,True
+CUST-5775,Youssef Idrissi,youssef.idrissi33@gmail.com,0622871704,Casablanca,2026-11-06,13,4237.0,True
+CUST-5433,Lina Idrissi,lina.idrissi87@gmail.com,0696167066,Meknes,2026-11-06,14,10704.0,True
+CUST-5965,Hamza Tazi,hamza.tazi46@gmail.com,0676526595,Casablanca,2026-11-08,20,12799.0,True
+CUST-6098,Lina Chraibi,lina.chraibi9@gmail.com,0618299926,Oujda,2026-11-09,17,11959.0,True
+CUST-5067,Sara Berrada,sara.berrada96@gmail.com,0688799319,Agadir,2026-11-09,2,9866.0,True
+CUST-6747,Sara El Amrani,,0617475302,Tetouan,2026-11-09,9,5948.0,False
+CUST-6703,Lina Idrissi,lina.idrissi76@gmail.com,0638966247,Meknes,2026-11-10,15,13264.0,True
+CUST-5208,Meryem Haddad,meryem.haddad30@gmail.com,0613739295,Meknes,2026-11-10,13,303.0,True
+CUST-6818,Hamza Haddad,hamza.haddad54@gmail.com,0643604752,Meknes,2026-11-10,2,11296.0,True
+CUST-5567,Youssef Idrissi,youssef.idrissi15@gmail.com,0636644323,Marrakech,2026-11-10,7,3035.0,True
+CUST-5794,Youssef El Amrani,youssef.elamrani78@gmail.com,0656099783,Casablanca,2026-11-10,12,5611.0,True
+CUST-5080,Yasmine Haddad,yasmine.haddad80@gmail.com,0690798843,Rabat,2026-11-11,0,12992.0,True
+CUST-5504,Karim El Amrani,karim.elamrani66@gmail.com,0635388922,Casablanca,2026-11-11,1,12863.0,True
+CUST-6532,Anas Chraibi,anas.chraibi10@gmail.com,0603157316,Casablanca,2026-11-11,23,1454.0,True
+CUST-6889,Omar Fassi,omar.fassi41@gmail.com,0691760869,Rabat,2026-11-12,3,14990.0,True
+CUST-6195,Fatima Chraibi,fatima.chraibi20@gmail.com,0653481913,Marrakech,2026-11-12,5,100.0,True
+CUST-5843,Anas Tazi,anas.tazi59@gmail.com,0699805997,Rabat,2026-11-12,10,255.0,True
+CUST-5262,Hamza Alaoui,hamza.alaoui85@gmail.com,0606480549,Marrakech,2026-11-13,18,5084.0,True
+CUST-6834,Youssef El Amrani,youssef.elamrani40@gmail.com,0616161466,Casablanca,2026-11-14,1,4804.0,True
+CUST-6217,Anas Benali,anas.benali37@gmail.com,0653843740,Casablanca,2026-11-14,14,10664.0,True
+CUST-6850,Youssef Alaoui,youssef.alaoui26@gmail.com,0651932604,Marrakech,2026-11-14,18,8698.0,True
+CUST-6831,Nour Alaoui,nour.alaoui49@gmail.com,0622867824,Fes,2026-11-14,18,1461.0,True
+CUST-6112,Nour Berrada,nour.berrada18@gmail.com,0674775829,Fes,2026-11-15,24,9375.0,True
+CUST-6405,Lina Mansouri,lina.mansouri1@gmail.com,0613067545,Tetouan,2026-11-15,6,9535.0,True
+CUST-5460,Meryem Haddad,,0666996700,Casablanca,2026-11-15,7,6054.0,False
+CUST-6444,Mehdi Idrissi,mehdi.idrissi88@gmail.com,0625988324,Casablanca,2026-11-17,14,144.0,True
+CUST-5039,Adam Idrissi,adam.idrissi76@gmail.com,0602627081,Casablanca,2026-11-17,9,8849.0,True
+CUST-6899,Nour Benali,nour.benali12@gmail.com,0617727270,Rabat,2026-11-17,14,12895.0,True
+CUST-6947,Yasmine Benali,yasmine.benali28@gmail.com,0631223595,Fes,2026-11-17,7,12411.0,True
+CUST-6204,Anas Chraibi,anas.chraibi20@gmail.com,0636349643,Agadir,2026-11-17,7,5934.0,True
+CUST-6579,Karim Haddad,karim.haddad69@gmail.com,0646410797,Fes,2026-11-18,13,11866.0,True
+CUST-5663,Youssef Berrada,youssef.berrada81@gmail.com,0681551366,Marrakech,2026-11-18,3,13338.0,True
+CUST-6072,Salma Berrada,salma.berrada78@gmail.com,0649059483,Kenitra,2026-11-18,11,1839.0,True
+CUST-5091,Fatima El Amrani,,0607750539,Casablanca,2026-11-18,3,7732.0,False
+CUST-6792,Anas El Amrani,anas.elamrani27@gmail.com,0678355354,Casablanca,2026-11-19,3,8886.0,True
+CUST-6278,Yasmine Haddad,yasmine.haddad46@gmail.com,0654235295,Rabat,2026-11-19,23,13093.0,True
+CUST-6602,Lina Berrada,lina.berrada67@gmail.com,,Tangier,2026-11-19,23,12471.0,True
+CUST-5919,Omar Idrissi,omar.idrissi4@gmail.com,0641812157,Casablanca,2026-11-20,19,11108.0,True
+CUST-6096,Anas Fassi,anas.fassi64@gmail.com,0609077387,Tangier,2026-11-20,8,4502.0,True
+CUST-6785,Nour Chraibi,nour.chraibi74@gmail.com,0676034002,Casablanca,2026-11-21,4,12240.0,True
+CUST-5976,Adam Mansouri,adam.mansouri67@gmail.com,0639326096,Kenitra,2026-11-21,23,13259.0,True
+CUST-5600,Karim Benali,karim.benali8@gmail.com,,Oujda,2026-11-21,6,3473.0,True
+CUST-5909,Karim Haddad,karim.haddad32@gmail.com,0649955159,Fes,2026-11-22,12,5442.0,True
+CUST-6483,Nour Chraibi,nour.chraibi1@gmail.com,0608218642,Rabat,2026-11-22,16,7670.0,True
+CUST-5088,Youssef Alaoui,youssef.alaoui40@gmail.com,0688663348,Marrakech,2026-11-22,8,2063.0,True
+CUST-6624,Hamza Alaoui,hamza.alaoui78@gmail.com,0676310677,Meknes,2026-11-22,10,12525.0,True
+CUST-6437,Fatima Mansouri,fatima.mansouri23@gmail.com,,Casablanca,2026-11-23,20,13438.0,True
+CUST-6676,Meryem Idrissi,,0610250940,Casablanca,2026-11-24,22,5038.0,False
+CUST-5013,Omar Benali,omar.benali89@gmail.com,0689440132,Casablanca,2026-11-24,11,3229.0,True
+CUST-5793,Lina El Amrani,lina.elamrani89@gmail.com,0655174796,Casablanca,2026-11-24,24,1303.0,True
+CUST-6298,Mehdi Benali,mehdi.benali5@gmail.com,0608327317,Casablanca,2026-11-24,19,13228.0,True
+CUST-6193,Adam Benali,adam.benali68@gmail.com,0683519557,Agadir,2026-11-24,4,3275.0,True
+CUST-6971,Fatima Chraibi,fatima.chraibi42@gmail.com,0697727118,Casablanca,2026-11-25,6,1776.0,True
+CUST-5998,Yasmine Chraibi,yasmine.chraibi53@gmail.com,0633664093,Casablanca,2026-11-25,6,5224.0,True
+CUST-6683,Yasmine Fassi,yasmine.fassi99@gmail.com,0621394841,Kenitra,2026-11-25,6,9470.0,True
+CUST-6391,Omar Berrada,,0614497215,Casablanca,2026-11-25,8,5194.0,False
+CUST-6686,Adam Fassi,adam.fassi62@gmail.com,0631509233,Marrakech,2026-11-25,17,4888.0,True
+CUST-6129,Lina Alaoui,lina.alaoui71@gmail.com,0610014667,Rabat,2026-11-26,23,3413.0,True
+CUST-6239,Mehdi Haddad,mehdi.haddad17@gmail.com,0640453310,Kenitra,2026-11-26,6,14499.0,True
+CUST-5620,Salma Idrissi,salma.idrissi20@gmail.com,0678317633,Kenitra,2026-11-26,7,11954.0,True
+CUST-5917,Hamza Chraibi,hamza.chraibi85@gmail.com,0652054061,Fes,2026-11-26,5,9173.0,True
+CUST-5162,Youssef El Amrani,youssef.elamrani91@gmail.com,0602399807,Tangier,2026-11-27,16,8926.0,True
+CUST-6005,Youssef Haddad,youssef.haddad76@gmail.com,0644813544,Casablanca,2026-11-27,1,10246.0,True
+CUST-5970,Youssef Fassi,youssef.fassi86@gmail.com,0636544465,Rabat,2026-11-27,10,2121.0,True
+CUST-6475,Adam Idrissi,adam.idrissi3@gmail.com,0629293986,Agadir,2026-11-28,11,12754.0,True
+CUST-5011,Sara Idrissi,sara.idrissi7@gmail.com,0631600213,Casablanca,2026-11-28,20,11889.0,True
+CUST-5244,Anas Fassi,anas.fassi94@gmail.com,0653531628,Agadir,2026-11-28,9,14174.0,True
+CUST-6490,Lina Alaoui,lina.alaoui27@gmail.com,0616308851,Marrakech,2026-11-28,23,4829.0,True
+CUST-5197,Adam Benali,adam.benali54@gmail.com,,Marrakech,2026-11-29,15,14087.0,True
+CUST-6593,Lina Fassi,lina.fassi83@gmail.com,0603988362,Agadir,2026-11-29,4,4436.0,True
+CUST-6430,Meryem Chraibi,meryem.chraibi82@gmail.com,0690282766,Oujda,2026-11-30,6,2662.0,True
+CUST-5819,Khadija Mansouri,khadija.mansouri95@gmail.com,0611967060,Rabat,2026-12-01,19,13679.0,True
